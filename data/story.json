@@ -1,29 +1,19 @@
 {
- "generated": "2026-11-29T07:33:06Z",
+ "generated": "2026-11-29T20:39:10Z",
  "window": "last 24 hours",
  "source": "Google News",
- "topic": "War and conflict",
- "focus": "Iran",
+ "topic": "Earthquakes and eruptions",
+ "focus": "Angeles",
  "regions": [
   {
    "name": "UK",
-   "count": 15,
+   "count": 1,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "‘Trump is a nightmare’: Bob Woodward on his memoir Secrets and the power of fear",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTU1YZWhJcEVQclJJM0dZcTlLUkJxdmJUeU9sZ0FOYVl1UUE4cTVVZ0lJR2VydlY3bWZCMTJVNlBpTUJROE1HVFQ3bGVJMDJTT2I0UHNZVWRRb2ZlRVBYR05QMnJ4NzAxQzlMNnpQbmVPdnhwNm5UWm43bzRXNzdCdUQ1UlZMUW1YZW1mM20xZl9Udw?oc=5",
-     "domain": "theguardian.com"
-    },
-    {
-     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHbkQzMnFKc2NKcTgzd2RhZjFHYW5sUkk0clpNRDN4ZXZLZ0VxOGZlZTBTMGFOaTZlZGFtZGUxcUR1X0ZlRkU1eGRVQ1p3VDBCb2Z1VVFKMGNYU3FuSVE?oc=5",
-     "domain": "bbc.co.uk"
-    },
-    {
-     "title": "The World with Yalda Hakim",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxeVZOU0Z0NGlobGJNcVNvLUJ4U0xReDRORXdZZVBCUVB2el96VXZrTEpiX3hkQlhhVFp3bkJLak5mWWZENk1KSm5qTzEyQnB5dXhTbERJQnRiTG8?oc=5",
+     "title": "Beach Boys co-founder and singer Mike Love dies aged 85",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVZscHRYUVByd1FaLW5pM05pdl80SGcteGM2YnpPZWdQSFpkbl9OVV9SRlByUU5ZMWtEdGxxeW5VQldkVmtITU90SDBSVDdTT2hZLURyZ2ZCUFdPelk5TW1ib1dOS3JFcjVXakpyeHBiOHlsSWxhLTREN08tNTFLdXFfbTJXUElzU3NYNlVzSlprLUJGUGc?oc=5",
      "domain": "news.sky.com"
     }
    ],
@@ -31,146 +21,50 @@
   },
   {
    "name": "US",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUU3N2pUTWxwUElIREVpeFB1X0ZBSGVTYXRHU0lZcEhBeXJ6cG1WbDBDMVN4ZHNVZEY1cmJXUXc5cUJidzZXVWFmbVpVZVJMQTFPUXhvRVZEd2pTRTVrYmZsT0xZczBzSlBCaHBaVGFZMDB1OE5xRk9sQUdiUzBtVzJON2lZdkpGLW5Za01td3pzM21SbGtrNEo0dnnSAaIBQVVfeXFMTnh3QlJtRUpCUlpoaXIwbW9RR29UZGFsQS1yU0FVazNLejRwal95eThiWTFuZTZQLWhHT2ZIX2VjZElybWp3Vl96cmZaOUx3V1Q3VEJiTFBZQnVDd0ZWeWZZTzROc2dpX3FGdFp4b2hteE9RLURCeUNFMmZDY3F4dFpzcERHYVJHeEhSOGlaMHJaOUV4Q2lMU0p2QjBEbTVtc0FB?oc=5",
-     "domain": "foxnews.com"
-    },
-    {
-     "title": "Opinion | I Interrogated Saddam Hussein. This Is What We Got Wrong.",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53QlRRbVB0TERJWVFHRW9oNEZRNFpyZE9xSmVpRFdkUXAyczViR0M0a2djb2VPaEhGOVEtVmo3VGxOY183eTJtamZObWF4bGR6UzB0VTZEb3pfYzhQd2ZNVWM3NUNBWVRidHA0VTBib2J2Q0UxMjdSc0djS25Cdlk?oc=5",
-     "domain": "nytimes.com"
-    },
-    {
-     "title": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
-     "domain": "apnews.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Europe",
-   "count": 99,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "In Iran, child marriage risks complicated by war",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFJpUmMxbXFNV1QwQXJURFlpWnVEbFZ1S2VIeTRvQk90T20xN2x0SHAwMXVqNEN0OER4bHBTRzVPUHBabVd1QmJ5VnFpX2tjeUhWMllSQmtBa2FCcFFPX3huSWgxUk04UlpjLUptT3p2eC1lZG1xT3IydWF1RTlHaS1lQUZxWFnSAYcBQVVfeXFMT292X1hNMTBna1pnb1U3UHFzSUprQ2pNaVpNSS04TXZTaDVtbjloWXo3UEc0NWpVYS0wejJnckpzOHFTQnhFaklFSWxMUlpzdUJDWDFEblVybmlndzZvUVg1NUk5M1pYcF9RcTlwdkZ1WUJFODdZaVNVLVNERF9ITVl2aU5vVnh3?oc=5",
-     "domain": "dw.com"
-    },
-    {
-     "title": "Russia downs drones as Kyiv reports first jet drone shot down by laser",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaWpCbWJkWEZhQXY2d2RLYmFJcXoyUWQxbGF1LTk3dThibG5OemRqRktFVm1vVDFtNUl0Tk45Tko4RENWMGJKU2FEUjF4NFdBdUFUS0dWcl9ZSk5aQ1B5d2g3b0VMUElzWnRwOC1lQlhGOXhWYWVhTUhYdzVESVFaSEg2cmpDMGh1QXR1UEk1dUtfd3N6Y0hLNjRvbE0xVlZVWS1YNGI3NnJEcXVWZG5tN3l3VlpkZm9VUUVTY0lkZmY4V2JP?oc=5",
-     "domain": "euronews.com"
-    },
-    {
-     "title": "War in the Middle East: Surge of violence in occupied West Bank",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZTkwYkt1RHc0NVRNT2g5TjI0eXNCNHdxcmtydmFFR2lHZ0NHRDlIbFEySjZRVzVRR0hqc1NjWENzbDJ1eThWM1k3UVdYMWV5cGVSZDAyNWI3bXBoeGZ0bkYyZXpoT1ZtT0kxMTE2c2NDQlYyWldrWmNjM3ZrWmZQWVczM1MwQQ?oc=5",
-     "domain": "france24.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 10,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "CSTO maintains regular constructive dialogue with Iran — secretary-general",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DZTU4OWV1OThqZ1lXQ2VheVNrTzBaSDlvaEZjaThsMVFkcUR3WEU2QWN3dEdseVZlUFRsRl9NRm9uRm1E0gFKQVVfeXFMUGc2UFZiemQzY2t3c2J5WkxUdzZoZEM1RnVjcVdMRnFySksyQjlfVlZxVEU5VGZQZ3FYNWdvOFlaMkJrQnEwbjlyd3c?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "Germany",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ibzZpN1dISHhKdDNZMG1feHdOeDYtRnlGRGxmaVVEWXVwd0lzbTh1UXhXaGFIR01NcUtwbWNXbjlISVA5SEk4WXdSUFlwODYwdHdFVExkbXFQOEJ5dGx3?oc=5",
-     "domain": "rt.com"
-    },
-    {
-     "title": "Bushehr NPP’s Unit 1 reconnected to Iran’s power grid after refuelling",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE03M1FiUmdocjJScmFDbHFLYS1nZDVCYktCWUd0ZWZzNTFPbkxiWHItaThEUmFhb29sc19RSVVBWXNFTHJ50gFKQVVfeXFMUDltMGtJZHNaaEM2X1doTnJYLXpqb1I3R09Wd2JIVDFpUGdLUVhRV0toSndrWV9RVlJpek1PMnV4bjZWcjk2a0lQX1E?oc=5",
-     "domain": "tass.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "China",
-   "count": 9,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Iran used Musk’s Starlink in attacks on US forces, report says",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGtjNElxYmJNTmFEQTZSSDlSa0duMk9uWWhxNU9POWJqWVNJT0tuYkdQWTdrYmJxamNCTzZWaU5DM1EtZUZEVjNhY1EwTWNOMFBQV0NXZC1la2k3RDBWVmNVUlhfQkNnQWo2WjVWWHRuWEhGUXBRZzVMbF94eU5LTUhhZzFhYm9BNlJwRzU1SzBSeDhJRmNTaHVuUEhjZkpCdjVaMmRnekdsbVY0R3c3bE56Mk3SAbQBQVVfeXFMTUZEUzNZeWpXNzktWDZoZXBCcksxNmJxM0N4bUVJTXZjck9hVXp4bFRMVzlVeUl2WDFLT0R3YUtXNjRpbGJDYWJnMWV2bjkxRnF6TjRkM3Z3UUdvc2JQMlVjUTFxcU42M1Y4c1BEaW5aTzZKRHlsb1VTQ05oX3p1aUNwTDdTSmpjYjNLQm9pVkVfRmQyZWF2MzRaYzhqc18wMko1MTNpaG1IMkp1bnlfSFBWVHVU?oc=5",
-     "domain": "scmp.com"
-    },
-    {
-     "title": "'Trump hasn't got Greenland': Denmark slaps down US president",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM0RuT3NEZjZveERyX1RZQWR0QzI0d3d3RVplQkgxWlFSemQ2SVEzX0h1aEJMb2ZaQllCMGhFZ0NQYzhxQ0JCcDEtVFJXbUtGd3dvQnVJUlhLcGhKUXltbjJDdmp2b2h0V2RQZmgxN3p6WnVIVzE2QUplS29JR3hOWTVJanFDYUh4amFEQmNNVjk5a05URlphTW0zdUxqeHFxX2VZaHJaSFFXNGFvYlF3d2FLa1pKV3Q3SDJEbDV6Vjh5Zw?oc=5",
-     "domain": "news.cgtn.com"
-    },
-    {
-     "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWk3NG9VZEhhaVFWRC1vLWRkZXlSRHRnVFE1djE4d29sd2RUSXA5bHk0eExZOUZKTzVjX1JBS1B4OTBETXRKdEdxUlBVUndRZnAza1A4MDBjWkxCYlRRTzhyV3ZkX29Hd3lOWHZWby03WFVzTlBvZm1NcGdGQWZQZEozS1R3YnhrcDZlZW8wOXZYemFJS1BIbzJ2aWVhNnZxU0E5RllPeFlVcG1icXBjeF9xaG5EN1ZYcklnWUFsSVFvbG0zVnfSAcYBQVVfeXFMTzVpNzRvVWRIYWlRVkQtby1kZGV5UkR0Z1RRNXYxOHdvbHdkVElwOWx5NHhMWTlGSk81Y19SQUtQeDkwRE10SnRHcVJQVVJ3UWZwM2tQODAwY1pMQmJUUU84cld2ZF9vR3d5Tlh2Vm8tN1hVc05Qb2ZtTXBnRkFmUGRKM0tUd2J4a3A2ZWVvMDl2WHphSUtQSG8ydmllYTZ2cVNBOUZZT3hZVXBtYnFwY3hfcWhuRDdWWHJJZ1lBbElRb2xtM1Z3?oc=5",
-     "domain": "amp.scmp.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
-     "domain": "aljazeera.com"
-    },
-    {
-     "title": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEI1dUYxNFA5TXRUZVFMemE3aWRGODVXMUdIUlp4MzZ6NGd3RTdaUjJOamo1QjlsaXB1SlZyc2Z2NUEwM3E2MWF3cXUwVzFNa2doSllLUGVxX2hHT24zWkRZdTFKWmFhcXhpeXJUZmdnclNLOFdJWXprbHdCeGVWRk1GeGZWZHlsTzJkZmg1VnR0UFBuTTFDajZlbDZUN0RramdQStIBqgFBVV95cUxOS3k4OGZKT3lLdE8tcC1yQ2dSVlg1b2xKUllKalpwc2xIREF0OUU4dTZMTHBObnotZHBmYnZDNWMwR1A5UkxMZi1kbDhLVkNneVh2RkdMM2JQM3dtdkYwQzdHWE1CclZTLXRCRWIzWkVaanBaOGE2dU9vTkVITkJPemhQbHFFVVNVRXB5cVF1T3RoYzJOcDkzTThvZVU1WFBRWkxlb0EwS2pwZw?oc=5",
-     "domain": "timesofisrael.com"
-    },
-    {
-     "title": "US CENTCOM denies Iranian claims and accusations",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR05kWmw4Nkc4anhtTFZoc2pzcVVzcmlfS2ppc1VQNzFmU2JxZU52MHJWNS1qWEVuUWxYU0Y0dVE3VFlPak41QTN5Z1JmaXM5bjJ3YldrNTM5NGNwcGZkVy1XOXFmRkhvd2NBQ28zOHNqMjIzVVd4V3BIRWI5dmRvQnFOTndFcF9ZLVdsSmVuWVFjZ2xPZDlBYzIza0wya0J5NlHSAacBQVVfeXFMT3JUTWFZaEVjbGszclhGUUxaNDIyd0ZKY0NKN0o2RjRsRnVFYkFHTTMwOTdqa3dkM0NVcmVrdDQzNkhjZjJoZFBhQldHdXRFLVBhODFza2Z3Zll2Vm5CRzI0NGx6aTFZQ3Z1NXEtYkFudU5HNVlDV3VydFEzQ2Uzd2RiVXhSc0E2MmVYX1VVR3JGQUR1V1VxM0ZBT2dERkU0Rlp6WnYycGc?oc=5",
-     "domain": "english.alarabiya.net"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "India",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "New York Mayor Zohran Mamdani undergoes surgery after suffering injury in soccer match",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT0t4dThXeWVyXzcwNHpydWNUYUx2TUZEalJOTjg1aEZBS3ZUUmFKNWdTSm1abVV6eEpBNURpdkE5QTdheFVNR2psejd0QUxpRjZRTmxIZzZiOXUwZG5PVVJKVnZFWDhJVlRTOWVGNXhwXzBJS3IwejdyaV9pZDBnd0RhRFhQd2JNNnozUUhDeEhCdG1nVUQ2NXNuemttQ0xhMXRDVWVmWVlHckpJVjVsdTBGNU9iRlVac1lwdVRkZUhESzl5TFVQYkI2RHpKclFaWlh5N1M1UGhKdENLcXotdUp0RHIyQlZLbUsyYlNn0gHzAUFVX3lxTFA3WThVSkl6d1Q0TWNMbi1sS1BtOG5jdlc1NWR0ZGFqRWR0WlNLdW0tR1J6dFVoTjRoRkxtLW5ZbkQyS3pCb1cweTRGSmVvUTB0UERhZFZLQkRNdTdoNkhuNUwzOUJqWDN0WWVIMFVSUVVHUkJOblV5Y1ROWER1R2J2MTFJU25vaE1fMVVuTGZoVDdDVm8xbENkTEZJaHdjcWFLX3k2c0NtMUxlN1o3RU1aZFR5dXRfUUstUnRFUGJqLW9RYk9xQWdkU3Noa2wyZzdfNFVsMXV1ZUU4VDRQVWRFUXh2Y25oU01ZY2dlTTIzR0lBOA?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    },
-    {
-     "title": "Bluenami – Republican rout in midterm election",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1VEY1VObVh5NjJiTVBFYXJIY0VtNnhGcmdDQUZHN3BVWWNOSmNtWGxRWFJ4d3piNUZIUllEQnpxS0hxWlVuZnNtNHltcXhsbjRxbnJDaUZSa1RCanJPZmdGS3dfZ1ByZ1NTWWh0aVNudGNFaWxURkRNSGdrMjc3RUpxQ3pIZldkYkxpbWctdUg3aDkwcDJ2MTJuN1p3MWNJUDRrdjMwMmdpRURXR0RLOGQxbm9BWFBUYUNUWWpOSWFYU05Q0gHEAUFVX3lxTE1PVURjVU5tWHk2MmJNUEVhckhjRW02eEZyZ0NBRkc3cFVZY05KY21YbFFYUnh3emI1RkhSWURCenFLSHFaVW5mc200eW1xeGxuNHFuckNpRlJrVEJqck9mZ0ZLd19nUHJnU1NZaHRpU250Y0VpbFRGRE1IZ2syNzdFSnFDekhmV2RiTGltZy11SDdoOTBwMnYxMm43WncxY0lQNGt2MzAyZ2lFRFdHREs4ZDFub0FYUFRhQ1RZak5JYVhTTlA?oc=5",
-     "domain": "thehindu.com"
-    },
-    {
-     "title": "Musk Was 'Enraged' After Iran Used Starlink To Attack US Forces: Report",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0ZfWXhiUDNBRE9TVGdkTWhtNGRFUXZfSk01RmdZVjYyUFhCZzFodGt5VXpSOWJ1OVc1Zy16X2M1VVJFc0M4cExpbWUteXRVNHJKdjU2a3V5NHZNYXVWeE1MeWVuemw1WGd5UncxcWd6ZVdsOUVzeURvellwXzh6Y1JyNVpzNDJGT0hSS3pVSHgxajBYVzZfeEI0NEQyNTlHelp3eHRKOTdFYW45VlRDOUVDZVIwVkhWa0htaXBEck9PUnFhQTUyeUdYeTFIWDNvOThR0gHbAUFVX3lxTFB6ZkIwOXNWVUMzN0NMTlJQRTdaYTJON0tyZEo2X1FvT3kwWl9uZWhEbmxjczVCRFBwN0Facm1mOUFWT19zOU1BMWFPWUlqS0F2YjE0R2JlRHYyY1BRcm1xM2hEcnZqX0N2bVJyaDQxSjI2ZHRscDZrVjBTSmxJTFZjSUVJSVYwV3Q3eDRJMzlsRldkREZMY2ZOSDFfQjkwWDJuN0otMEthdlhKRGlvLVJYS21UOWdQcG8tNmRXSlZhSjlXSUljMS1JbnpzRGNWTi1BLVFzU0xWM0lFdw?oc=5",
-     "domain": "ndtv.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
@@ -191,7 +85,7 @@
   }
  ],
  "framing": {
-  "text": "US and Middle East headlines centre on Iranian drone and Starlink attacks on US forces, along with CENTCOM's denial of Iranian claims. European and UK headlines more often address wider effects, such as West Bank violence, child",
+  "text": "Only one headline was found, from the UK, reporting the death of Beach Boys co-founder Mike Love at 85, which does not match the story label on earthquakes and",
   "model": "claude-haiku-5-5"
  }
 }
