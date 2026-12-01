@@ -1,28 +1,52 @@
 {
- "generated": "2026-11-30T08:30:49Z",
+ "generated": "2026-12-01T02:18:10Z",
  "source": "Google News",
  "quakes": {
   "us6000uee5": {
    "headlines": [
     {
-     "title": "Magnitude 7.4 earthquake 295 km ESE of Attu Station, Alaska: Is there a tsunami warning? Yes",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdmhzRHlScTV1aUpjeWlHZF9NWnFRSzcxcF90RUlpMlZhWFMwdlYxTlFrSF8tcVVIdHhVenE4eFRjbmo3TjdaUTV2THg2MGdQQzdWQ0NEMXBQWHU4cHRiQnFTR1lMaVpxVGUxSHFNOUE3MFF4MkdzbzAwQmtHMGh2YXdWbFUxeFBfX2ZsWFdjN0l4aklPVTBhNEdBeU9LcnBOaDBtZWNNM1JQaUE?oc=5",
-     "source": "Nacionale"
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
     },
     {
-     "title": "Tsunami warning issued after massive 7.4-magnitude earthquake strikes near Alaska",
+     "title": "Massive 7.4-magnitude earthquake triggers brief tsunami warning near Alaska",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1RpSi04QnY5WkF6WkZGVnd2ZWMzTElSTUZGN1ZLSGJfd1JaZVc3TlFOZU9aQmNKeEhvcDZFd0UzN25Yam42MmJ5ZTdDNDlQZkFWNGI1LUVMQTdYR25tZUNrRnR4Wl9tc3ZVSzJtUFNZWXVoWE1DaWdfa0RDZzk0N0tUZkx2cTk1QlRzNUhZbWRWLW1yM1MyZDdaUmduWnpOMUZoc25rMkRpelYxSEJ5bmMzcTc4UQ?oc=5",
      "source": "The Independent"
     },
     {
-     "title": "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazRuRjNnamsyaHJVVGZ3NW9uY1hFZWppYXF0TEU3R28xYUd6amxLZjBobW1kcnplR0xRR0plRkxYVGhfNEtzdzYtdlgtNkNOYlhVOUNpUjYtVWhjOGFody1iNV9pX2lYT0FzWXdGaGlZSGdPVldqTlVyMTlTbl9sNmg2clRPeF9QWnFtdVRnV0RNcFJzREV5OXdsRWhON2F3NjJjbkN6UFhEd9IBrwFBVV95cUxPejdULVJzVDZadldEZldORjdTcW9wNHBFUzFOWUpvQ3cweVlfdGtXclpuNzVYRkwtU19BeHQyOTFyckI5NEtTNHRSWnpra29kNjFtVGl5dFF0anhrbGQ2cGhnWExrV0YyOFhiRzQyTlZiVGtrcXF6ajBldHp4dElqREpfa29wWFJyWWp1LTFFeTd0WVlBTXFCWWk4VzQyQk9wNHlsdUhNMzl1ZHc2Qkx3?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos"
+     "title": "Magnitude 7.4 earthquake 295 km ESE of Attu Station, Alaska: Is there a tsunami warning? No, it was canceled",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdmhzRHlScTV1aUpjeWlHZF9NWnFRSzcxcF90RUlpMlZhWFMwdlYxTlFrSF8tcVVIdHhVenE4eFRjbmo3TjdaUTV2THg2MGdQQzdWQ0NEMXBQWHU4cHRiQnFTR1lMaVpxVGUxSHFNOUE3MFF4MkdzbzAwQmtHMGh2YXdWbFUxeFBfX2ZsWFdjN0l4aklPVTBhNEdBeU9LcnBOaDBtZWNNM1JQaUE?oc=5",
+     "source": "Nacionale"
     },
     {
-     "title": "Earthquake Today: Magnitude 7.4 Quake Strikes Off Alaska's Aleutian Islands, Tsunami Flag Raised",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORlVBekNpUlRFZzI0T3NrcVhrdmhTN25sS0dBdllLZmdQcFh1UTBoZ3U4Mms2WXZxd29wZnpHcHVzeHlXR1J4VGNkVDR5WjBVMlNXZ0xXNFIyTWRScXNrUERJTmhFM1FreHNWeDRNQ0ZwVXg1ZDNIWFpTMWxwWXBQU3g2bzBxSXdZSmtMdllKeU1LMlpnU3NZeHgyU3djLVRGRzBMOXI1MTdpaWdaU2c?oc=5",
-     "source": "Around Prague"
+     "title": "7.4 magnitude earthquake strikes off Alaska, tsunami warning lifted",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15U2ljaWFBZkhKQUVET3Q5YnFGZlloOVZjMzFzcjFLckVrUFNZNnY3ajZpaF8wN3RGMkxhS0FlaThzcmRhaVhqZFlDSzFqeWdkSTV4VkdFemw?oc=5",
+     "source": "chinadailyhk"
+    }
+   ]
+  },
+  "us6000uei4": {
+   "headlines": [
+    {
+     "title": "Map: Strong Earthquake Shakes Southern Mexico",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJPYXEya3hwQWZCOWxYbGtqekg5dXdESUFRUHdIUHlabTFuYVY2UFFibC1pU3dsekE1bXFMRTkyek9uc2F0aEJocGkxOE9ETXYxNG5mQllsLTNFWTlrRXF4UzExdXVjZjJ0MkZNZjBHb2M2U0Nfb3Y3aTlXSk9NSGlRckhaVTJick44RA?oc=5",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Strong earthquake shakes southern Mexico; No deaths reported",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajE3alFxM18zT2V0QmJZNWpVXzNHLVNRY2hhaUlJTWstRlRiV1d4Uk1BaDVnWGhVZUd0YkRlcDVBZFZnLWFTTHAxTG8xSHJwQXhpNmFkUFltSjNpUWxKVDMyc3MxV3E4NnpIMlZZWjhyeHk3MEZsWkRDRkQ2R3F4ZmJQOW5fb3NVV1ZzQVNWalpYWmxydVE?oc=5",
+     "source": "WORLD News Group"
+    },
+    {
+     "title": "Magnitude 6.8 earthquake shakes southern Mexico; no tsunami threat for West Coast",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVM0OElTcWRjUmRoR2dITG5fTXNLV2ttUkhQNzRYSFpLejIxRGN1d0RYcl9PNkpEbWdQLXB5SWFqMTNCbUpfbU5LQ3lJbE1rX0RJS3RNcG83MEktaWNReVYtbzRXbmhqcXlGaVJ5Tjc2OTJxTWdVTjBmWjZVVkotT0VQWGdlM1JIQzgxR1F5RWRvWllLeV9acXR5QmhaR3Fi?oc=5",
+     "source": "KSBW"
+    },
+    {
+     "title": "Magnitude 6.8 quake injures seven in Mexico on 30 November",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByaThaZ2ZxTUEzTElObk5pY3RLTjYxWk5KdjVLdTZ5ZFFZaHkwUXdBelpKaktneU16ZVd5QncwTzhXVVpqSlU4SFozUU9hS3hkSU5VdHlITWFFQW11TG8w?oc=5",
+     "source": "Nation Thailand"
     }
    ]
   },
@@ -58,11 +82,6 @@
      "source": "Newswire"
     },
     {
-     "title": "Nice Tests Tsunami Alerts as Sri Lanka Confirms Safe Coasts",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54Sl9oU2pFNW5NbThxNEpSaWg1RUsybnpaaGI2VVF4RTFyeDljbzhoUmpoZFJPQmRMQjZKSXdNM3pSeVpEbGNhN0FsbGQ3cDVia2NrNVJnbzg4a3d4NmM1MEpMYWhXb0JhTGc?oc=5",
-     "source": "cwibc.co.id"
-    },
-    {
      "title": "No tsunami threat to Sri Lanka following 6.5-magnitude earthquake in Indian Ocean",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjNzFYT2ZxdUZJeVI4Sk9DNXZxVzhNaVFoZ2VmQ3BhTTJOczl1UlVjQ2h0S256bXZBQ2FKSkRodGJNaHJROTF3?oc=5",
      "source": "Ada Derana"
@@ -71,11 +90,21 @@
      "title": "Sri Lanka Confirms Safe Coasts After Mauritius Earthquake",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04eEM2THplVGRLR0VxZmdlZkZTbENJWi1Td25qbjcyWGVTajlwMTYtNW9QRU1ENGwtZ2xjd2hvWnZnVVF5Vk5aRi03OFVLSkhObTZVdkkydW9UREQ1b0dneEFDSGdiT0tjdWVzelV0RjhWV1hF?oc=5",
      "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Very strong mag. 6.4 earthquake - Indian Ocean, 327 km northeast of Rodrigues Island, Rodrigues, Mauritius, on Tuesday, Nov 24, 2026, at 03:06 pm (GMT +4) -",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWhzSEFNbWQwMm5jUWtLV29IWDZPbktDVW5JZFN1LU1SOW1yLW5rQWNYRzcwMFVjUndjMkJvM2FDZlZyaEw1dmZxNTNxUUpfd3Z3cHlCYTczYUNRTUxCVWYtSVRaWDFxR2JoeVFjVjJwRTNPUUtReElVT3hMNnhLUVJiRnNWV2V5VXBFOUFNenk1N3NLclJsZnNLNS1uYW1sTUF0UjZ5a2prRjg?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us6000uee7": {
    "headlines": [
+    {
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
+    },
     {
      "title": "Alaska Tsunami Warning: Which Coasts Are at Risk After the Aleutian Quake?",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUs4SFRtNVdSZGwwbWtqbl9feldBVTBtZjVoeGZualBMbEpjeUtGUUxDTFRqMm9RcE9XUl9rYWs2dGN3bTYxdVpfRVowZVRsa3lDeW1scEpYZE5RX2pQQVhHSXItbGlTVVlPTTB1TVF3eEJnZ3NNQm02d2RIVXFiSjdnV09yT0tRMlJlNW1WNE5xaGV1eFBpM1A3dm1QMmdFVVg0RGNhdWhuVVU?oc=5",
@@ -90,24 +119,19 @@
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "Is the Alaska tsunami advisory over? Yes, it was canceled at 8 p.m. with no tsunami observed",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckRQcHBWajNyT3RPcjZmdDBUMDNZSktpSlY5QkU3Z2lINE5wQzNVNFdmZHlRbWRqZDF0Y29KTG1Id0lmVUk1bzZNTXk2ZGxlczBHRUNVQUs3aGlHWXdPeEZrTUd2NEcyYmJxVHRTaW92S1VLZnhyRk85UEE3VzZReTIyR29sMGw4WGRLV0liLXp6UGdWcmpKMTE5OTExdWt6YmNFVTNYTXNkbjhOTU80?oc=5",
-     "source": "Nacionale"
     }
    ]
   },
   "us6000udd1": {
    "headlines": [
     {
-     "title": "5.9-magnitude earthquake strikes Balleny Islands: No damage reported so far; further details awaited",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGIyamU2Q0F3VXhqUUJRY2I0ZTBXS2hobnI4V2sxSU5TZjJiaFhvcE1YZ2JtZWloMXRtNnFFNmI0Nm5tYzFUSFRXeHVTTkdDcVNLWW1nYkFHenlMM0IzVmZ0VE9rU3dpUjVDa05CcUdNa21sWlllVnhfdVM0N1JBVGVtcW5MSjdHWWJ4RkViMk5DTS0wOE9oalg1UC1DT0hiMm5pRC1iQ2hjLVFtY3ZFaXYtMHlvVEFtczNDb3BnQ0FhUdIBxwFBVV95cUxOaVF2a3d1YjdvYTBRTEZPU0tBbTV4SEVGbDdtcU1NQkdObEJBRmsxWi1hS1hfZ09wN2pBYXREdXFfTjc1UFBTY1VGM0hoQi11bTJIV0oxcWxTUURiNGQ4TUNhaW1Ockd4Y1N6MWZaQVZxR1BaeE93MlhuNktETkpHakgxZmZYTHlka0ZkWHAxOHVtdE9hTUNXUHdJTEpyakI2S3dSMk1UNHBHMkFhaTNCTlVyZ201bW9HV2U2UXdQN3daY2hldEZj?oc=5",
-     "source": "Bhaskar English"
-    },
-    {
      "title": "World Earthquake Report for Wednesday, 25 November 2026",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUktxem5vOXROQ3U0LVVUSTktdXo1VVF4UUlFNDhYVEFhRGdjMzdzUVQxU2J6Nmd2OC1IVmMtUHdsWUFCdllvdHozaVJSMnh6LWwwX0YwVTJZekJvcjUwczBUeWVqYl9RcU1MLWRaeGZUbEN6OVY1QUJGa0pkeU5KQThNcFRpU0JGdm9GQURsUzdWdllQZENtcF9NX2NSbUV6UE9J?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "Earthquakes Today: Latest Major Quakes Worldwide Past 30 Days",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CaDRKOEFTcGtyWTRHWHRKS2xrQldHZHppemt0SXlUWjRBNTFsYmZTYUVZYkNPMWdMZEgwYVB2UW1ibi10OWNWQ0FHTVoxZUdxeEJqN1hBYjVGcldPRkZ4aXRTanZjdw?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -139,6 +163,11 @@
   "us6000ueee": {
    "headlines": [
     {
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
+    },
+    {
      "title": "Alaska Tsunami Warning: Which Coasts Are at Risk After the Aleutian Quake?",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUs4SFRtNVdSZGwwbWtqbl9feldBVTBtZjVoeGZualBMbEpjeUtGUUxDTFRqMm9RcE9XUl9rYWs2dGN3bTYxdVpfRVowZVRsa3lDeW1scEpYZE5RX2pQQVhHSXItbGlTVVlPTTB1TVF3eEJnZ3NNQm02d2RIVXFiSjdnV09yT0tRMlJlNW1WNE5xaGV1eFBpM1A3dm1QMmdFVVg0RGNhdWhuVVU?oc=5",
      "source": "Around Prague"
@@ -152,11 +181,6 @@
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "Is the Alaska tsunami advisory over? Yes, it was canceled at 8 p.m. with no tsunami observed",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckRQcHBWajNyT3RPcjZmdDBUMDNZSktpSlY5QkU3Z2lINE5wQzNVNFdmZHlRbWRqZDF0Y29KTG1Id0lmVUk1bzZNTXk2ZGxlczBHRUNVQUs3aGlHWXdPeEZrTUd2NEcyYmJxVHRTaW92S1VLZnhyRk85UEE3VzZReTIyR29sMGw4WGRLV0liLXp6UGdWcmpKMTE5OTExdWt6YmNFVTNYTXNkbjhOTU80?oc=5",
-     "source": "Nacionale"
     }
    ]
   },
@@ -187,11 +211,6 @@
   "us6000udm8": {
    "headlines": [
     {
-     "title": "Magnitude 5.5 earthquake strikes Indonesia: No casualties, damage to property reported so far",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbl81OFI2V0NWUFN1RFloSzJRbVpraXBLSEpKcldtZnQxajhaY3VfdFdNQ3lfQ0pKRVE4N3liWkJQeHhUWDFMWmd5anhXWHE0QWw4dXNFOHhQTTVUZGh6al84UldHX3pmRmQtelJUZVZ4cUM3cnEwdEFRd2gyZ3JmYVREUXJhTmVZc1lPc01uX3FsX29wZVNRODRzNngxNzZXM2sxekFqeC1Fc3lManVyWXdkcjhKd9IBuwFBVV95cUxPbGIwMjhuS0J1b29YV2ViMEhVTU1Kb2pwUDhtbnkwZFJhZUdDVXIwUjlCS05IbjFFYzluaHNSSkNxck94MVdiUnY3dkV6QWstSS1FYjlOQ0JWZzMwUXBhRGNBVjRjZmkwR2lDS29haXhuOW5mRUZOMDhDSU1yWmh5ZzVmQjd4NVhqZXFaSnNqOWZIUm4waEZKdDVOaHBRWm1OUlkzdDdVZ2xFRTZhU2NNS0RvS0VLcmtJZWw0?oc=5",
-     "source": "Bhaskar English"
-    },
-    {
      "title": "M5.5 earthquake strikes near Taliwang, Indonesia",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaG5ZaDRqbVhncUpnRnRUMUVPSGh2OGFRYzh5T24weDhJWHNiSV8taG1TLWtYMmp4dGszbFpIYXc5cC1nQTlCQ1JQOGhPV29IN3FicTl1MUlSOV9rcnBsQ0RkU2hSeXNVaEFjdjVNRDdVZlBDMmpzX2lCT3VWU0d5UElQZWZxMUlONk9jY3F2TUJjdw?oc=5",
      "source": "cedarnews.net"
@@ -205,30 +224,45 @@
      "title": "World Earthquake Report for Monday, 30 November 2026",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGpySDYxSmRzOEFRRGJtWWFsZkUweE13SVhzYWthWkZkOXZfdi1iTkJCQURXQTlWZlg3al9PNUpVWlh6S0VuRG4xQjhPbXhJR1lqdXBjWGx3X3lsbEc0VmxJSXpmdEM2dHo3Z1FHeFJJaDdOTTI3NlRXdUpNUEczYTBqWFNiZllKSXhZT3Q5cDhycEo2dWVvOWxPNlNZSzlLT1VV?oc=5",
      "source": "Volcano Discovery"
+    },
+    {
+     "title": "Seismic-like event, possible earthquake, reported minutes ago near Quetzaltenango, Quetzaltenango, Guatemala",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMGF3R0tXXzlCRF9vbmNWLVlKY2FGNWFSSlRGS0NxeEZxTmE2RUw4NklHS2NmQmtJU2Z3ejVzdk5YeUtVUXl0dU82b2pta3YzWkZ6MlZ3ZHRNSU9HMTM4cjVObVdBM2FzSFNta0VPbFBLQXNkT09TZzlFMHp5V3BXWTRnUVNiRFB3Z0ZZRjd2R2J3bVJ6Q3dwMkxfVU1mc2NCUC1SNWgtMGNvVXdnaWJnWU56d25GQkswNmdsbnZHdWgzcHM0Sndvd1ZEWl8xVUNiWDRyRW0wbVdMT1N0MG9EakVpZm5lXy1lVkZ4dVlJYXlQZklh?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us6000ueg6": {
    "headlines": [
     {
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
+    },
+    {
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
     },
     {
-     "title": "Strong mag. 5.4 earthquake - 287 km ESE of Attu Station, Alaska, on Sunday, Nov 29, 2026, at 08:52 pm (GMT -10)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTdKcWJERG5Ra2FjNFg5ZXhOVmdlT0Utcy1Ea3plclVVV1ZWNlk4ZnN5N1p2S1V0TE5NY04tRDRjd3plcjZza0xjaWh3cDNwRDg3STNVRVhQQV9XUXl4eGh2NlRELTlJNnFHOG1DNkZpM2Q5WkppTXR6TE1Td19BTjdfOVc4SEVydk5NT2E3RFl2dmNJcEkwZXhWOWpSUGtTaURWdzZkOG92ek8wWjc0S1RmY2JUZkd5REVjM0tJZG93TFk?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Who issues tsunami warnings? The National Tsunami Warning Center in Palmer, Alaska, behind Sunday's alert",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcXNEUThkd3kyMGRlVGhCZlJoOEN1c1Y4bDIyWC16YzJUeXM5YmRqNjdQRWVsRWtqaHg0Zl9TZDZ3d3ZIUjh0SEc3bTBxVzJrUnBCZmJpR3hxZ1pTU2RMU0R0RTJrZFdCWDl3MXVFYTFrWlU4aVY3UFpDbExSNjk1MXY5T1pWcG1oVmVVRVl4ZjJ1QzlTR096WWY4NWZrMVlyMjA5MTlwYXpSdktIUGRXVVRSbW1maGpUMkcxNHpZUldiZw?oc=5",
+     "source": "Nacionale"
     },
     {
-     "title": "U.S. Tsunami Warning Issued After Earthquake Strikes Alaska’s Aleutian Islands",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGZGc2RWQ2dYNUZRYWJkT3gwcy00R3phVnRfTGN3QURzSXlOUHhDOGVWc2hxOXVNZmxWQk9DanJhdkF3T25xT2N0cGxCQnpIdXdlT29SbUNxY3RkeF9PaEs2YjQ4WE9UR0xZSnJ4WEdGbERhWDhpUDBQaG42ODkyV2NyQUFLVElUZVNVQ1RuMGNkOF9fUTJYUWx5em8teWdWOEFuNHlhSHlfdWs5?oc=5",
-     "source": "teleSUR English"
+     "title": "Strong mag. 5.2 earthquake - 261 km ESE of Attu Station, Alaska, on Monday, Nov 30, 2026, at 02:53 am (GMT -10)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemlfN1Q0al9wcXZyMWwtNDNCS0NBUEgyem4tS1BaQTR6cnhIbTk2ci1HODNidjdzYklWdGRVYnVMQzFtUllzdUE2dWJpTWg2WHF6elBrc2drVzBRLThqU2I3ZXVxMEhjMEsyUnA0V1dLeTF6ZVB1SFpOcVBjWEN5X2N2akVlVHZKYk03cVRZd2U5eWRIWjZ2dlhleU92QjZjcWg0MjlzMjhhR2N5ZzBtWDROUFlYSVk0Q3JJWkowTQ?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us6000ueea": {
    "headlines": [
+    {
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
+    },
     {
      "title": "Alaska Tsunami Warning: Which Coasts Are at Risk After the Aleutian Quake?",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUs4SFRtNVdSZGwwbWtqbl9feldBVTBtZjVoeGZualBMbEpjeUtGUUxDTFRqMm9RcE9XUl9rYWs2dGN3bTYxdVpfRVowZVRsa3lDeW1scEpYZE5RX2pQQVhHSXItbGlTVVlPTTB1TVF3eEJnZ3NNQm02d2RIVXFiSjdnV09yT0tRMlJlNW1WNE5xaGV1eFBpM1A3dm1QMmdFVVg0RGNhdWhuVVU?oc=5",
@@ -243,24 +277,38 @@
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "Is the Alaska tsunami advisory over? Yes, it was canceled at 8 p.m. with no tsunami observed",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckRQcHBWajNyT3RPcjZmdDBUMDNZSktpSlY5QkU3Z2lINE5wQzNVNFdmZHlRbWRqZDF0Y29KTG1Id0lmVUk1bzZNTXk2ZGxlczBHRUNVQUs3aGlHWXdPeEZrTUd2NEcyYmJxVHRTaW92S1VLZnhyRk85UEE3VzZReTIyR29sMGw4WGRLV0liLXp6UGdWcmpKMTE5OTExdWt6YmNFVTNYTXNkbjhOTU80?oc=5",
-     "source": "Nacionale"
     }
    ]
   },
   "us6000ue8i": {
    "headlines": [
     {
-     "title": "Strong mag. 5.4 earthquake - Maluku Sea, 118 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Sunday, Nov 29, 2026, at 01:30 am (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc29lMlR6UEdJUS0zUlRwSGdCZUlnMm5RUFIzUjNFOUc3NWZPQVRmUm40M2taZTQzYXNTZzYzclRxa2NiXy05cThYZTkycnkxeHJKOUxqd3RXeDRGRVI0MGpETW1vaVlKX0NUVHg5UUVRWUlYVVlNZ0NKVEJyTjdTekg1UjJPQjgyNUxiMmc0X0F0aGFrcmNOcVQ1dkM3Z0tRMUsxelFGNGJCTEVCU1lONFVYQ0ZRdXJReFZUdnlsNA?oc=5",
+     "title": "World Earthquake Report for Saturday, 28 November 2026",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVBLNGt2ekg4MVdtWmFmY3B6dzlaMjZZSXBVMUdwNWpJSUNyV1pQVXZHbHdjMnJJSU90SWdYU0dCaTJZNmoySldfdWNLYy10X0o3UWFMQnY2elZOUW5XdnBYWFYwbkdZX1BIZFFrcVhoX0s2dm9KSVZCd0FPd0p5emlBYXQ4eGFIb0NZRlg1eV9FTHlJYjlIeEZRTGxnYmRZaHlB?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us6000uehk": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.3 earthquake - Northern Mid-Atlantic Ridge on Monday, Nov 30, 2026, at 07:33 am (GMT -3)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUW1fZlFLNDNzb2ZuTHRhdWlYR3IyQnBZMEhkcEtBc3N1VHcwdUlCMXdOazFsYnItSUpZa0RTSFpTXzJ1cS11QWJHV19fU204ZTZiV2RMV29GRDkyeHA3YXJnalBRbldHRENwV0d0WEczWVNwV0NKTEg5djZBWXAtSWI2RUY4akNPbHhjbGs0VkdHZkRFZjVfR3Nud2FDeHVKTFVLWEpDVXhvUGhMVXZYQUpWS3hOVzg1ZnNv?oc=5",
      "source": "Volcano Discovery"
     },
     {
-     "title": "Moderate mag. 4.9 earthquake - Maluku Sea, 109 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Sunday, Nov 29, 2026, at 04:54 am (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2k1MU1zWTlnc3NsdEtxR1VqRGFVY2FqODhBRXVKSzR1MjVSeVVWa3JtaG1YTEFrY2J0dExfR2gtMl95TWF0UnVHZF9aZGQyWnVQZmVYQXhKMHNiQjJlM18ybmROaHlwVjlCc2VzcnRBTDZTVUpsaXlKNWhHd0NpOHNxZzI3Ym5IZXFmZ2JMSzVoYlNMMkhTbEVKWWVaRGdXZGRUVlhHSHl5S2Ewc0FZMWdETFRDa1VsNXpUUHRaUQ?oc=5",
+     "title": "Magnitude 5.3 Earthquake Strikes Northern Mid-Atlantic Ridge",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGpDWVdId1N4RXprb1JpbmgzVVN2Sy1JWWpnUVpDbF9jMW91Z0tvM3k1QVZkT0M4NGlGbFlnb2lobTRjYXM5ekhSQlF2ZFlRc3hxa3RudTdRLU1yeXkweEYxVTF1QUxuRXNQVjhuYjkxWXNZQXJvd2tNWGhwYU9yWnNWNGJBYTFwRDRkeW5XSVlBcFFvYkJsV1FkRE9zbjB4SXVn?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "M5.3 earthquake strikes near northern Mid-Atlantic Ridge",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTzRSdHc5bDRldU80Y1ZsejNUa2pENUNJN0VsWnVGMlRNVUdjZU84NTBBSnpoNmhFSjNUTk9TVjQyQ05KQW12ckJ3RXNPTWIxN21mZmdabkJnTTNpR25JTlZCRkVsb2lSTTJ2VkxyUHU1dFNqN0NLTkVXeDN4MWEzdmRsYmR0UmJpVHdjNXBKcjJGdGtyUUY3Zm80M3FxdGNJ?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "World Earthquake Report for Monday, 30 November 2026",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGpySDYxSmRzOEFRRGJtWWFsZkUweE13SVhzYWthWkZkOXZfdi1iTkJCQURXQTlWZlg3al9PNUpVWlh6S0VuRG4xQjhPbXhJR1lqdXBjWGx3X3lsbEc0VmxJSXpmdEM2dHo3Z1FHeFJJaDdOTTI3NlRXdUpNUEczYTBqWFNiZllKSXhZT3Q5cDhycEo2dWVvOWxPNlNZSzlLT1VV?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -268,6 +316,11 @@
   "us6000uefc": {
    "headlines": [
     {
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jV0NUcjdYTUF3aWFmU202X1lOTHNUd19BNUdXLUhkRnNCc3lSeGZjTWpmNUJrT2JtLXBjVThyS016YWVzOVRpZ1U4RFpUY0ZadjJFN2YyRzJGVzQ?oc=5",
+     "source": "BBC"
+    },
+    {
      "title": "Alaska Tsunami Warning: Which Coasts Are at Risk After the Aleutian Quake?",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTUs4SFRtNVdSZGwwbWtqbl9feldBVTBtZjVoeGZualBMbEpjeUtGUUxDTFRqMm9RcE9XUl9rYWs2dGN3bTYxdVpfRVowZVRsa3lDeW1scEpYZE5RX2pQQVhHSXItbGlTVVlPTTB1TVF3eEJnZ3NNQm02d2RIVXFiSjdnV09yT0tRMlJlNW1WNE5xaGV1eFBpM1A3dm1QMmdFVVg0RGNhdWhuVVU?oc=5",
      "source": "Around Prague"
@@ -281,39 +334,6 @@
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "Is the Alaska tsunami advisory over? Yes, it was canceled at 8 p.m. with no tsunami observed",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckRQcHBWajNyT3RPcjZmdDBUMDNZSktpSlY5QkU3Z2lINE5wQzNVNFdmZHlRbWRqZDF0Y29KTG1Id0lmVUk1bzZNTXk2ZGxlczBHRUNVQUs3aGlHWXdPeEZrTUd2NEcyYmJxVHRTaW92S1VLZnhyRk85UEE3VzZReTIyR29sMGw4WGRLV0liLXp6UGdWcmpKMTE5OTExdWt6YmNFVTNYTXNkbjhOTU80?oc=5",
-     "source": "Nacionale"
-    }
-   ]
-  },
-  "us6000uea9": {
-   "headlines": [
-    {
-     "title": "Strong mag. 5.3 earthquake - Central Mid-Atlantic Ridge on Sunday, Nov 29, 2026, at 04:34 am (GMT -3)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHNOeHJuWWtzc0hxdUZoMkkxM0R0MHBWYjdQRERfWGUwOUk3dE50MkhjU2VfOTJHTjRyY0ZRSDRHSEpfaFhrd0dYOUFIRWtxaUMxZWtKSmNiX1IwbDVyWndxajc4YTQzVU1maUhkVzZIcktmOFR4ZFFVYkpGbzRIb3FmS05Nd3VmRTgteERtWlh0MGhpWDFfbXZ2aXp5MWVuVDBmdEFWWWp6TFdBc1VyMXJjZlYxSkVjTVE?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "M5.3 earthquake strikes near central Mid-Atlantic Ridge",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa19PcF9jSUVCbGFobFYzVGp4SVVJdzdWT1R2WHh3YnU5NjBlZ1otVXE4M0FhY1FZN0FkU1gwTmQ0ZkZUVFFGNjcwb0E3ZXBjbi1LcDMtQkt5bUVJbmpyWjRpRU50YVRXLXRwaUc0NzlCWWd2VWhGenRRM3Q5YjNPZzN0ZmV4cDFvUktta0ZxSmpBTmxFRzBQZ0t2OTNUTUk?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
-     "title": "World Earthquake Report for Sunday, 29 November 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlp5MnNHU0taY2sxZ2xsZ0R6engtTVBXbHBsc1prZ0plNHA4UzBEQzdzamcyZlNfa3VqejdEdjVWR05acmlrbTJWRXNkNGxjX1FrTEpiZW15MHo4cjVta3ZJZDBtbjl0VzlpMndfa1E1a1dZMElIZkpkQTYySmthUE1aZFRCLU9MYlR0dzJOUTV2dWRjbmtQMUNIT3RKNDlxRnQ0?oc=5",
-     "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us6000udef": {
-   "headlines": [
-    {
-     "title": "World Earthquake Report for Wednesday, 25 November 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUktxem5vOXROQ3U0LVVUSTktdXo1VVF4UUlFNDhYVEFhRGdjMzdzUVQxU2J6Nmd2OC1IVmMtUHdsWUFCdllvdHozaVJSMnh6LWwwX0YwVTJZekJvcjUwczBUeWVqYl9RcU1MLWRaeGZUbEN6OVY1QUJGa0pkeU5KQThNcFRpU0JGdm9GQURsUzdWdllQZENtcF9NX2NSbUV6UE9J?oc=5",
-     "source": "Volcano Discovery"
     }
    ]
   }

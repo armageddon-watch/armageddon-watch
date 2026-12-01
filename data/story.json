@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-30T08:30:12Z",
+ "generated": "2026-12-01T02:17:33Z",
  "window": "last 24 hours",
- "source": "Google News",
- "topic": "War and conflict",
- "focus": "Iran",
+ "source": "GDELT and Google News",
+ "topic": "Extreme weather",
+ "focus": null,
  "regions": [
   {
    "name": "UK",
@@ -11,124 +11,92 @@
    "capped": false,
    "tone": null,
    "headlines": [],
-   "error": true
-  },
-  {
-   "name": "US",
-   "count": 100,
-   "capped": true,
-   "tone": null,
-   "headlines": [
-    {
-     "title": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm1zQ1FLUHhQRkEzOFVpLVdsLUNSZEgwcFltbDBBT3dZR1htVkJKb1h0WFcwaVZZbUV2ZFVZOWd4V3lmc0FqVzhWMnVPUjRNZWhUY0NwaFpVZk44aUFNVEttdG16UmxwaFVGYlVJbm5iX01PTk5URDh6eERkaEstX0I4Y3Bhd2VFWlEyREpIUmRuTTgtOTl0RXZNbkhOZVZnaGfSAacBQVVfeXFMUFh1cmtraUlpQ3JQYTg4aUkwTDN5T3RGV0dQYVh4eDdhU1hYRlA5VUt0VFFLTFVhTGFXTmx1cmhCdG5ZcmpTdmZyU2QzWHdlUFJxR25lNEZqb3NULWNnZFVyWnVVWEZ4aVJSVnZIS1oxTThvdEhjbEZVNTlrMlJrbjh0bmJtOEY4VEZKeDI4ZF90V0kxMlN4MXR4eFg0ZXZGRElfVkVsZ2s?oc=5",
-     "domain": "foxnews.com"
-    },
-    {
-     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
-     "domain": "apnews.com"
-    },
-    {
-     "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDBaN2djS0tOSjVORktKbFZVMm12TkRzNFNmOEdWR0NQdjZ2UXdfOHFaOGdkLUhiQmxoUzkza2dzR1dUbVVoNHgxUXlJQ0FCVVM3MjVDTEV2TkJrNkNFUHZ2NVVrblA0Y002eXVrajdRZjYwd1B3SklwTGdULXFMSmFRVXF0cGpYWXozTkVVaVgza0pTWVZ1U1JjTlQ?oc=5",
-     "domain": "nytimes.com"
-    }
-   ],
    "error": false
   },
   {
+   "name": "US",
+   "count": 0,
+   "capped": false,
+   "tone": null,
+   "headlines": [],
+   "error": true
+  },
+  {
    "name": "Europe",
-   "count": 93,
+   "count": 74,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVuenhBQlQzZUNjanBHN1A4eElOakl4VWVCbnpHNjFpMkl1OUczU01FdkdYN1lxbllaQ0xTMTdYTDE0akVDRlI5Qjhac0lwdDJKdzF0WGdKaW1iREoxOExta19RVWhyNU9Hd2hKVEZvWmpfcU5GMVRSQnAtVWZrQ3ZqQkRKamxadk05YmdkazhGRGJBa28xYkNydVVQSzJ6dGpqUU5UOWk1WTROU3VpT2FXVDA5TmlHUHEyaE9JLUJxZzBsSG5HeDFlVFI5dw?oc=5",
-     "domain": "france24.com"
+     "title": "Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund It",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVpMN28zWVpPYkxTa202VEZMN1NLYndLNXN3V21jVzhwbFpVQjVqdGZGbGVycmpKckVOaDJQWXcwVXRxQ3JtaWVRMFVHcFpWMlpDZE5RaEcwelpTa2ZVTXRVTVdwMDVMbS1fb3U4dmgxTjM0SFpaN2lTeHBYekNYLVh6OUFQb1N5VVg5bjNETVpSb1dPZGRKM2ViT2dfTGtNd0dlYmNR0gGmAUFVX3lxTE5JVWNwOXdERXBtV2M5ak9lR1NCNGNvZVdhVXhSalljNjdDdjhpNEM2UGI2cnYya2RNVmZYTFBMekFWcExBTWRlN3lzWUlZUFhSTmk3S25LWXV5Njd1MGJYRW1TczByUmYyUk5rOWpPQUpDdkNLSllyWWJXaGtNZGZ3S2NDVUpmZmdKclNlS1RRNFZGaTA2ZkpHSmdoZ0xJUzIzRHk2bEE?oc=5",
+     "domain": "dw.com"
     },
     {
-     "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZElzblBrUkdNTEpQUzNhSGhYUS1IMmRVTDB3dTFXSHZlNVJPc3VfRmNXbXhBU0lSSUdLMkNhY0xVWG90S3pHblNSS05xUFdnaU45SFlPVnNLZFZFN1RlelZfUHAteXRVbE5ZeVBOZ2g0OHZxaFIzekh6NW5qbXpBbm9MaVdiMHJvaUNtNU43ZXI2UTREbHRmcUR6OUNpY3dZenUzdUFsYWNwUG1JbGlmTjRwWWh6M2M?oc=5",
+     "title": "Video. Google halts Belgian data centre works after officials cite \"illegal construction\"",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDdKR0x5T1ZQNzVlRWEyRUlmRDFHRHNwR2pKdDh0UkZIZHJWREs5SEFrWVFBZmV0S21HUzd3dm9Nd0d6M3N1X1NmZGNmcFFObF9MUHJoOWszaWFONnVoekd2U3Q1cjJaLTgyQzVnMVhVblY2ampwVjM4OTI3UE0ycjZQbEtZQlN6c0JDc3RGMm9fbkdNRm03YlNVdUkyRkw4TGZST1h3Vm1vclpscXJYOXdPNXJNNnRqRENxTWFqcw?oc=5",
      "domain": "euronews.com"
     },
     {
-     "title": "Pakistan confirms Saudi Arabia troop deployment amid ongoing Houthi attacks",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0dMUnozNl9TcW9iUTFBRGZhQ3dJcXZlMjBKMTZUcFc0N3dFWUFVUExoSUlYMjdfOTNUaHNmM0tIU0tPTmFtZUdRa1Vac1o5dmxDal9oZmxpeFMyWm84RGNkM2VFc1plNDdlelFuQWlxUHFTSE5wdUtjTjZVWi10UVlISncycUhJbXoxd1dVNkNmWHlRejlqLTRSNm1NQXg20gGgAUFVX3lxTFBLS2c4dTVFTUJ0M1pydFVPVTlXUkNhX28zVWs2SWZCdmRxUzhCOThGaFRSUGxBcVNQX09GbS1FSEk3MXFxZmctazRSWFFsSHhUV09LUWlxSS16dlgzbGtiaFBYU1JqVmtXWE42cHFHU013b1M1SVFETnFHa1Q2YmpjWDVPREt0ckFXOG00eWlSWm5CZlk5NFZUSVJYbnBSM0k?oc=5",
-     "domain": "dw.com"
+     "title": "Los Angeles faces 'life-threatening' flooding as potent storm brews",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVVPV3A5dlZzTjVyMkdPeDU3LW42eGdQMVJMX2k3NmoxNXZJUndETGhfTVVkbWF0QmgyUGxwRW5sSWpVYVJOOW1ZYl9yYjljbWdabm9jbXJGRHhKTGRIRTk3di1vaG4ydHB5TkNHRUZvVlBPbFdISjJCcEs4YVNSRURlRU4tTTlNS1lmdUlicjYzT2NBX1ozbmhVM00xeF9UdS1pRkwxaUVOV09kTkRFZmpB?oc=5",
+     "domain": "france24.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
+   "count": 0,
+   "capped": false,
+   "tone": null,
+   "headlines": [],
+   "error": false
+  },
+  {
+   "name": "China",
    "count": 10,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Iran’s plan for reopening Strait of Hormuz still on table — top diplomat",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE93LWVrc1NvZDl6RjFERFNXSGRMMERWblVOdW9Fa0FSTEROd0RrRjA2dm5rWGpETzRINjByV2xMWHBiVnFO0gFKQVVfeXFMT3Awd21EZGg2WmR2ZjJKVEUtS3g5eXB4dS1yYjBJejFraXo4RkZtLWxwSU5jYWEzakZtcVpxTmZuOXpxWHhYMjF6UWc?oc=5",
-     "domain": "tass.com"
+     "title": "Urgent: South Korea issues national firefighting mobilization order over wildfire",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGJZTnl0enNhTmY5UXNBbEFDRUxZUjlkeTBOX0hxVUdEUlVTWFJzT090cmg1MTFNbDZkUmpaeG1PZXZ2RS1xNnZDbVB1U2F1OUdWM3NSQlhXYl93cUtnaUdLYlZTV0xSYlJEOW9lWmo3WURzNVA4c3M0ZDJYcTRZSFhxMEJWOU5Da18zNg?oc=5",
+     "domain": "english.news.cn"
     },
     {
-     "title": "Russia-India relations",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01aGxOM0hvY1N2aUQtaklTRnZpYnNFRy1QRkhUemZhQjBPRkdMTWFReGhud1JhTk1YTTQ5LXN0SDA0ZzAteUhFUHpxYm9FeGxTTmtkd1Z3aDUxRUdobHhWV0wweVVzdw?oc=5",
-     "domain": "rt.com"
+     "title": "Super El Nino to intensify global climate disruptions, raising extreme weather risks",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTDNDVU1iS3hycmJLU0pXanF2U0tGX2hVVnBLcU1hM2R5aXY5OWhWNXVJZDJoSXhTYl9FU1pXZWRoT2x3b0ZzMEFTUjBSancxaFVYS0F5Nnc5Z29GN1pwcVV4M1NSUFhkdDl2aUJwaXU1NlFMN1g4WVNkZXNEby14cXhtSE5HQ0NQNjJDcXhreGlsajZfZDJxU2toN2Q4X1AycEtNVVpaWnRqUlQtVW1NdTFvdWxzOEhpekE?oc=5",
+     "domain": "news.cgtn.com"
     },
     {
-     "title": "Dollar rate in Iran first time hit 3 mln rials — website",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wZ1gxNUM3U3dvSmxtVmh1VEN1dS12bFpzd09mX1RKTjlkZ0N6N3hfV0dLX0hTc0NDQlpHa1dxTGpCSlBCUWpvSzZZMjPSAUxBVV95cUxPMGdYMTVDN1N3b0psbVZodVRDdXUtdmxac3dPZl9USk45ZGdDejd4X1dHS19IU3NDQ0JaR2tXcUxqQkpQQlFqb0s2WTIz?oc=5",
-     "domain": "tass.com"
-    }
-   ],
-   "error": false
-  },
-  {
-   "name": "China",
-   "count": 24,
-   "capped": false,
-   "tone": null,
-   "headlines": [
-    {
-     "title": "CGTN | Breaking News, China News, World News and Video",
-     "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFA3a1hKY3dfcFFlWnE1Z0tyUlV3YkNSQWlVM3RJS0pSQ3ExN2c0T2pyVVZ1QjU5dExL?oc=5",
-     "domain": "cgtn.com"
-    },
-    {
-     "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
+     "title": "Opinion | The West won’t admit it, but China’s green factories fill a global void",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVpDdWsxdlk0dW1xVFQ0WjQ1OGtIcFhTVVo3NWlkSkNpWS1pUmFLWWhfbXlnYXhFSUZzNGVCZHRDcEsxUmkyOU9fUEZFRWc0TWZ4OVZ4ZFpwVDY0UWcwcVpYekFkYkxMbjVqX3FjQmNKam9UenNJTGdTYzZSeFBXNU9Wa0lIeS1FVDYyNXk2bVpaLV9NZWtrN2k2R0E5a3YxVkNkbDNJSTluS2E3STluZDdtcXZpTmR00gG4AUFVX3lxTE40dFdVOTlodFV2dlduZkJQNDRDYmt6ci1OSjZkSThBTlVJc09lSTJFUF8xd0JmQ1YyYkVaSzJwWkJraTY3SDJNakx0UlRWNFdDYlhaX0FYQU1MVGRBQzItdEJiUVNtc3l0RFhYanZDYmZycU1LcjZ0WEhyeFVvOE02WVJGTXJNdFotZU5BVzhTRVVQNUV3SkRCa0tQUkdvdHpybEpwbTlPcXlVaG9Sd3N6UlgydUlFRXY?oc=5",
      "domain": "scmp.com"
-    },
-    {
-     "title": "Saudi-led coalition strikes Yemen as Houthis threaten Red Sea ports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON2RXNzQ0eGxoMzN3UTF4dVg0M3hUbENOVnoyc3Z2NkpmclE4YnlHajFTNmJUVDR1Zkd4OHRfUTk3djZfLVQ0QmtPTjN4NnVRS2lHVzJCeDFHN3VKam9CbGpyRHhnWFVIRjVMbUhRSWV4RWJ2Uk1GTkZSZmIyNFJZWWdzUzdYRnVsTnlKUkdxa05ZZlV4ck5pUVRRNUJLNlVHOXpDNVIxcGNIWUxyMHZ6MnpuRUlmNUxIX0RyampEaDRLVHgycnk1cnhyUzU0U0E?oc=5",
-     "domain": "newseu.cgtn.com"
     }
    ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 100,
-   "capped": true,
+   "count": 9,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5",
+     "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE1Bdm1UWHM2Y3JscGdrSlEwTFZaM2ozOVQ1RlU5RHhDbW9FMVlWeE1TUjNhY09fQ0VMZzZPbXo4ZlRWaG5ucnlURmQ4dGtEMVZ0NDRVY1lPckdhQnFURzNBZ0JjS2wxcWdyTVF0QmFPX0JXdm1NcFpxMEYzdmVDR1lfZzF3Y1ZqUWYzYVNZUkIyTDRGLXhsQzRXbkN3RGIxejdMLVYxRDhwS0V2MXBWR1BnSk9XejDSAbwBQVVfeXFMT19lemw2SkpnUFc2UVU3b0hVYkRQbjlxanJoNnB4Rm1JR0E4X0hHcGVVMlJWYV84bW5DOTVBSU1DaWxYSjJiU0Zyb183aU9sWVlyT2s3dzBiNDhmcVh2ZnJ6T0daWE5POWozbmNUcEtMU2o5RW5zajVWSEhhM05RYUVkUVhwaDJ3aDVYc1JtOGRZd203UVFNODRSVWh4ZjBCdllsU2dDdmFXRUFTcXBxUHFrdzRaZU5md0ZvdXI?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "Amid war failures, Iranian passes bill allowing non-clerics to be intelligence minister",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWpWNHZmRm5TLV9IQ2Zva0V4UDJ3SHdYUXB2cHdPOEdXMUFhRGpqMWZiMjlvZVFJM1dSZFZ6SE1HZjI3VEhSajYtWHZ4MjcwVExOU0dSWFhEMTVvd3A2dnNEdVByekhNbDFlMVZzSE5UZU1aYVAyZVlaVUJvS2ZDNE5qclU4eGgyajBBbUE4LUNaVVh0WEM3ak5sWmd4YUNoZUJLcl81ejRWNDBoTUtCeno1NnhxRXRq0gG-AUFVX3lxTE1GWlZDaHV6bUxlem1Qakc5ZzUzZnFBWlpTUWlacEtPSmlOQ2oxYWdhTUVWVFBsdnRvd180MDF2YmRRdm9lb014dlhaTGo2a0RvMmtVQnhaX3c1SFhBQ1FvaUxEdFlXMlE2R2pmbURRdk5JVmdBQl9MNTNaaW1ySUhsdHFxR1hhRlVBUTJHcVA2V2d5SHlBRzlTaUVrQ2M1R2kxTFFjUHk1NWU4SEFXbnFSRUdySV9uODBXd3lsS0E?oc=5",
+     "title": "Authorities name 973 soldiers, 70 police officers killed in Gaza war",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmVsV01qRnRXZmhxdnRzUXk3cUNubTJkQWlZV2x3S1JfajUzTG9qaWdMZllhdFh2czF0dVNWTUNwTnpQTGE3ZkpiNEVFT2l3MU9RVXlwTzRwTl9EUzgxY0x4cUM0dzFPVkFvZjhUZHhRMGVfZ1NfZTFMR2VMeHkzeUZiQWR0eklwVDdHWWlLd0tOelo4TWUyZkc4R1NDSEZrRXY40gGoAUFVX3lxTE9pa3pIcXVfNERjM096U05aai1tWVJMQnVMbWIxV3VseG1xX1ZOS202UlFNUHFUTU5vWkRpZnlCbGlmZmVZLU5Fal9pd3oxVkxMaFdBVVFNTVVqQ0pnWk5lX19SZE1IZVQ3eWxfbllYZ2R0UGVhZVlnYmZBLWluaGZxS3luVGNELUlMYTNBenNadE1JbWZnbzZ1ajA3UHFfczJNbFNmOXBrSw?oc=5",
      "domain": "timesofisrael.com"
     },
     {
-     "title": "Beyond Gaza: The Syrian Lives Israel Saved, and the Story Nobody Tells",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjhTLTQ5UGNkRHBoenRJNlhEZ3M2X2xZMHBPVEszbHBTYXpocXJISkpsWXUzZVBZSk1HeVpjc253b0JpUXR3Wk1hbURfRUVLVmRfamEtckgwcVhPRzUtVEZ1N0prdE5nRkYwcUtGVE9DWXp2aFRvZjh6VXg4LUJiUWs2Vk1HdW8tVFNXRGRqSE12MUM2dE40OFZTc2UzU0x0OW9J?oc=5",
-     "domain": "blogs.timesofisrael.com"
+     "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDNfcWdUNXZlcFNDR0tpc3VyaUMybEdnREtRbENXTUNVTkduN3ZuN0RyMy1ZeGt0SEFOTURYY0JLVEYyVDdiaWdpeTNrRFQyTXVBRjZISkUza29OZFR6MkxJZTFPRWI0anRFZ0Z0dWFmdTdmWTY0Y2VYdTBtZ2FDUzVrZlh4VEFTTDdRekl4QldIMzNfazFIcGlIWFZrbUdTUmp0WjJmUldHUdIBrwFBVV95cUxOVjdNamtkeHBCRUtsRkw3a1VhM0NnajlXWEVGZXh5VlZVMnNqSDJUYkdwVDloUEp1V2U3aDRsWU9ZaWhVRWVrdkFjUlFmelVjei1ZNjR6LUZ1NlFYRXFkSzNJT0VWam5FWF91V2RzWGtpdUt1bUJzQlRWVFhveDZZVFdjQ0RnRFhBUUQ1NWo2OGY3UkJoQmw4OUVWOGJOd0ppVG5zT0xNWGNJenRmVV9J?oc=5",
+     "domain": "aljazeera.com"
     }
    ],
    "error": false
@@ -140,42 +108,42 @@
    "tone": null,
    "headlines": [
     {
-     "title": "OPEC+ To Keep Oil Output Unchanged For First 3 Months Of 2027 Amid Iran War",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHFHYXdNRTlLZHJVRkRrQl9qNkZUMlpjRm5yUXNEODFnTG8zakkycVN2ZmE2WUszckVCY1YyTU1jNTBhNGprYVNrTHVXdlBFTE9vVGVCWnEyOHFrdW5RYWYxcUh6UHAtckpwMHl2QXF1dlBSdEl1U2M0ekN6NHJLNzd0aF9wblJJeWVHM0YwdjhSVTRRWkxXYzBycVJkcnJVeUJOR0Y4VGoxWnRWQktSUWRCOXdoQdIBvgFBVV95cUxQcDBBYk03TlZUR0QzbkppdlZ4RVVyY2dNOHY2alR4Y1RMNk10Tl9tNnMzTlhxY3lGUjZIWEZoYnEtS2lQQ21sR2tBQW5BeHFTZEtmbk9mb1VybTlQcVhwNWExN3NoV2tKLVV3WUNFVWJtYV9mT1V2QWZQZGstMkRnSDF1U0FOYm5ZWnNaNWFJSnRYVFF3enJqVWp0ekNOTUhXY2xXZDVFaFBiVnNuRmluMXlucHlGN3dERGUzSTZ3?oc=5",
-     "domain": "ndtv.com"
-    },
-    {
-     "title": "‘Because it never happened’: SpaceX calls report on Iran's alleged Starlink use 'patently false'",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR0tmOG0yU3FhcFM5ak5wTnpiTDFEN2dzdmQtVENaWkVZUzJqLXZkZllzeGhIa3pDU2VXSkFvcWZROU8ta0tPdFR5UDdQb3ppblgzb2QycVU5TUM3YmFVbTNkb3F4Ti1BQUZuWV9vZlJsRjQtaXZ6Mlc4Ymt6WV92WGNtRXlOTlVUQU1XVURRS1dpWVJyTmVzeHA1WFZyNHNHWHl1bXFYV3ZpWDRUWlJZRDRnaG9MajdaX2R0RWFJeThHRUNUSlhDaGh2NDh1OVJjX1pEU0lwQUdmWktFQ2tEZnZJX1B4dG41elVuVWluU3FMekXSAfgBQVVfeXFMTXF2b0Z0TlF6ZTBWRXVhOFJpNUIwMGpyOHk5dklrWDdycjdqT0ZlQWVaTXg4UmlpWGcxcG4tZksyYmZzT3l4TEtXcmVLX19RZUdjdmgyMXpfWm1TckNkelJwOXNvb2pZRjBWNjFjWERIczV3R3pjZUNZbEZJRmh5cnZ1OUNza19PcS1iYXdVY1JwOHJRZHhQOFdNbFMwazFYVWZ1RUk5ak9ZVmZVQjRSQXZ3SDRnYU8tVDFkMmhSeHdldm03a1hqX3BlVGhkOHQ1b2lSMHRiWDFIazlHV3hlT01QcG5BUjZOOC1HN3VWNmVNSF9Rd0J0aXA?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    },
-    {
      "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5faDBiWWpLa3cyS3BWYU1RQ3BrQmt2b0d4dnp0ZjRvTWZPdndZeGNzdzV0OTF3OXlCa3A3akhB?oc=5",
      "domain": "thehindu.com"
+    },
+    {
+     "title": "'Future of Asian cricket cannot be defined by a few nations': Mohsin Naqvi outlines vision; Rising Stars",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPV3R1NloyUDY5MVhuc1N3RUVWLVRydG05RXUzc2NOV3Naa0JKWHFBcHE4Qmtab1dsZksxb3BTaEdzTF9wVzBrTjZHZTV6SW4wRnNtelJjVVM1N2gxZ3hZeFV1TlEzS3FBSWVMU1VZWmI5enNWVG5VdW5fakZYckhPSWttaGFibk81NFVsOVU1Q09TZm00OWpDUUZnaHoxdWtwc1dmRmNLSUdoT01nVTN6RFh3MmJLa09DU0xBLUtZS3JrQmRVcDVMczd6VXNERHhYRFVSc29KNHVfcWE3YVR5R0pLZHNlX3RlVFZ2c2k3c0xrU3JyZmZKa1h1MW1VRFZBMm1XQ3Z2V05zM1BhWFJUdFdwNXFzNm1xN1I4aXMwU1U4dVlNSlljLWNvWlMxNTRFUEdzcG9IbFE1QdIBvwJBVV95cUxNY3pfTDd2aGJqMmwxR2NPd3EyQTVxWV9POFhhTEZORDhmY2wtbzYwekhqMFQ2b3ZUZ2NjRHlycERPbmpwV0VhaEkzNFl4TjAwM1h3NE01a3NhNy10RWJleTBDVWMzUWZuUXp3QTBFWTJtYW93dHgwR25fcVVLX3dGcjgtNlV2bC1mTjhCNjRsYjJCVUVWcENIQy1QQWFzMTVWcjVsQ1Z5VGduVThfeElxOEdtSl9rMEluSDdxSGFhUVpFelNvREpkU1JTRmZmTS1hMjk5RENjWEFnZkNKQ0djVm5QMnBqV2k3aW41c29jQkp6S1Y2VHJ0M2ZaY0lQRXB2T2RlOGRHeFNnSlRSdXpjS1VKWUVPdHJJWF9kblRBNlRTQlNSVG5BbU1oUTh6bS1jVEJRLUFNZy00dDNtT0Nv?oc=5",
+     "domain": "timesofindia.indiatimes.com"
+    },
+    {
+     "title": "India stresses domestic needs, says Ganga water treaty lapse is no rupture",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUVab0FiMVc0NzZPZkhJWkd3QUM3dkI5UFhFZzBWUzI1ajluV2FmWXI4RE9HZmphVVFwUV9VcGRNWDhKcjkyTkpUZFhTczJZdzh0UFdNTDA3YUZNU3JhSm9OU1JEeHhadktYaVR1S1pNZ2tNdGVGRjA2NGdjRWRDM2dwamRSRGt3UUhwVEpFSEtfRFhMOU93N2l0S0pYb2xhbURHU1lsNFVPTXgyT2liX3JxbWV0TmRYVU5zS01OazZUSXp0WkU2Ny1kSTdvZXg1OW1KckVleEbSAd4BQVVfeXFMUFE3SkM0UTRBRlVKN1FPSV93RkxVbmU4SEpkMm9QQm85UkF2cTBydHc0Wi1lbGNYOVNsOVJjOHA1ZktQcVE3RUNGc3kxRUlZZTRPdGZBNmRfc3hhSUVqQm5LTVBKQ0dubko1RVgwZFRncHRuWkpmdlBYOGJuLXFTUFJkTHdtOW1qLUdqSkpzRmV4OHMzQjhxblZXNkRMaGlqaWZVbHQtSm5GOEcwZHlVbGE5Qi10MGdlaG9ObUtkU2F1SThqTTdOOGl4NkdSN1BZdVlLb1lzRU94Um5fVm5n?oc=5",
+     "domain": "timesofindia.indiatimes.com"
     }
    ],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 3,
+   "count": 76,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Iran reportedly used Starlink satellites in attacks on US forces",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmZUcDVpeEgtOVZ0T0FTNVl0d3JoeUlMQ3R2bjNjclFwbnNxTnJzWmVyRTVwdFRnVHZQUHMzWERTeEtYM3dVbXhoNlVqUHNIMkJKd2Z0Z2t1NW1tWmFGY1Z0SmY1R3lZVU9YTXJZZXBWYVZzdTVZZ0hWS3NOM0VhRDlJei1abkhCNkN3aWY4VDVlNXZpdThjUkNGa3dfRGJid3VfYmZxWUVRVV9VMmkzZFdYMEtYUQ?oc=5",
-     "domain": "news24.com"
-    },
-    {
-     "title": "Iran says US drone struck fishing boat in Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaS1PQ3JYVWExZUxUcXJUR0lQZlpsR0RObmRlczRSLWl0aEYyYmFpWVhId2cwUWdwclk2VXc3U25tOHVyOHpySWJ5UjIxR3JkYUMzOXM0V0gzaENwU1MwTHZKbElvdVZ6czFyYzVfRW5BVnZTZGQ5YWtYT2liSWNyUEtpTTZxMGY3ekdlR2RCbFVoRU01S3V6VWc2SUhST2NKT3NpUDVwYW1pQQ?oc=5",
+     "title": "2027: Political campaign director shot dead in Rivers",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUpnMW9OYk9KUTU1ajJKOGpMSWE4dElpUDhMazZmcUd4T051WE1VOFR0LS1IRXJzVEdVTDR5Vk1kQjBiRzNIZEZKVVNPT1BkZUVxVGY5SzgwZzd1eTk0UGpyN1dpT3BaSEQzX3FUNzktSEFZMFBFUDkxejJhMEVWR0RwSk16ektOU0VSeE5JUXlFUEdpQVRucEJFM3d2cTE0WmxNMGdPeXNsaHdLU25kU0pBUFM3ZVU4a2l6RTJZaGdpR1E?oc=5",
      "domain": "premiumtimesng.com"
     },
     {
      "title": "EDITORIAL: The Failure of COP31: Implications for Nigeria, Africa, and COP32 in Ethiopia",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNmhZbS0wQlV0OW9aUzFvSUxvano5MWFWWkVZTVBubnR3WmFHbWpZN05teENOSjJzOVVGVHNnLUdsSEFscGdfNEgySkV4N05CZC1RMU8zb1VnZXB3M1M1YV9kS1dIaFZULUZTSGxwOUE1eVAyY0VjcXE5SThpbjdmSFVBM3hib3YwLUpwWkE2SmVKOGhTSnBSeEFfOVk0d25MQmhCdXg2aE1CSGEtME9Lc2VOdUNHdVVGaDZaRkVaeWRCLTJBRERuSkhyUXlJR19lc0hvRnFCUUFURzEwbkE?oc=5",
+     "domain": "premiumtimesng.com"
+    },
+    {
+     "title": "‘I’ll deal with you if you don’t vote for APC in 2027’ – Governor threatens residents",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBud3plQmYzekhRb3E0a25FMHdVMEE1MG1LMXhIMDZ2T0FxUjhEaEV3dHZ4V2JXR3RRUE9TSDEtVl8?oc=5",
      "domain": "premiumtimesng.com"
     }
    ],
@@ -183,15 +151,21 @@
   },
   {
    "name": "Latin America",
-   "count": 0,
+   "count": 1,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Brazilian Surgeon Develops Transplant Technique That Leaves Patients With Two Hearts",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTW9OOUNNdDZsTS0xUGtJN1BTdDFwdFpPNFA1R0FPeDh1amZkY3ZSSmZ3U3k5SmxJaFNOOEIxakVXVmZjR0k0d1ZaR2FHeHhib2FMZ25rV3Y1Q1Q4bzlQeVlEQ1lia1RiZWpSRUZoNzB3WVRuS1JMZ1BHeFczeURPUmFzdW95TVFtNTBtYU52Y2E4TzVnTHQtQlhaVHpjSjlTbmFFM2ZZbzVldjBqTGItV2xoUE4tZ0FDQVBqTl9oMjQyZDB3LVEydUZCb0JpdUdjS3VrOTNERlF0OWV4Z1JpQy10UHhGYWwtWURFNU9zcEMxRzFq?oc=5",
+     "domain": "www1.folha.uol.com.br"
+    }
+   ],
    "error": false
   }
  ],
  "framing": {
-  "text": "The US, Europe, and Middle East emphasise Pakistan's military deployment to Saudi Arabia in response to Houthi attacks, with the US uniquely highlighting Iran's troop positioning on strategic islands. Russia focuses on Iran's separate diplomatic efforts regarding the Strait of Hormuz and unrelated economic matters. China reports on the broader Red Sea conflict. India and Africa mention alleged Iranian use of Starlink technology in attacks. The UK and Latin America show no coverage of this story in the timeframe.",
+  "text": "European coverage emphasises Los Angeles storm impacts alongside infrastructure and policy stories, with 74 articles in 24 hours. China's ten articles focus on extreme weather risks and El Niño effects, alongside geopolitical framing of climate action. The Middle East and India have minimal extreme weather coverage despite having articles on other topics. The UK, US, Russia, Africa and Latin America show little or no direct coverage of extreme weather events in the sample.",
   "model": "claude-haiku-4-5"
  }
 }
