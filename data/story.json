@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01T02:17:33Z",
+ "generated": "2026-12-02T02:44:02Z",
  "window": "last 24 hours",
- "source": "GDELT and Google News",
- "topic": "Extreme weather",
- "focus": null,
+ "source": "Google News",
+ "topic": "Food crisis",
+ "focus": "Sudan",
  "regions": [
   {
    "name": "UK",
@@ -19,30 +19,14 @@
    "capped": false,
    "tone": null,
    "headlines": [],
-   "error": true
+   "error": false
   },
   {
    "name": "Europe",
-   "count": 74,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund It",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVpMN28zWVpPYkxTa202VEZMN1NLYndLNXN3V21jVzhwbFpVQjVqdGZGbGVycmpKckVOaDJQWXcwVXRxQ3JtaWVRMFVHcFpWMlpDZE5RaEcwelpTa2ZVTXRVTVdwMDVMbS1fb3U4dmgxTjM0SFpaN2lTeHBYekNYLVh6OUFQb1N5VVg5bjNETVpSb1dPZGRKM2ViT2dfTGtNd0dlYmNR0gGmAUFVX3lxTE5JVWNwOXdERXBtV2M5ak9lR1NCNGNvZVdhVXhSalljNjdDdjhpNEM2UGI2cnYya2RNVmZYTFBMekFWcExBTWRlN3lzWUlZUFhSTmk3S25LWXV5Njd1MGJYRW1TczByUmYyUk5rOWpPQUpDdkNLSllyWWJXaGtNZGZ3S2NDVUpmZmdKclNlS1RRNFZGaTA2ZkpHSmdoZ0xJUzIzRHk2bEE?oc=5",
-     "domain": "dw.com"
-    },
-    {
-     "title": "Video. Google halts Belgian data centre works after officials cite \"illegal construction\"",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDdKR0x5T1ZQNzVlRWEyRUlmRDFHRHNwR2pKdDh0UkZIZHJWREs5SEFrWVFBZmV0S21HUzd3dm9Nd0d6M3N1X1NmZGNmcFFObF9MUHJoOWszaWFONnVoekd2U3Q1cjJaLTgyQzVnMVhVblY2ampwVjM4OTI3UE0ycjZQbEtZQlN6c0JDc3RGMm9fbkdNRm03YlNVdUkyRkw4TGZST1h3Vm1vclpscXJYOXdPNXJNNnRqRENxTWFqcw?oc=5",
-     "domain": "euronews.com"
-    },
-    {
-     "title": "Los Angeles faces 'life-threatening' flooding as potent storm brews",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVVPV3A5dlZzTjVyMkdPeDU3LW42eGdQMVJMX2k3NmoxNXZJUndETGhfTVVkbWF0QmgyUGxwRW5sSWpVYVJOOW1ZYl9yYjljbWdabm9jbXJGRHhKTGRIRTk3di1vaG4ydHB5TkNHRUZvVlBPbFdISjJCcEs4YVNSRURlRU4tTTlNS1lmdUlicjYzT2NBX1ozbmhVM00xeF9UdS1pRkwxaUVOV09kTkRFZmpB?oc=5",
-     "domain": "france24.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
@@ -55,117 +39,47 @@
   },
   {
    "name": "China",
-   "count": 10,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Urgent: South Korea issues national firefighting mobilization order over wildfire",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGJZTnl0enNhTmY5UXNBbEFDRUxZUjlkeTBOX0hxVUdEUlVTWFJzT090cmg1MTFNbDZkUmpaeG1PZXZ2RS1xNnZDbVB1U2F1OUdWM3NSQlhXYl93cUtnaUdLYlZTV0xSYlJEOW9lWmo3WURzNVA4c3M0ZDJYcTRZSFhxMEJWOU5Da18zNg?oc=5",
-     "domain": "english.news.cn"
-    },
-    {
-     "title": "Super El Nino to intensify global climate disruptions, raising extreme weather risks",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTDNDVU1iS3hycmJLU0pXanF2U0tGX2hVVnBLcU1hM2R5aXY5OWhWNXVJZDJoSXhTYl9FU1pXZWRoT2x3b0ZzMEFTUjBSancxaFVYS0F5Nnc5Z29GN1pwcVV4M1NSUFhkdDl2aUJwaXU1NlFMN1g4WVNkZXNEby14cXhtSE5HQ0NQNjJDcXhreGlsajZfZDJxU2toN2Q4X1AycEtNVVpaWnRqUlQtVW1NdTFvdWxzOEhpekE?oc=5",
-     "domain": "news.cgtn.com"
-    },
-    {
-     "title": "Opinion | The West won’t admit it, but China’s green factories fill a global void",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVpDdWsxdlk0dW1xVFQ0WjQ1OGtIcFhTVVo3NWlkSkNpWS1pUmFLWWhfbXlnYXhFSUZzNGVCZHRDcEsxUmkyOU9fUEZFRWc0TWZ4OVZ4ZFpwVDY0UWcwcVpYekFkYkxMbjVqX3FjQmNKam9UenNJTGdTYzZSeFBXNU9Wa0lIeS1FVDYyNXk2bVpaLV9NZWtrN2k2R0E5a3YxVkNkbDNJSTluS2E3STluZDdtcXZpTmR00gG4AUFVX3lxTE40dFdVOTlodFV2dlduZkJQNDRDYmt6ci1OSjZkSThBTlVJc09lSTJFUF8xd0JmQ1YyYkVaSzJwWkJraTY3SDJNakx0UlRWNFdDYlhaX0FYQU1MVGRBQzItdEJiUVNtc3l0RFhYanZDYmZycU1LcjZ0WEhyeFVvOE02WVJGTXJNdFotZU5BVzhTRVVQNUV3SkRCa0tQUkdvdHpybEpwbTlPcXlVaG9Sd3N6UlgydUlFRXY?oc=5",
-     "domain": "scmp.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 9,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeE1Bdm1UWHM2Y3JscGdrSlEwTFZaM2ozOVQ1RlU5RHhDbW9FMVlWeE1TUjNhY09fQ0VMZzZPbXo4ZlRWaG5ucnlURmQ4dGtEMVZ0NDRVY1lPckdhQnFURzNBZ0JjS2wxcWdyTVF0QmFPX0JXdm1NcFpxMEYzdmVDR1lfZzF3Y1ZqUWYzYVNZUkIyTDRGLXhsQzRXbkN3RGIxejdMLVYxRDhwS0V2MXBWR1BnSk9XejDSAbwBQVVfeXFMT19lemw2SkpnUFc2UVU3b0hVYkRQbjlxanJoNnB4Rm1JR0E4X0hHcGVVMlJWYV84bW5DOTVBSU1DaWxYSjJiU0Zyb183aU9sWVlyT2s3dzBiNDhmcVh2ZnJ6T0daWE5POWozbmNUcEtMU2o5RW5zajVWSEhhM05RYUVkUVhwaDJ3aDVYc1JtOGRZd203UVFNODRSVWh4ZjBCdllsU2dDdmFXRUFTcXBxUHFrdzRaZU5md0ZvdXI?oc=5",
-     "domain": "aljazeera.com"
-    },
-    {
-     "title": "Authorities name 973 soldiers, 70 police officers killed in Gaza war",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmVsV01qRnRXZmhxdnRzUXk3cUNubTJkQWlZV2x3S1JfajUzTG9qaWdMZllhdFh2czF0dVNWTUNwTnpQTGE3ZkpiNEVFT2l3MU9RVXlwTzRwTl9EUzgxY0x4cUM0dzFPVkFvZjhUZHhRMGVfZ1NfZTFMR2VMeHkzeUZiQWR0eklwVDdHWWlLd0tOelo4TWUyZkc4R1NDSEZrRXY40gGoAUFVX3lxTE9pa3pIcXVfNERjM096U05aai1tWVJMQnVMbWIxV3VseG1xX1ZOS202UlFNUHFUTU5vWkRpZnlCbGlmZmVZLU5Fal9pd3oxVkxMaFdBVVFNTVVqQ0pnWk5lX19SZE1IZVQ3eWxfbllYZ2R0UGVhZVlnYmZBLWluaGZxS3luVGNELUlMYTNBenNadE1JbWZnbzZ1ajA3UHFfczJNbFNmOXBrSw?oc=5",
-     "domain": "timesofisrael.com"
-    },
-    {
-     "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDNfcWdUNXZlcFNDR0tpc3VyaUMybEdnREtRbENXTUNVTkduN3ZuN0RyMy1ZeGt0SEFOTURYY0JLVEYyVDdiaWdpeTNrRFQyTXVBRjZISkUza29OZFR6MkxJZTFPRWI0anRFZ0Z0dWFmdTdmWTY0Y2VYdTBtZ2FDUzVrZlh4VEFTTDdRekl4QldIMzNfazFIcGlIWFZrbUdTUmp0WjJmUldHUdIBrwFBVV95cUxOVjdNamtkeHBCRUtsRkw3a1VhM0NnajlXWEVGZXh5VlZVMnNqSDJUYkdwVDloUEp1V2U3aDRsWU9ZaWhVRWVrdkFjUlFmelVjei1ZNjR6LUZ1NlFYRXFkSzNJT0VWam5FWF91V2RzWGtpdUt1bUJzQlRWVFhveDZZVFdjQ0RnRFhBUUQ1NWo2OGY3UkJoQmw4OUVWOGJOd0ppVG5zT0xNWGNJenRmVV9J?oc=5",
-     "domain": "aljazeera.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "India",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5faDBiWWpLa3cyS3BWYU1RQ3BrQmt2b0d4dnp0ZjRvTWZPdndZeGNzdzV0OTF3OXlCa3A3akhB?oc=5",
-     "domain": "thehindu.com"
-    },
-    {
-     "title": "'Future of Asian cricket cannot be defined by a few nations': Mohsin Naqvi outlines vision; Rising Stars",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPV3R1NloyUDY5MVhuc1N3RUVWLVRydG05RXUzc2NOV3Naa0JKWHFBcHE4Qmtab1dsZksxb3BTaEdzTF9wVzBrTjZHZTV6SW4wRnNtelJjVVM1N2gxZ3hZeFV1TlEzS3FBSWVMU1VZWmI5enNWVG5VdW5fakZYckhPSWttaGFibk81NFVsOVU1Q09TZm00OWpDUUZnaHoxdWtwc1dmRmNLSUdoT01nVTN6RFh3MmJLa09DU0xBLUtZS3JrQmRVcDVMczd6VXNERHhYRFVSc29KNHVfcWE3YVR5R0pLZHNlX3RlVFZ2c2k3c0xrU3JyZmZKa1h1MW1VRFZBMm1XQ3Z2V05zM1BhWFJUdFdwNXFzNm1xN1I4aXMwU1U4dVlNSlljLWNvWlMxNTRFUEdzcG9IbFE1QdIBvwJBVV95cUxNY3pfTDd2aGJqMmwxR2NPd3EyQTVxWV9POFhhTEZORDhmY2wtbzYwekhqMFQ2b3ZUZ2NjRHlycERPbmpwV0VhaEkzNFl4TjAwM1h3NE01a3NhNy10RWJleTBDVWMzUWZuUXp3QTBFWTJtYW93dHgwR25fcVVLX3dGcjgtNlV2bC1mTjhCNjRsYjJCVUVWcENIQy1QQWFzMTVWcjVsQ1Z5VGduVThfeElxOEdtSl9rMEluSDdxSGFhUVpFelNvREpkU1JTRmZmTS1hMjk5RENjWEFnZkNKQ0djVm5QMnBqV2k3aW41c29jQkp6S1Y2VHJ0M2ZaY0lQRXB2T2RlOGRHeFNnSlRSdXpjS1VKWUVPdHJJWF9kblRBNlRTQlNSVG5BbU1oUTh6bS1jVEJRLUFNZy00dDNtT0Nv?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    },
-    {
-     "title": "India stresses domestic needs, says Ganga water treaty lapse is no rupture",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUVab0FiMVc0NzZPZkhJWkd3QUM3dkI5UFhFZzBWUzI1ajluV2FmWXI4RE9HZmphVVFwUV9VcGRNWDhKcjkyTkpUZFhTczJZdzh0UFdNTDA3YUZNU3JhSm9OU1JEeHhadktYaVR1S1pNZ2tNdGVGRjA2NGdjRWRDM2dwamRSRGt3UUhwVEpFSEtfRFhMOU93N2l0S0pYb2xhbURHU1lsNFVPTXgyT2liX3JxbWV0TmRYVU5zS01OazZUSXp0WkU2Ny1kSTdvZXg1OW1KckVleEbSAd4BQVVfeXFMUFE3SkM0UTRBRlVKN1FPSV93RkxVbmU4SEpkMm9QQm85UkF2cTBydHc0Wi1lbGNYOVNsOVJjOHA1ZktQcVE3RUNGc3kxRUlZZTRPdGZBNmRfc3hhSUVqQm5LTVBKQ0dubko1RVgwZFRncHRuWkpmdlBYOGJuLXFTUFJkTHdtOW1qLUdqSkpzRmV4OHMzQjhxblZXNkRMaGlqaWZVbHQtSm5GOEcwZHlVbGE5Qi10MGdlaG9ObUtkU2F1SThqTTdOOGl4NkdSN1BZdVlLb1lzRU94Um5fVm5n?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 76,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "2027: Political campaign director shot dead in Rivers",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUpnMW9OYk9KUTU1ajJKOGpMSWE4dElpUDhMazZmcUd4T051WE1VOFR0LS1IRXJzVEdVTDR5Vk1kQjBiRzNIZEZKVVNPT1BkZUVxVGY5SzgwZzd1eTk0UGpyN1dpT3BaSEQzX3FUNzktSEFZMFBFUDkxejJhMEVWR0RwSk16ektOU0VSeE5JUXlFUEdpQVRucEJFM3d2cTE0WmxNMGdPeXNsaHdLU25kU0pBUFM3ZVU4a2l6RTJZaGdpR1E?oc=5",
-     "domain": "premiumtimesng.com"
-    },
-    {
-     "title": "EDITORIAL: The Failure of COP31: Implications for Nigeria, Africa, and COP32 in Ethiopia",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNmhZbS0wQlV0OW9aUzFvSUxvano5MWFWWkVZTVBubnR3WmFHbWpZN05teENOSjJzOVVGVHNnLUdsSEFscGdfNEgySkV4N05CZC1RMU8zb1VnZXB3M1M1YV9kS1dIaFZULUZTSGxwOUE1eVAyY0VjcXE5SThpbjdmSFVBM3hib3YwLUpwWkE2SmVKOGhTSnBSeEFfOVk0d25MQmhCdXg2aE1CSGEtME9Lc2VOdUNHdVVGaDZaRkVaeWRCLTJBRERuSkhyUXlJR19lc0hvRnFCUUFURzEwbkE?oc=5",
-     "domain": "premiumtimesng.com"
-    },
-    {
-     "title": "‘I’ll deal with you if you don’t vote for APC in 2027’ – Governor threatens residents",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBud3plQmYzekhRb3E0a25FMHdVMEE1MG1LMXhIMDZ2T0FxUjhEaEV3dHZ4V2JXR3RRUE9TSDEtVl8?oc=5",
-     "domain": "premiumtimesng.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Latin America",
-   "count": 1,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Brazilian Surgeon Develops Transplant Technique That Leaves Patients With Two Hearts",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTW9OOUNNdDZsTS0xUGtJN1BTdDFwdFpPNFA1R0FPeDh1amZkY3ZSSmZ3U3k5SmxJaFNOOEIxakVXVmZjR0k0d1ZaR2FHeHhib2FMZ25rV3Y1Q1Q4bzlQeVlEQ1lia1RiZWpSRUZoNzB3WVRuS1JMZ1BHeFczeURPUmFzdW95TVFtNTBtYU52Y2E4TzVnTHQtQlhaVHpjSjlTbmFFM2ZZbzVldjBqTGItV2xoUE4tZ0FDQVBqTl9oMjQyZDB3LVEydUZCb0JpdUdjS3VrOTNERlF0OWV4Z1JpQy10UHhGYWwtWURFNU9zcEMxRzFq?oc=5",
-     "domain": "www1.folha.uol.com.br"
-    }
-   ],
+   "headlines": [],
    "error": false
   }
  ],
  "framing": {
-  "text": "European coverage emphasises Los Angeles storm impacts alongside infrastructure and policy stories, with 74 articles in 24 hours. China's ten articles focus on extreme weather risks and El Niño effects, alongside geopolitical framing of climate action. The Middle East and India have minimal extreme weather coverage despite having articles on other topics. The UK, US, Russia, Africa and Latin America show little or no direct coverage of extreme weather events in the sample.",
-  "model": "claude-haiku-4-5"
+  "text": "No regional framing can be compared, because none of the nine regions returned any headlines on the Sudan food crisis in the past 24 hours. The UK, US, Europe, Russia, China, the Middle East, India, Africa and Latin America all show no coverage. Any differences in emphasis would therefore have to come from a later search that finds articles, so this comparison cannot yet say how the story is framed in each region.",
+  "model": "claude-haiku-5-5"
  }
 }
