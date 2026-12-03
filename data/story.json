@@ -1,24 +1,56 @@
 {
- "generated": "2026-12-02T02:44:02Z",
+ "generated": "2026-12-03T07:31:21Z",
  "window": "last 24 hours",
  "source": "Google News",
- "topic": "Food crisis",
- "focus": "Sudan",
+ "topic": "War and conflict",
+ "focus": "Ukraine",
  "regions": [
   {
    "name": "UK",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIQWtUYTF5UXhuWlpkMGVLZzNxVUxmMnN0QXB5WTVCcFp4b1dxaHdoemdNLUloQkJNMDg5WlotMzNQbnJiaWVsVlFERlc1TDZkclR6MnNkTHRHczBpVVE?oc=5",
+     "domain": "bbc.co.uk"
+    },
+    {
+     "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+     "domain": "theguardian.com"
+    },
+    {
+     "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
+     "domain": "theguardian.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "US",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVNQR3JVbXdEdTZZODZIMmw0SnhJUHBxd1dMRE93RXloZTVRandFbDB1cWFTYWRiR1dmQ1NscThEMUI3QmJDMEU4NW9QMGUzMHI2MHFCZlFRUFRWcENIdS1MclljYnltQ2dZQUpCb09UcFNubnlwWjNQN0I5RTJOd3k5cmd6cTB0VVJaMG82dFhUTjd6aHFtX0dwNHE?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
+     "domain": "apnews.com"
+    },
+    {
+     "title": "Rubio warns Democratic effort to defund Iran operations puts US troops in danger",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNU9BWG9oVENWZTNXNWEtMGx1Ry1vSDVJZ3dxSXJ1Wk9BRG1PV3JmLVpQeFRSb2lNRHRTY2ptNUt3Z2JFYnB6bkpITTMtOHVsNmdiamhUdXhtU2tCUmtjbXdPSDdSZjVNZGRnRnBULVBkcUs4SHpyRHlET1JFWXIyaklIdURZdzdYclp4ZGU2VHY3TlRoVGR5anBOY1paNkRienFNSEVpbWF5TEnSAbABQVVfeXFMTkIyQ1BadVpNVGJMM3lwLTlaRld0MzBRamtvZ0pZUE9FR3d3SnZ3Ui1vcWdtVWZVVmd5NDBtRVVJN29GZ1FuVG9jR1drdk5paGE1cXIwY2hKQnYyYURNbzJzTF9iMDdKV01mTU42eWlxdlNwYkZ2S2VabldpUDRXejhKZ3dxanlOVkROX1pYdmVuQkpZOFk2LTVMZGtwMWU2dnBCeXZJQVMxWC1HZnB0c20?oc=5",
+     "domain": "foxnews.com"
+    }
+   ],
    "error": false
   },
   {
@@ -27,14 +59,30 @@
    "capped": false,
    "tone": null,
    "headlines": [],
-   "error": false
+   "error": true
   },
   {
    "name": "Russia",
-   "count": 0,
+   "count": 61,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "TASS Russian News Agency",
+     "url": "https://news.google.com/rss/articles/CBMiM0FVX3lxTE9fSjh0ZEl6ODJ2ZUFTMkhZaHBOM3J2MzVRR0VjRXhYY1ZrYmxsdnRIUzZJOA?oc=5",
+     "domain": "tass.com"
+    },
+    {
+     "title": "News",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hODBtUzN6Nmg5ckN4cHNBVHlhcEYxc1Z4ZkFUaGxpQVB6SUdDbjVFRUVyb2s0UXNzajBzbXJzbThxMkdtRHREeEZVOEdyRjV5?oc=5",
+     "domain": "rt.com"
+    },
+    {
+     "title": "Putin, Pashinyan to discuss Armenia’s plans to join EU",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yMENNTmppZWR4aG90WEFWWm1OQUpCeVFCcmtHQWZjT0hfWHR1WVhZSHVlaEpoNTNWemJfUnBjT1dGVWJXajRFd9IBTkFVX3lxTFAyeWtyVHpSdnlULUFZX2d0dTB6V25IdGFNNWpFVjdHVXZOU1B0dDJ4Qms4OUNYaFVoX0FPLTFVMWpSRzNzVWg3WV9kUTZyZw?oc=5",
+     "domain": "tass.com"
+    }
+   ],
    "error": false
   },
   {
@@ -43,30 +91,78 @@
    "capped": false,
    "tone": null,
    "headlines": [],
-   "error": false
+   "error": true
   },
   {
    "name": "Middle East",
-   "count": 0,
+   "count": 38,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnRSS1pfSlhvNjlncHh1MWpoZFByaDFTaE9icmtKOWI4S2t2QU9kc09jLWhXd3VYZ25lN3VHbUJ3c3dwcFlrOER4MEJSVWlDb2I4OFlFVG5tMjNBYm5YQkp1M0ZmWnRmQ0dEQ2o5UGIxZlMtQUNXM0lSX3c2M01feHlHRXp0Y0VhUWFwV0NlNDRHNm5WX2lHMGpjNDBjY0JTREVUUUUzU0JhTFnSAbABQVVfeXFMTUVHZW56ZC1jQ0p5YzQzaTcyTXI0cEtvU1k2aTZLYkh3ekZxbzBxQjdnaWYtbC1scFp2YnMzOW9EYUZveTAzQkljVG1pREJ1ZnNZNG9ZWVExaWprdmNrdDJtSlBWVUhteklzMnh6YnZVazdFdE92RTA1cmFMcGdWSk5pc2VmOFQ4RDdpejA2S2NKdmNoMkdKdlhFZ2hLLW13SW5iNHpmbXRLaHdsVjFlUk8?oc=5",
+     "domain": "aljazeera.com"
+    },
+    {
+     "title": "Ukraine War Must End With Lasting Peace: Rubio",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjhvT3BicGJQZmFaRDIwLVg3cE1NWm1HaGJxVUt2MVBpdm5fbERQUGxPb2lWODlrSWE5cGkwZ0hXbXdWbzBnM1dUR0o4YmRGSXFobWtoOTZ0MC1MQmU2Rkk1RlltS2RzWDdjSnFVUXhNNVNCZ2doaVF4TjZSUUIzTFl0blBMNy1fRFVTMFJnYURjWHQ2cmhMWHdoMGNQR2_SAaQBQVVfeXFMTkNMZ1V2QjBWTlVudjdkUW5hMDdjMS1iOXpXQzNfZm05Ujh1eXAwOTFQR1BxVjdXRUU5Nnh4clZfVXFSUVM2aXZQWkZ4TjdmdXVaRmFobWU4aVNROV9YbS03MFhSWlNYNXZqZzBfVXVlZzNJWkxFMzdsX0pJWGp2U2YzRTBRMGhVbjJSZmppV3ZjbERpNlRhS1Bma2FOZDd0S2xkYzQ?oc=5",
+     "domain": "english.alarabiya.net"
+    },
+    {
+     "title": "The News Feed",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10eVRkXzEybTE0Q3ZpUVExa1JYc2tVc3poY25XaW85VTNBQ3JDQzl2WTFxaWZ1VWhIOFFVaVcxQjYzemoxU1ZCZUVTbkFfY1dI?oc=5",
+     "domain": "timesofisrael.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "India",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Trump seeks $1.5 trillion military budget to match China's might",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONU15YUdBaXNTR1pBbTRpQ0ZRMHAwQl9zMklkZmYwVEtlWFNOOGhKSTVFdEU0Q29udjVNSzNKWS1QaHFEenQtRXBpWGtBVWlDaGlabzA0RzNCbmVPOFBPbnB0VWxXcHVvNUxKSnplS00zanBnaEVzcWdEcFRycy1rWUhSOEJERnM3RjRDcFdaMVZVSEJac3otdkdQTklfNzJJbzc0RTlsdENUVEtWcUx5ek9uZUFnOGduZFFTeG1lRFRzRjdvN25vSS1rSnF2QdIB0wFBVV95cUxQTDlXdThUZnZRaEt0TjVSRkdDeC1OSWF3cWhlUHB5RVgxNHg5NHpFX0dwT0syMVdMTFFQWDllUWZtS05iQUxpTmJzMzVaU05PZEtVYXNLQWxsUFg5T0xTZ2lOMmQwVzdEdWhRdTBqVXIwbENidlJxcjlkblBfTUo4dm5qYUc2bGMwQi1nU2s4VUN3Rzl6SjVWWHlZWjZzaEJGZ1dsdi1ZR3p1VlkwRkZZemx3ZDNScngyWktldURVS3kya2NqWk1UMWFJZmNQbHJDS3Z3?oc=5",
+     "domain": "timesofindia.indiatimes.com"
+    },
+    {
+     "title": "Ukrainian National Opera Musician Killed, Several Injured In Russian Strike",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYVVGdXVUSnRxRXFrSnI4NUFpT2lFdnZsWHVaN05nWlotb0tISVNvcDltVFBQRGRpd2NkWmVoS3NXQ1ktTFRDd0VCblk5N0treVFDazJtOWZ0emdjd3hfWTR5TFZ0Ti1MOTBmYkF1SDNoVXNuMVk0NTF1VU80RmlUTHdINElVam1LenlYcHI4YnJMc25aOHZZX1pYeGZZbHBXS28xSTJmYVFtZEFETWl0QzRqZXMzZ9IBvgFBVV95cUxPWjA0U0d4MFhIV2dBZXNhR19DQ3NjaHpnNUxuZTBrNElNRHRwYWNjaHhFbGFOX2UyQjhkTm1yb29kb2tmNXZmOENMOGF5WXFiTkxVcmdteHZpWmJMeVZqUEtwNDUtZERFUExYTWItbFdkZlZrbXZ4eU1fRXBkSzdVUm1hTGNKUjJWMkQwaUF1Mms3SEpGMWZMbzQtZTMzdl9fMktJWXRwT2tWRFE2SUcxNWdxWTQ1MjYtV3hVcllR?oc=5",
+     "domain": "ndtv.com"
+    },
+    {
+     "title": "Rubio warns of growing threat of Ukraine war spilling over",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDdCdWZNTXo3eE5ReS10ZXFuWWRNN2NvbjdPUmlNSmRaM0R0RVkwSnlBREh6S19YeHEzOG5EY3g2SVZGU0MzNGJ4SEZ5LUt5bzBCV3JFbW40Q21DVmtiTFY2cWdxeEFvZ3hsWjI1THU2WW1RQzFYTnpsTnY1aHFzQ0N6cUJWYjJzWVgyWF8yTlJBWEhZd19KdFpxekE2TXl5YU9XUjU4dUVFMGEtSnZmVU5kVlVyN05LQW1YR1RKMNIBxgFBVV95cUxOWFhackxLcXZvX1FsRGVaWFRHZ0RnVFZzWmJpTEFKbVFOTGZnRlBoaFR1My1EYXkySzRPMUFCLVRKb1pOZ3BIbFZtOEhoMGRTdGxyc3VUWTBCQ3lKTE16bk5iQzFOODNJV01uNXN3RVRJMlBGenFhZFVNbU1aVThaUHlDb2Rsa3hjUXAtaGhGWHUyMm40N011dzgzRUxyTVN1T0pIWF9SNlJhSEZjLXR4Wkw0bVNjU2t3cXpoWnRyY2tCdVZlX0E?oc=5",
+     "domain": "thehindu.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 0,
+   "count": 3,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Ukraine defends Libya drone strike as two Libyan soldiers die",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlRGbjZseS1xRFF0Ymo5WExWN0haUHBvVkxrU3J0bC1uNVBRTGtqbkpjQTFCOXI2d1hoU0xlOEY2aTNfOE5vbU9MaXVyclBkbS1UUDdjd2daSGVjQWs5UWxsZ0tFMjFxRkJMSXgzVjM1dEdKZHlEMGR6SENuVy0tR2JwVThLbXFYcmhqemJzWnE2OFZSdGhWY09wREk3QUV5b1J6WVU0YUU0b1p4VWZPZQ?oc=5",
+     "domain": "nation.africa"
+    },
+    {
+     "title": "Ruto pitches Sh5trn infrastructure plan to Russian investors",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEMtMzNuc0d5VmgzdFY5V0xzZmlscFdjR0VfZUV3SUpTUDRoNUNxQVg1Yjdmb2FLSlVtbjF3N1JPSjlFa2k4cWMzUnhpNFFvYkJ3d0RxNnM2SGFqbEpPSjdUdGdLR1hpQmY4NjBUUk1pNEdvWEgyRDR2eC1ZM2Z5OTd0TjdPUnpyWmF1RDNQRzdpbGljQWNOd29rdFRYek5VdkNDYw?oc=5",
+     "domain": "nation.africa"
+    },
+    {
+     "title": "IMF projects Kenya’s economy to grow ahead of 2027 elections",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcnRnY2dtWE1IMEU3dTZ0b0ZGX1p6NUdUSHdaYS1PNjE2RV9xUEVqeGo5Tm1aNjhyVXRSVVBRUERoRHo5WUtLWjZwOXA1WlZqdFdWN3ZGeTBBaGFTMDR2M3ZTUi1xc3F3Q3B4Vl9JR05XVWJKVm9FNV9kZ3ZHcnQ4cWs4clZNQUd2Y0IzU3hTS08xUkk5Ui1sRkVWSmxuTl9iWU1XQ2QyYWtydw?oc=5",
+     "domain": "nation.africa"
+    }
+   ],
    "error": false
   },
   {
@@ -79,7 +175,7 @@
   }
  ],
  "framing": {
-  "text": "No regional framing can be compared, because none of the nine regions returned any headlines on the Sudan food crisis in the past 24 hours. The UK, US, Europe, Russia, China, the Middle East, India, Africa and Latin America all show no coverage. Any differences in emphasis would therefore have to come from a later search that finds articles, so this comparison cannot yet say how the story is framed in each region.",
-  "model": "claude-haiku-5-5"
+  "text": "UK, US, and India emphasise warnings from Rubio about the Ukraine conflict potentially spreading internationally. The US additionally highlights allegations of sexual violence by Russian soldiers and NATO considerations. Russia's coverage focuses on separate regional matters rather than the Ukraine war itself. The Middle East frames the conflict as requiring a peace resolution. Europe, China, and Latin America show no substantial coverage in the data provided. Africa has minimal coverage, with only tangential mentions.",
+  "model": "claude-haiku-4-5"
  }
 }
