@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T07:58:58Z",
+ "generated": "2026-12-04T20:55:25Z",
  "window": "last 24 hours",
  "source": "Google News",
  "topic": "War and conflict",
- "focus": "Ukraine",
+ "focus": "Russia",
  "regions": [
   {
    "name": "UK",
@@ -12,19 +12,19 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Ukraine war briefing: UK and France ridicule Russia’s transcript of alleged call, labelling it fake",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR3l5R2NmWXhJVjlMR3oydmo2eWFCYVJfSVdEeDBpQWtRNXFremdCTnpwalZ0UG1fd1g1a0w0OVphYTdTd2dIc09QU08xbmw1Y08za2dDbjdxSW5Ya29uVThBYlVJcmFNUFRxNTdZTmZwUkRxMnJSNlZUQS00UTZGT3ZBc0d2bkRCX3NCSkg2MEV6ZWllWlByOHBXWlVJQXlKcEtGc1pmbi1mZ2hhdlJlZ0pHaXdTYUZVQVBjZFhhU0doak9uVi0tUmY3OTdqXzZiSXdGZWUtYS0yQQ?oc=5",
+     "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEJPaXd3SE9pYWJndGliVkZ5ZFRGeEpVV1BTeE1wdTVodzVDYVZjeGZXZDU4ckpyVXowbnNqOFVCOWFTVnJnOEpvaHJ2dldTNkpLdzA5OGZtZjNqRW5oWG9Nb0Z4OW1QRHRFWlByeUlRSDFKVUJKcGpRdEFhX3BMU21ULXJYaGJs?oc=5",
      "domain": "theguardian.com"
     },
     {
-     "title": "Tech companies' AI warning, Prince Harry denied police protection, and CCTV in nurseries",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oQ2l5S2VGT3gzTmJlMG1CeTJ6WTloN1lBUGdMRkdJaFo4Ukw5OEtjN1BRS0lYcTY0V2U4LVA4T1NpN0RFdzRQM2lHSVR2dnVOOC1PRg?oc=5",
-     "domain": "bbc.co.uk"
+     "title": "Five die after gunpowder 'spontaneously ignites' at Russian nuclear arms centre",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHNMd1R4ZVMzcENucVBVdld5Y2F2a05lNUpxX2NkbjQ3VS1ma0hOd0Q5Zm1vTno2SU1lY3RMUmhfbGxPNkNyWldxelhIc2xGYng3QVl6UmJzaFgxZ3pXeGl6SE9nRGpIWlN5RzdybFRscU1SYnJ5bThlNTdyTHpWUmxCem9ZckUwZ2Q1aVdOSENnSDFwRUhN?oc=5",
+     "domain": "news.sky.com"
     },
     {
-     "title": "Kim Jong Un visits Tianjin's historic shopping district and takes night cruise as China trip ends",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVFByanoySXU1emhOLUZLbmtnRmlqNTU4UWl2MnJwS1A0SExzUTd1VDZXU0RLZ1Z0cXFuSnpXOEN3emN2QmtVTmVEZTNISkFVbTA2RDNKWXhvMjVEbTZvbGxXTlRiWUJLbmQ5cDFjbElHNTZYbUxLTWViTEp5YnRhcEltYXVXV0VySloyMkduemRUUmxmX25vRHQzU2cyc0UtQmpaTnMyZGQwV01ZaGRKT1hiUHdHOE5nbWZPMnIyeHp5RU9wRllmS0JRd1M?oc=5",
-     "domain": "news.sky.com"
+     "title": "'I'm still having shrapnel removed 30 years after IRA bomb'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xNEt5NTdxN3VTY0stcnBYMUhlajhuQkQtb3pGbGN5d19kWHVRWHBNOFlSNmtCMGlOaDVmLWUzazVnNzVERUsydzg4Q0hzSWhpVTdqcVUteElNRGNrX3c?oc=5",
+     "domain": "bbc.co.uk"
     }
    ],
    "error": false
@@ -36,18 +36,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldIU3UyV1lQcFNiTHFaOXRFd3F6RlZzWThLZUh1ZHhHb0xROU1lZ3BnaXUtVDNiaUQ4WVpYZVdCcVB6Vi1aUzFLZldnbUZaN2RGbFhmTFFKekRxRGJTcEJVYjhodm83Q3RxczZ6YzZ3bjlSZVNmQWNZRmpfdEZHejVoakJmTXNMbHFKak1MaWo5MUlO?oc=5",
-     "domain": "nytimes.com"
-    },
-    {
      "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
      "domain": "apnews.com"
     },
     {
-     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0tBN3FIQ0t2RVk1TUxZMkU0SWNQQktIQ2lUTV9BSkd3X2c1UFdCOEtxZ1ZPMmZaVXVCaGZUdFlneHNENGZtYV8tNnpkeXNERHVmcGJuN2hBdi1XbGNSOXhodmtBYkhRZmx1bnBNSnd0aGZKVXBRRDhnWkZpWDVON3lpX0tVQzhidklydWx0VXg5OS03a25idnNKbGIxdGkwVk9odVl30gGrAUFVX3lxTE5mX3NCZ3BTM1R2Sm92VGFiNzZiOG1CcjZUa21YRE5LaFZnYm9oazBpUy1WRm5uazNTMDFweV9mLVA2UUd3TW9xcGRqS0QybUNUTWVGQlo0blZaVGZtNklXOUVvVjl1Mm5fWjlHNjZvdkFTZExLbWRQVjBMQk4wYU1FWlFYejZuc0E5U3BTRGYyZE5FOTlHLUJCTlJ4MkpzZzZDcmg4b3VwSm9pMA?oc=5",
+     "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbE1Ec0RaekwxbFgtRkd6R29ESDhiUzdqMkxVV25OQS1IREVpVEc2S3IwQmpSWU1oaEZkTVF4YnpKLTVaUlRnNmV3Qjl1TkJEOWFGLUg4ZHQ5NnZnRGxpNEo3UW84RHUxWlNiR2dkVEVBa3VIdWJfaWJST21RSjFadGhFXzVnNUt2NThFcEd6U0NkWDljclp4RFJoTUJ2NGfSAaQBQVVfeXFMTnpWOEdwT1dPUnIzOWNqZUw3SkZhYy0ycDd5QXEtOXliVUJtTjJOZVRUcnUxNmpvRWYxaWJ5OWhXM2kwVks2QTBjamlNYTg4UzRaTEs1cVg2ZUdSc1RTY0l4Z2ljcWczLVRsRGlrVjNLZEdfZEgxX2c1TmwxV29PSW5RaUJja1BQOFFYOE9QUWFVUGhfdkphdHVnUTRwLVI1eHBzRDU?oc=5",
      "domain": "foxnews.com"
     }
    ],
@@ -65,37 +65,37 @@
      "domain": "dw.com"
     },
     {
-     "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUGNfSlMzQllWNkZ5alZfR3dKcnZxUl9VOTFQeFNsdDZPeEZwT0wxNVJlSXhKeVMyVTdvRjdkbzRvbUYzZ1E4b1ZwZ0xmZlNKSUc3bUt0S2N5MUFmSXJTOWhnUzN5R1hfVGs5UHl1VFg5dktiaTA5VXo1eUNQb0VNVmNDRC1RbzZpRnhBTTZRWDZveHM1YUdFd3dHUmpJMG1TZlNDeW5CNk4tZGpSa2ZJcjdwVm5rWjN4WW51M3pB?oc=5",
-     "domain": "france24.com"
+     "title": "France and Britain row with Russia over Macron-Burnham call",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDNYRVBQQUNxVG9DMHhtVDZjdGxlY2VvRExMSWhYa3FLWXBWNi1Yekw3aWZWQzBOZHIya1o4ckpfLU5ETW5HOEpVS0pyZ1o3aWhWcGpoVGxXaUp0a2tMOHFzN0g4VThGNlEtVHBGMzN6RU04dl9GOW9tWVdreHc0eXNocUFGcTQ1YnpaTmtyQ2lhTnFmN2dhamlleUFvX2xMTmhUYS05dTJOZw?oc=5",
+     "domain": "euronews.com"
     },
     {
-     "title": "No 'dolce vita' for Russians in Europe, Lithuanian minister says",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjRjRi1DWHp4ZGJWNmc1cEJNOGlab3Z6QWJoV1ZNdm4xdzhSZGtYTkF4QlpWNkUtQWgwbXdpMjJZM0djdVgtXzk5S05STTNvdnpfSlB5WDZRMVhoQzlnNWxLSVFqT2N4TllWSUJGaE0wWEExQWExclREVzVITnNhZ3pxM0EyS1pwQ2VPZ1RvSUZCS3d6VmtDZ3NObHpzbGtCalBDY0hPLTh0QQ?oc=5",
-     "domain": "euronews.com"
+     "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXQ5aEtLdzU3dXpTNFJQMXBNTHZUQUtheDFMM2I2VENneDJsU2J4V01KeWotRUxmeDBHSlZpYVEwcTFQWndLZ1ZjbVZjTzVKSVZrZTJTZFR4NGdwaEJrZHpOMUhCbElnZXJzbTkwZzhtZHNmcThnUFBybjZrVXRnMzcycWVCSF9xUFpBNVNrT0UxWVBCYkY5TkRuOThQS3NqamRUX2VMbEFzNFY1dWY2aWl4RjdiNmJiTnphRUM0RDhUYUlrRGtPOGFBRXl0bUR2ZDhJ?oc=5",
+     "domain": "france24.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 71,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Russian troops liberate Yuryevka community in Donetsk region over past day — top brass",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhOUlyUGZSbDZxQmxmeUI4OFpwVU9DV2l3dXp5VElWb1pqSmp0U29pdFJib3hHMjVkMEJQRjhyeERUaUM4cW1xcdIBTkFVX3lxTE9QMThqUXR6aVM3cjFRbVJxaXpTMUFZNWIzWmp2bHl1bFRyS3J3WXBrcVB5RmtMcU11enhFYmZOTVptV2FoREF5eFAwbXFnQQ?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "Belgium fails to fully account for €4.5 billion in Ukraine aid – media",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5raXZ0QVk3MElUVHlKcEp0MzJ4Si16dG1saUtwcVMtemotRWhtRDJQaFRwWkR0QVNVWjNnemNsOWFyODMyQ3VkalRDb3FYZ181NGVHRFFNODIxZ0ZDYVFORmZ3VVJvQzY2TFdaS0plRdIBf0FVX3lxTE9ER1p2c0R2ajBneVJnTHY5Qi1Pa1VRZkp1d3Q3NG9xVGJzZDRMNC1XVTl5UGhnUGZvZ0htZTBLYTkxMVFZUHZ0OV9yUXFsQmQ4UFJ2Ny1uZ05OQkNGNmJlYnVqOXptMHltbENRQ2dvTy1JUDFyZ1licGRaVTNyZG8?oc=5",
+     "title": "Moscow summons UK ambassador over alleged Macron-Burnham call (VIDEO)",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRWhJZGlsZE5CTk05b2V4VnQwRWkxN1dmazJGWTVOamZyNzBtd0lpN0Y4SVNwSm5yYkNWNnZNREVfQnNVTGoxZV96VVlDMVc3SjJvWFlRWVdnOUN5SXpjbWVacmd3SlHSAXdBVV95cUxPRm5mTWhsOG1JSHJIMjVwcVBodmxZZzdTV2JTcVBYY2UySS1vUWFLeDZ6bFI0QmVqZWZBTllTa1R2MmNEQUdBVHZkdE82VUx3aFE2aHdlaVJtNTFuUFVWQk9CSVh3cWRDZzR5M3VxUmFIQWtBUzQ0MA?oc=5",
      "domain": "rt.com"
     },
     {
-     "title": "Ex-Austrian foreign minister outlines possible EU E3 lineup in Ukraine talks",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16RDFyN1RWamNQZDJUS0NNdnRtNThrT29GMnV6LVZPalRaSXVaQmtrR1lyb1ZEdUY4T2Q4Sk1UanN5aG9I0gFKQVVfeXFMT0F4WjNJcEkxVGxrdmxjM05GaEkxaThJVUNZSUNDUGcwWGJGdTQwZkxDMEg5ZlRXUEF4Y3hIODJSOFdfbTlBOGpHSGc?oc=5",
+     "title": "Russian troops liberate four communities in Ukraine operation over week — top brass",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ODRKZUhLc0FnNTl5MjNHQ3diVGxOZmY3c3Rwa0VkTWdabEN1OHhISW1aNGtxemFjMFAxUnBSSm9XOFdGODJkWNIBTkFVX3lxTE9EOVBTa0hFM3NVbDBVeVVhaE96RnhBUzZhQjVxMm14OTExSFZOTmJqYnVEbnUwOFR6MEhDZk1sSE1mRUtHaVI2a1pyWDQ1UQ?oc=5",
+     "domain": "tass.com"
+    },
+    {
+     "title": "Lithuania suspends troop redeployment to border with Kaliningrad Region: what is known",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kWGZKUUx0cFdxWEduN2M3d2EyQzhiZS0xYjhoWXUxbTEycUZmcWM3TjJndk5xSExPNW9laWkxV3ozc1Qz0gFKQVVfeXFMTkxyVUwtRXFsMWY3T0cxejFxc3dNU1p6bFR1ZjhsajJWRFNLWUI1MXZNVVhMd2Z2YVp2MXZVSExEM01XMGRCZkxPQXc?oc=5",
      "domain": "tass.com"
     }
    ],
@@ -103,48 +103,48 @@
   },
   {
    "name": "China",
-   "count": 12,
+   "count": 15,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Fresh Russian strikes kill 4 in Kyiv shopping centre",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRE8xUmxiQTc1blFSbmZHQnF4dUVCQlRtbVBpRXVQbE9wb0VEUC1wZFJucGFlTENfZTlzZ0MzMzN0WUVMVDZsQ1IzaDVtX3FoQzViclVaMjRma1hJdmU4Vy1WbGxsNjRKcTRGUnhZWGhrQ003c0pkMERJZjVlY1dXV0F3aHRTMERZNHF2akFLZlBFdHNhNGlsa3puRlVBY0RVcHhUTjZ4WUNxQ2stLUVKb0Z2Q1BFaGNE0gG4AUFVX3lxTE5fb3VzUUsxRm04SnJtcjRIc2Jwc1VMOFJ6TDlXT2VxRkRreHRuZnBVRU9OeWwxSWdZOFpMalV2Y25rdHExUGlFYU5ySkU5d3hUQkJfUlgxazJjMVVRcGNCd1BxN3o0dXNBZVpMMkE4WG9xTllvSUFCQnFLcDZoT0k1aktld29lOUd5R2ZBV3dydHJRYW4yMmNVaHZpb2ZBU1BTaWlHdWdabTNtU1RpbW16WXVpUm9xNVo?oc=5",
+     "title": "As I See It | The Western media of malice and the real axis of menace",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObURYbGdLMkJnOTc0aC1ERlIxc1B5cmIyRXFfUUdKZEJnSTQ1QU5MZDdNWlZXNWhCSUVmLVBhd3c2NGJjX19UMllMVWFGMWJmMDJMdWQ1MzFrWGxlN2pWODlYOENSWDRMbmU3djV3Y2pLLWNxWEV5S2pkR21iZDQzdmtOMmZxOWdOMzkteFFnVHUyUWxDc0lpYkNwTjdSZWw4RXfSAaIBQVVfeXFMTUxrMEhhMS1SYlgwYzl1RHhLa29jWEZxUzZrVkg3QUtnSzNMT3ZtRnQzRVlEY1BCeDRzM01MN0dWc0JMMGhtNnJuLVI4SFdrVXRNZXh6UTZ4N2xoMFU5b3dlSU1aM3JfbkVPSFRELVJVMFpVVWtnNHVOVXBvbFBxSXBQWTV1YU5hc2dac3lNbnlxUm90Nk9UM3pXVTJhd1JPMG5n?oc=5",
      "domain": "scmp.com"
     },
     {
-     "title": "EU countries agree to tighten visa rules for Russians",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdlYwRkJWVm85c3BPSkV3cXFYamFWY0tQUk5YcWg5TndhckZwdl9Uc2hzbzgzcktuLXRPZjBBQ1dBVFA0ZncxTWxYenpkT182RW9iRDdDSXQ2WlZQUk5SMnJUZUJ4MGhkNmR2UjBiTUlFTlI4cS1taHhoOFg?oc=5",
-     "domain": "english.news.cn"
+     "title": "Japan's expanding missile deployments raise regional security concerns",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamtENVFLcWtYblBmNEJENXRGUV9wampqVFh2ckhndmI0TURzX01aQnFZZFZXbkVlNGcwWWVaSmszUi1PN0ZCZzN0RmtRRjRORnZJQ3pGM1Zwalg4YU81MzVsYVQ5VUVNZW5TVlI0UUE3M3cya3J1M25ILUlCR3RsWkQ0dllfbXFSb2RyZUsxVzBSQnJNSWEwRmVoN1p3SG1aTnJzaTJmRi1tZzVwcHAwMDVQbFdCR2p2bGJJTDVkS1ZMdDNaSUE?oc=5",
+     "domain": "news.cgtn.com"
     },
     {
-     "title": "A European delegation in Washington to discuss the Ukraine file, and Rubio doubts Moscow's seriousness - reports",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02YjREUFNJekJMcF9vRmR0VDRPVnJFaFhkWE5POW5Fei1KSTZRc3U2dU5SVEFTRFB1QUgxSEJaanNqeTFPalBtRzJiU1BNWnZhYWxPdmxkWWEyN3JxLXhlLS1zRTUxZXV1Q2k3cU1R?oc=5",
-     "domain": "news.cgtn.com"
+     "title": "Daily World Briefing, Dec. 4",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DOHktZVNIWF9FR1BLendBd2hvVlhDY2I4d2lvSkktVXY3WExrcE9lRC13VTlSRmlvU2l6LUNnWmJSZ0JlcVNULWhTOWtWUTFmdFV4dGR0TDQtNUd3cmpOOE5fS21oN1IyLUZQeUlhbmg3SU5qSTk2bnZoOUg?oc=5",
+     "domain": "english.news.cn"
     }
    ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 38,
+   "count": 69,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdldEd2t3NkVDT2FRZm5NOS1pUEpDeVhYUGVSbWhBZlVWblVXRnVrRzFHYmdTd0lidFJJNDh1alRGUkRrcHRELWo0VjdabnQ4bjR5RElTdGV5X09PRU83U1YwSUNhNFgzdDdIWU9mQWp2LWtPU0VObUF4dzJHWmdGTy00QkVJSTdjWGhVZWdfa0dpRnU0bTQ0em90UXVmbXItU0VhUENn0gGrAUFVX3lxTE9rT0c1ZGMtRG14R3AwR3h4Mk9SN3ZrTFYxbkhVbUFWeWI2Z3JSd1ZXQ0hqR3RucG9pVUxXWHNrSVkxdFRVZmZaTkdiN3l3YkdDLU1rYWJzSlJ0Q1B4RWEtcXBCQnAwUnFyOXAxb3JSM19mczNuTjB4M2ZPbFVxWlkxZncwSnVOMkpWX2RHcFNoYW1kRDVveklNVUxRNS1ndWZxaXp6U2ZBVTJFbw?oc=5",
+     "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTN4VmdpN3pETHRsRUtJRzVGdGpURjlKRkxpUnlTa1NjalZPSHVzM0IxX2pCZ2ZfVUI4YUNtVTlRQkU5T2NvQURKaE0xbGNTcGFaSmNMOE9oOGM2OVNkMFFuSHZ5dWtfR0E4NS15bnlPRzJnc0JORXZnc3d2ZmtKLVY4YmppYVl4eTNHTFFnNVVsajlkQWtIQXBEVG40RFFJUjFRVUVEMGdyQdIBrwFBVV95cUxPdktxZzVFbTdXc0xZZGpjT3RoT1dQTHhBRHd2SE9lRWFhVUE2d3Rnb0NHbEF5dGVIZFFxVmE0dkhrRTRuUmhXSnk3QXY3dDNVdXJfWnNXd1MtYXk0WElkXzJrNlpKMzNpMl8zbXhoOGdLeHFnOW9lc3RmeDA1cHZfcUZoVmxnOHBfS2RWVXRSVlY4Y0FvdjJoQUFZNURycTFZT1YySWtKeE5mNnVGTEJN?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONDFsOVdGODNwNGxzUWZ0d2czWDR6elItcmNhbmJ6UWV4OWZheGRxWjc2V3RrSV9KWXBBX3ZzRWN2eVVtN0dKbFhSWHpZX2pkOGJkaGE3OFpPS3A4WGFfdmRPM2sxUDBvZ3JBTVlkWVlYbzd4eUlnY1NHOFVFdFJyV3dBanVQaTQxdkZsNDZwak9wSl9YNWE0a1ZBRkNaTEJMYkd1c1lmNGdQRXRLY1BsTmlmTmpBWmJJUHlhTk5QRVFtNGZEcjhvNjFESmJEakHSAdQBQVVfeXFMTV9rekNyeUtITWhjYXdqWkxwMjR4UTF4aFdETkVxZm1sT2lLNUpzM3VCQ1NMa09TdHJOY08zdTh6bUZ4Nkt6eXI1YU1VSXhFQmJ5QU5jZElhbEpNdm9HOWQyTHk2Qnp1b3cwaFF3eEVIOE55Ti1yeThOUTNyOVY2Qlc3U19JVTYzRnN4MTkzd0RBTVMxRjFwM0ZNOElwQ1BCbHk1NmZUb3Vzb2tuLVAzdlNHVUlFT0w4YThpLXV5cXM5cmh1ZEFpbUlYdHhmM1dPbjd2ZUw?oc=5",
+     "title": "Iran’s IRGC says three oil tankers hit naval mines in Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHpmMHFiZHNSbWtwdElFbU5oT1Z6MXd5M2pHZzZaR3IzdGo5RVlnSjh4blB4Szc1aWNEdk5UTnNfSmx4blRZYjlrajcxMTRlLXpRWmdLMi1ZRXljUWthUzQzWUhIdGtEWUVfNFlPeXNLOGlZczg4OFh0RkVBOWZYZ0I4N0lfanU0STV5SWo1RDVPeUpiN3FJSDN1Tkw5dWRodUE1clkwY2M2TUpQSkl1a0F5RWpMYlpuVUUxRkw5Y3NaT3FGZkxR0gHMAUFVX3lxTE1kc00wQlRhVW1Xd1lwQXJza2xrV05KRG4zNkh2ZWlFWXhsTFFhdlNzV05OZGlIdkc4TXg2SWxGMm1uZDQ5WlBKbVpON0MtSk0tazZ4NFFyQmthZ3NOSVEzZHNTajdHcUNQdHFvR3VwRlNySko5bHdvX0JxRUxERzZkSGphaGlTLU82RzRfYmJhMFRvWlpsdlViUzRTMGU1Q2w3MjVaTXhwS0hRTlRUazRobXQzSzVsVHRJMHM5TnJFem5XbC1jSUJLeU5PbA?oc=5",
      "domain": "english.alarabiya.net"
     },
     {
-     "title": "The Fiasco of Shenzhen",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sblRodE5Vc0lydGRkQ0ZadXdDMWlwRjhGc3c0dm1QYjJFeXlWUkg0QUg2SnZOTXNUSnB1QVd2djVUMlYtbUZZTFpfcXR4T0JiQU9mZ3FISnYxQk9BeVR0aUNEdEFOcFVsdnBHcjdmRlpYUdIBd0FVX3lxTE1BSDl2VFpQMmJmWU5RNUctY3lUYUVqamowYXVQQ3YwSVhmejIyMVdUTmNOU0lRaWRyOU50VGl5R2FCbE14TG9EZFRBTUdYYXR0aGR2UE5wU1UwOG9NZ180TXdQbzc0RmRyQ1R1eFlYazdwRjdoWnln?oc=5",
-     "domain": "jewishstandard.timesofisrael.com"
+     "title": "Trump’s Saudi civilian nuclear deal faces US Senate vote amid Republican concerns",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzlvN1o2Z3QxQVZ6UWY0ZGFiRG9UZUxzSkpFcUNOQ1NYZVBIdGloLVhkdHVob3RXYWpMNmhEcGNfUlBnRkg0WmJCcU81R3ZTVmkySmNaaExlc2dtRDlwNjNLN18tZXJxS3ZINzV4MDJBSmhGZVQtS1ptclc5cjJHR3NSV3JsU2tXRFJuSW1KbjVzdEFfS1BHUWFxUHl0WUZHYldtcGJ0RHc3VDQxci1fSdIBtgFBVV95cUxOTmVLS1RCOFhycmR4YmFWMnk1eno5VnA2TWlLOGwycWN0LWVpeDBMb2I5dk92d1M3SDRtbHZvM2JvUXZaMExhUWNTTi1qdFBOM3dRNG5XRnhjU0ZiNFY4Q20yYmxHRVRiVG5ta2hTZk1qTnBqYURzdGM1eUJlaHRGaURNN0lYbVZsZm1iWFhjSlhoOXBZTXhWV0N1R1Yxb1JjTEg2U2xDZmIydHJVOUN2Q1NRYUYtZw?oc=5",
+     "domain": "timesofisrael.com"
     }
    ],
    "error": false
@@ -156,18 +156,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Russia Not Serious About Ukraine Peace Deal, Marco Rubio Tells NATO",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMHF6SHFjYkU2NlNTQm1ZeU1tTmZyQzV4RFlicVZDaFQxWEtpRFhRa1BQd01vbVZ0UXotMjNQUi11QkVFVno3cWpGUjcxTnBkcW1qM3A5WjdxRFRWQmxERjVINWNSUGRrempfcFZ5VzZ5ODBVdlBwd3hZbDcwX1lweHl4MDJ3NHRLSFZ4ejdYX3Jrb1NTWWZzSGZsQWk0elNUejZv0gGrAUFVX3lxTE8wc3dGSFJkdHhLdG5lcnpyRk9SUmJfVGRGT2kzNnRLak5FRGJiSGNhVks0YzNwVU5FQUE2Z0V3elF5TEtnenM4WnRIcGc2blg1ZDZCcU1sYXBYdklBQVdTR1RaaU9YUHBxSFFMZjhubFNrVjhIbWZuTXRpVjFsWW1GM0xrUmFFMXg2bDQxTmlBR0phaTExVl84Yi0tQXdpVWVDbHVUVGk0S0pJcw?oc=5",
+     "title": "\"New Low\": France And Britain Slam Russia For Fake Ukraine War Transcript",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzZvbTFXYkRJQkFYSUVWWjBZWDBvUW9rMFY1SmhabTNUdm5ZUUpvbFN4aEpCbVJvMk0xTV9NOUJjejBFZGVMcTlpejVydV9QQVNoY0VCaFlxUndteFNZWHMxSFN6VWFxYkFvMGJlSllDWmIzeXdOMXoyUHhrR1Zsd0JjR1RXMjlEX2RFT1JBUFQ5QndVbE14S0FETVZzc1B6TE9RTkJlRnJrb1FtTko3aA?oc=5",
      "domain": "ndtv.com"
     },
     {
-     "title": "US plane crashes into Texas home near Dallas, bursts into flames; pilot, passenger killed",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa2V0Wk81UGRoVGpvdVZvZ1pfNkVhbmxzd1owcFgtMHFnOFlZTUpNbGZPY1QzaDNHdVpJaDRhcVJ3aDFkd1pTb0FSdEVVT1MtUDZOcU41WldoQk03VkFNVHlNcExGNHI5RDhUTHl2cVVXWG1EMDRhTkJ4SDZUV0VyZTRBNXJ4bjVDanNWeWtXZ3FGdlNZZXVyRTlwVFZlQU5HbUF0cGYxaDFxcS1UMWpCMlZWMDQ3RHFVN0VZN2FJRktfY0FJSHhqaFhPZ2hsMWRDSVF1Skpma2l1clBGWmIzc2JUMndLeWtUVHR6RnBB0gHzAUFVX3lxTE5IYllHY2l6ampIMWgzZ2dnRU9fLWZ1eXRGaWtNNFh3b255ZHI5NWE3TXF4OEV1RDhXTm9ZQkRpekx6YXQyMTlrdGZSb0hTcjAwbjJoNGFFYnVpQ2JVWnZHRXpwZUR2ZEtQbExZRnpGN0NnTDdlUlFVTnlGNS1hN1JtRGVaYzY2LTNaMnJ3YXYwTUV3WnNrTmR1ZEUxY0x3WFNiS1pJM2N1SWNIU2t2NF9vVEVLeTNZcFRGQ1dCLUw5NXNjQmhhWFZtTDJ5eEpJdU5oLWx4WXN3WHhDYnIzMjlBVW4wNk5jR01TUW1faVhXLW8xaw?oc=5",
+     "title": "Ukraine launches major attack on Russia: Largest explosives maker, military intel centre & seaport hit",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk80WnBsVWRZZXVXLVpDX1gxMlNLMUl4OG1kSHMtTUljOFBWWElPQ3lBalJiLWt3UHFQNFdWQ3lEaFVWcXFVY2ZqSXg3ekJRVm56Mjdoaks4QXdKT3U5QWNHQk1sTnZQQWw0YTIyVndMdWRBcXZsUE9oZ3Fqc0RaSVE1NGNRWXlXV3ZGME0zTkd3TXAxSXlpV0JtWHJjVnJsX0xISFBueWNtMWduTzdzcWc0VUVENG5EMm5vc1lhbWNVN2dBSS1DYXNoQkpRTHNaN2pDc0U2UVVzOFRfZHlsd0NjSGhlRXRNMXl1OEtNR09ETEE0QzZ2UHA2b1Y2Q1AwMWVJ0gGIAkFVX3lxTE5xenVtbjJrRUJfbzd4UWFvUDNwQmJZOFNDaUh5eElSalBJa1FqeVVuX1NKWWdlUi1Wd05hYlljMkExTlhFSXVKVEZKclF6RVVYWWthT3VkT21BZFF0dWNKcTFYcmRRRHJwMGJZZTR4QWlxS0NUYXh2NkJGU2k2cDQ2VXdkdGk3RG9SbExWWmVNTVV4WjJ4U1ZIaFl3SjNfcWNYU1pDXy1MSWg3cW95U2xVaEt0NlQ3RVBKekxLOWF3NlNxdEdOR05hYmRvMnJDRHVuYi1KVTdUSWNGZG9pMFBsYXhNS3FLS21aWVM5Nk9EVDVTNThfcGNkeUxKdk9YOTZodXFwZlBwcA?oc=5",
      "domain": "timesofindia.indiatimes.com"
     },
     {
-     "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYVRPZ0pRWThCSXZmQkNaNlFEamY1NnhSWGpuNDQtdHVrWlpGTE9IcGg3Ry1BRTMtYXUxenYzR2drR0hsTW5rNFJleHZzUVNsZjRVSl9SRTFLYTZmdXVIdHZ3MFpTdG1lUHdqNXpMTWFDcmQyMEtmNVhZWlAxb3J1QzFpZ3BSdFE2QkJIZ3VFSnhkTFR0d25BVk9wN3NweXdOZ18yZWJhOW5QVFI5SDRzNmxMRjFwcnVvbXd0aXhLQWdPa0EtdlhJSjZxbE4tTUJRM2E1bHFqNlE3UkVuWVE0X9IB5wFBVV95cUxPNFQ1TXpiQ2xkMWFtRnIwSWtpTUlkUWZISGdJb05tejNDXzhwbFVkX1owLWFLblQzbVZWUmVXQk9KVE5wQWgza3RpaTljWEpiZWVPdkltcTBjbncyM053dUVzNVlDMXdTR01ENEFvVERsbkxUUkpPRnRiT3BlNmE0UEVGLUpzVzBJQm9SSW51d2dkWEtBaS1ybXROUXFrY2hnUHloM1pXbkI0cWxlZ1AwNGxyWGc5VVlBM2pMSUx3WHJlclVQVjFzbmdETEROY2pKVzRaUjNrUUk4Ym1JVnJqY0pTRlUwaW8?oc=5",
+     "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSW16UW9NU0RFOUk4b29rTnMySTY1QzJ6RjVJNzFSM0Y3OC1sbXRGYm5jVkFHYTdYbW5TZ1FjSkNQc2JhclpDaEY0Qk41czI2TFRpa1hnWTRVWHhqLXFnRExoUFd0c1JsNjFLWDZaTEhCZVg0V1Fub2V4SnlWcFlUR3JzTTdiLUR2ZC1JMnV1OV8tclI3Uk50WE5pQmlnQ1RoSmtpUTVHaXZvR2dfMmh1T3ROazdSTjU5dEJTYzNCU0sxdmRwU0VjTGJuMW1tb2Y0LUQ4WERR0gHcAUFVX3lxTFBrdGN4T08xQndSY1l4eHV5bEN1YmtBbVMyalBSZ09lZlhXSzUtRG5xaTBzeEJMSUtxTWplVnR1cGtKcl9ySE5COFhLYXYzc09CQ3VaUXB6TFJIZmxPNHBpYjk2dmQ4b1NtWWt2eU1ZR1ZfbU5YbTVlRnVYWVY3Y0c4M21kM0JUYWNyaXZIX3BWbkZSWWh6SjZma2N0Ul9pWXNBOE9LQm1PbGRKRFU5ZHFmaEZYNll4NldQN3U2eGRGZGtXRWhEMGhmS2FPRDRTdGVTQXpIaXNkUkNzOTM?oc=5",
      "domain": "thehindu.com"
     }
    ],
@@ -175,39 +175,45 @@
   },
   {
    "name": "Africa",
-   "count": 5,
+   "count": 2,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "US warns Russia-Ukraine war could expand to other countries",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGpRd0pDLTVEaGQtSEJ3ejExcTlxcVJ1LUtsSVRJNkhYZEU1cFlPVFVzWGUtcjVtUzZYVG8zTHNTOE9iR3dCNXlOSDJtb0dDUk5tdlk1WkNDZGE1ZGVzdjVLaWliWW51MjZSXy1KdDU3SDh5Wk9WTWF5QV9OWHF2Y2l1SkNPV3BMbGVtcEtZZlpWRUpTQXd2NTlzaG5zZGM1Ml9xS2VYSEMySkZQQ28wNWY3Z1VUSm8?oc=5",
-     "domain": "premiumtimesng.com"
-    },
-    {
-     "title": "EU countries agree to restrict tourist visas for Russians",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVJpVTV0eWhQdmhMNWUtSDhVU1pPX2pnZUJsU18zT2JMbHhBYXQ2YW92T0ZSXzlGQ0tQWGNDT2FTSjRVV1JxdF9qUjdVT2FORzRfODM2RHFyT0c0SzRrMFlQOWVvWk9wLUNoQmtodkhfZFNRU0hMM08xNkZ0UFl5cnk1YUV1STR5ak9EZ3RWY1J1bEhROFVLVUxVS3NrU2NxRFE?oc=5",
+     "title": "What to watch | Cupertino takes on Silicon Valley’s twisted tech bros",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWHFHNXJrLXB4Z0NrZlB0aTc5alNWNzQyaVpWTVFzMVlCU2lYT0FEWDJ0QUJ1UU1CZ1RZQnp3RlBaWUt4WGxQbjQ2QWVET2J0Slc0czhoZHBpTERGY24yb195QmJjMGQzTjNHVTVBU1NqcFdMME9SV1dMZERTQ0FGU2xCTTE4YU4xcVBFRU5JQXlicjZLdldSbFhQelRFN1Z4aU9ka1ZZZ3dPYkFiaHN3em45eFlpWGM?oc=5",
      "domain": "news24.com"
     },
     {
-     "title": "Reflections by UNDP on how to address the tricky climate financing challenge",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnYybll0X1hEV3llVjI4VzVud0pUdDY2YzZ1YUNHSUx0ak9tVW1RVFRzVmM2b3Q3andVdTBKdEZtbU0yR2prZVkyM3FNZXg3VUJLMkV1M21HZFdQTWhkRWRsd0Z1S2VhcVdjR2xYQTdGOE13TTNzRExhdXdGTGZhWEhOU3hIdnFUeWk0aXQzLVJOUzBKLU8xeGNhN2tsRjJ2ekN1dU9n?oc=5",
-     "domain": "nation.africa"
+     "title": "Nigerian Navy promotes spokesperson, 64 other senior officers",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXlHZTh6UUIycnpxM2Izd3Y3YlRXNlhQT19GT0lPdzYyd25jbXNpaDRoWU1kdVdzMXljQ3pzbVlLc1d4ME9xMmQ5QzEwLS1RWlN6UGQteVd4SzA1aERaeV9ES1RKMmljWmZhd19tenFsaG1FNkxQeHlmeDlmN3pqMlo5U2thcGVoYmQxZ3BqLWxXN0R0cXRVbzRGbHBjMHo1R0hzUVdQY25IU1N4eW05bnduVGtCWmtQ?oc=5",
+     "domain": "premiumtimesng.com"
     }
    ],
    "error": false
   },
   {
    "name": "Latin America",
-   "count": 0,
+   "count": 2,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "What is the Sarov Nuclear Center (RFNC-VNIIEF)? Inside Russia’s secretive nuclear weapons lab",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDlmNzY1dlQtOG1vSUJuT3J3WkFNUmRrYll1NEUtcFFVWjVCcW5QQklfQ1gyd01nNldmVWlpdmZST3VrdW5UTzdXazU4MTUxTUdPaHpURDZhbjVxV3NhWnVfMDhRcUxGUWVxYVFFNnlkZ1JZTXdfUVFCT1Z1cW04X3BmdnkxY0M2aFlSOEZQMlR3VFJZVV82VmhjS1M1SUtXTjhQLWk2dlE3cXZ6OWNOOVRWd3lKc2pOOGhmeUIzWXc4dWJ6aFdMbXJjWFd5anptLV9XONIB2gFBVV95cUxPWU84NzBCaFBLbXItSThsTnAxS3Z1aVowaFRPY1VreVlsZkZ4MC0yT0cyZUN6RElxbzFHbHdiNFBHMXlEbGhhZ2lUNDhiY0FOT2QzZ1QxM0YyLUJ4SmlkX013YTVKUy1tN2xYRFpOOUJTNXFfaE5tNklOdzg2aFZmOEFXUHBLak16dWNESzZ0MnRpNlB2NTI2OS1sYm5QT0NHYUdZREhmamh3WUJlRk4zVXNOYnJoem5RM21TZmxWQ2pmcklLNTJNbGE2dTJIUEVXOE1ZbHRvc3Vkdw?oc=5",
+     "domain": "clarin.com"
+    },
+    {
+     "title": "What happened at the Sarov Nuclear Center? Five killed in fire at Russia’s top weapons lab",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM25LR0xlaEp5ZDJ6Y2s1cHNsX3FSX0ttMm9GYmZTZnVvaE5pV1YzTURncFJLVDBTc2wwUEx0aWRhYm10MkxoZi1MaEVuY1laQ2p3TnVsb2ZBQ1BrVEpwUi00SGFhcFQ3ZnlkaDd1TXBHUEhhMmtRQ3czRXRSS2xTSTZES09Qc0ZRdWxTdUhIVC1TWkxuSXdpajdKRW5ZbEtBTlpiOXdUaFhiZkV2c2ladDZTUXh5TUNuTVMxSFozYU1EWHBQb25VU185V29QcjE5QWI40gHYAUFVX3lxTE0wT213SU5UTDBXcnUxVGpOMUxIcFp2QXZDend3YmJObmRMNXlCXzFER2M2VXMtbHQyOHZXbEJaampuSmpTTmROaWtaU2ZnLXlhNmVqY0hJd1p3YmNLNnRKZjEtc2JGOXdSdkwwcXE1SXVFY0Z5akt3LWxVdDhobktvbjJzR1NCZy1oaXFILWR2UVlKVVo1OWRDZmNzOGZuaGx0NnZ6MXRKTXRfUnEySW9CcWRrc0R1cjJpM08wazliS0taaTVTNzdJTnRsLXFzT2ZUWW1kVjFvNQ?oc=5",
+     "domain": "clarin.com"
+    }
+   ],
    "error": false
   }
  ],
  "framing": {
-  "text": "The UK, US and Europe emphasise diplomatic tensions over an alleged fake phone call transcript, with Western nations criticising Russia's claims. Russia focuses on military advances and accuses NATO of escalation. The Middle East highlights Ukrainian defensive needs and recruitment issues. China, India and Africa provide minimal coverage, with China and India reporting strikes and visa restrictions. Latin America has no coverage of this story in the sample.",
+  "text": "UK and US outlets emphasise Russia's disputed transcript allegation and the nuclear weapons centre fire equally, whilst European coverage focuses on diplomatic rows and military escalation warnings. Russia emphasises its military gains and treats the transcript dispute as Western provocation. China provides minimal coverage. India and the Middle East stress Ukrainian military successes against Russia, whilst Africa and Latin America have negligible coverage of this conflict overall.",
   "model": "claude-haiku-4-5"
  }
 }
