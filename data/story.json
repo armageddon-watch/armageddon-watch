@@ -1,16 +1,32 @@
 {
- "generated": "2026-12-05T07:58:15Z",
+ "generated": "2026-12-05T20:34:35Z",
  "window": "last 24 hours",
- "source": "GDELT and Google News",
+ "source": "Google News",
  "topic": "War and conflict",
- "focus": "Russia",
+ "focus": "Iran",
  "regions": [
   {
    "name": "UK",
-   "count": 0,
+   "count": 27,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzBJWGhHenNITFF3cTRjbkRwRVNybm9KRFRwdWJXYVRfQWNtVlh3UlJMd21EOHZycjZqSHotVjdIV0xGcS1TSEd2Y01MdmJpQlQ5NXZtNzBrTFhJVVp2UGpLdGRqUTlNTllMOFlnUG1kSWlPYkllSVF4dkJ2dkF0cFFpeXZndmtLTXlzd0JfMXdjX3pxQnRNcXhEdF9GdTFWendpSy16cEZQTHhkVXRWdl9GV2FuUjZaNFBRVnNWQm9DMHl3?oc=5",
+     "domain": "theguardian.com"
+    },
+    {
+     "title": "US fighter jet goes down over Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaE95ZGJDeWRlS1ZzTWpKc2tfMVVPb1kwa3ZqLVBpYXJYTzc5ZG1jUVBlXzdxOWdjdExVOWlFYXdMVkMweFNrQUxBZWx3c2FsSUYwYzVQNXVhbTZpdG1fbl9JWU4yQTE1NjJqSjRnODRZTV9QcmFzdnVyR0FqOE14WGF6RzBNbkFBM3c?oc=5",
+     "domain": "news.sky.com"
+    },
+    {
+     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRXRaSnFtQUFzU2N3NlYyWURlanBYaDZpa3NVSm82TW5TSE1RNmp5X3NWNjNWa1ZNVXR5NDV3U3VpS3cyc3duWEE0dnFaejFLejNfbDkzdXFSMTVBSWc?oc=5",
+     "domain": "bbc.co.uk"
+    }
+   ],
    "error": false
   },
   {
@@ -20,18 +36,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUE3WjFZNU5OY05fSHpiLThkWm82UHhPZS1CTVE5VUFoYTBkdHBhSGtldW0tVnpFbkdhN3RwLXFBVnRhWm1TYXQ3dVdTQXVBT1pXVjhRNThVRXZ2VjNRem9ZNFRxV2MxcDQwV19qUHdKN2VxRmV2dUZzLWtsN2x1UVpsSUEyRU9CTWxqQzR0QU5YVDg?oc=5",
-     "domain": "nytimes.com"
-    },
-    {
-     "title": "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5",
+     "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
      "domain": "apnews.com"
     },
     {
-     "title": "Five people killed during fire at Russia's main nuclear weapons research center",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbE1Ec0RaekwxbFgtRkd6R29ESDhiUzdqMkxVV25OQS1IREVpVEc2S3IwQmpSWU1oaEZkTVF4YnpKLTVaUlRnNmV3Qjl1TkJEOWFGLUg4ZHQ5NnZnRGxpNEo3UW84RHUxWlNiR2dkVEVBa3VIdWJfaWJST21RSjFadGhFXzVnNUt2NThFcEd6U0NkWDljclp4RFJoTUJ2NGfSAaQBQVVfeXFMTnpWOEdwT1dPUnIzOWNqZUw3SkZhYy0ycDd5QXEtOXliVUJtTjJOZVRUcnUxNmpvRWYxaWJ5OWhXM2kwVks2QTBjamlNYTg4UzRaTEs1cVg2ZUdSc1RTY0l4Z2ljcWczLVRsRGlrVjNLZEdfZEgxX2c1TmwxV29PSW5RaUJja1BQOFFYOE9QUWFVUGhfdkphdHVnUTRwLVI1eHBzRDU?oc=5",
+     "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMl9RZ1d6ZjVWcDZYYzZHUTdHLVhiSWdLN0gzVHVlZzJuU1NCZmFxWjZtTm10Z1VYdy1sZ0Y1ZlZUazBXQWlOM1dqUVZVSnM3U3lyX2M1SmZkNllfZWpialN1SzJuVW9ZSlNJMGJkeU5lVDhrNkNwSjFXejJIRlRkOTBUUlZOVjlzQ3NLNHhFQ1JXZmdpUDJV0gGcAUFVX3lxTFBadU1SMkFzX19yWnJsbHJ3dUNkSW5iT2VtZ19GcHZMZHROYkNLSm5OUG9XbWZROFlXWE5WTWx5TVRqeHJLNDFVVHg5UGQ2MFRTRGhxRk5pNVVRcGRiWmpVMnJnSXdTUnZfTTJFRHRMREd3THpsNmtaaDJoX3JiU0ZFQnl0NFJOOFotamQzNTlNeTNrbUxUZUZkRXhkeg?oc=5",
      "domain": "foxnews.com"
     }
    ],
@@ -39,42 +55,47 @@
   },
   {
    "name": "Europe",
-   "count": 2,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Fire kills five at Russia main nuclear weapons research centre",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "title": "Drone boat rescues pilot after F-16 goes down near Iran",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0l2bW1fWHpHN2VETnNPZjcwb19nVV9TNXpRVEhOalRCZjdwNmlPMWJxN0RHYjFfZ2I1VTFOLWhXdWJPZ01LbFhUWkpFOWtKZ3BJNUtDbmV4VHBqemNJR2lKLVZLZUpRWTFfTnc4aTc2ZG5YOFdzR3pwWG5sTHEwWk1qOWNhNjlXOUN2aUNWNXBSU18zU3c?oc=5",
      "domain": "euronews.com"
     },
     {
-     "title": "عاجل . - استطلاع : نصف الشباب الأمريكيين يعتبرون إسرائيل عدوًا للولايات المتحدة",
-     "url": "https://arabic.euronews.com/2026/12/04/half-young-americans-see-israel-as-enemy-poll",
-     "domain": "arabic.euronews.com"
+     "title": "US fighter jet downed over the Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeldVWkZWa0N3b2JxdEtUSFAxQXp4WXVTYzdIZElwdXVmSGZFdHd1MXJBblRxUndnNHNjeUN2cEVkckVaN3FkdHJSZzhuRGZZQkd2VU1PY0g2NWRtZGpaYXNFRnFaMGs3cmF5S0htUmdya3pXTVJ3M1VwMUszNUp6YWVxUzB0cjZ0N05jdHh5UHkwb3owRjB5TEpB?oc=5",
+     "domain": "france24.com"
+    },
+    {
+     "title": "Yemen: Saudi coalition launches operation against Houthis",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5",
+     "domain": "dw.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 96,
+   "count": 7,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Macron-Burnham conversation, Europe’s preparations for war: senior Russian diplomat",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jaUtadVBEQ0dGZzllM1VaYm0zbFFqMXVIVGpLNXlnVHZieXk1MDNZNlJBVTlJXzFOVURGaTI4UmxsOWJQcGxwQtIBTkFVX3lxTE9HdWhTZUwwQS10eUJxUUlEWHllczBCUXB3NE9sdmw2OWlWSTFsVERGNkpiUDhiYnE4bHlCdVdURElkb3FwaTZNd3V1MndZdw?oc=5",
+     "title": "US waiting for Iran’s next move on ending war — Trump",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBYZmwxcmdRMWFXWWlQc01UMTVDSjkydFRvczhlaFVhT2cxLXNmTGZMYVJrUkNKYm9FXzB2ZnJQcGxLX1BD0gFKQVVfeXFMTVBDNXFSX244QnlxcDgyUU83MGFUbTJ4VEpXMzE2RWV6Z3BEcE8zX1NIN3JKQWdwQWRpdGt6dmNSSE0wOTBVeEVmRFE?oc=5",
      "domain": "tass.com"
     },
     {
-     "title": "Deadly incident reported at Russia’s Sarov nuclear site",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeGlEamhqNTRocFpFWGJubGtxcXY1ZnFrWmZZa0tuNlBJU0ppZU1Tc0xXMVg2dVBLRnVLN2Z2dkllamJyR3hTZVNDYmVmNFhRbEhuYW8wbVQzRlBTanVrYmpNSldUZmNiUEtN0gF7QVVfeXFMTktKZ1o2X1NFaUVEWmd6Qk94UTg3YmZvXzk2NE9MM0F3enZGVElGS0g1YXU4aGFyRy1BcjBVdHN3V0FHajNRYTg2dUxYeFJxR2l2LWxBTEdmc2dkSGVzb1RMbk5CYlA1SE5kN0ZQSjlqVVJyT2lJM0VDYVFv?oc=5",
+     "title": "US F-16 crashes near Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ULU9hTjVTNUh0ajhWSDlZQXRnbHFZUFZRM3lFYm5kYUpnWDlBY185ancteFhLXzBINlF0R2pQbHdRYlZ0Ul8wS1IwTEZzUlhDV0xiVlJyRFFJT0dQSTE40gFvQVVfeXFMTzNNclZPbmliN3M1V0NrZ2xHN0hOZXVOdmJ5cEVTZUNGZTRnQ1lwYzhSYUJLaXgwVE92cEZjZVVvVDVyZ0JoblZkZ25SYVdtNS1DbjlKaWxINXd3TnZXNmxxMHhZbmJKZVhiTXlvYVFj?oc=5",
      "domain": "rt.com"
     },
     {
-     "title": "Russian troops liberate four communities in Ukraine operation over week — top brass",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45ODRKZUhLc0FnNTl5MjNHQ3diVGxOZmY3c3Rwa0VkTWdabEN1OHhISW1aNGtxemFjMFAxUnBSSm9XOFdGODJkWNIBTkFVX3lxTE9EOVBTa0hFM3NVbDBVeVVhaE96RnhBUzZhQjVxMm14OTExSFZOTmJqYnVEbnUwOFR6MEhDZk1sSE1mRUtHaVI2a1pyWDQ1UQ?oc=5",
+     "title": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlV0ZxRVYwbElTQnFXOFFhWllxUWF3U2JnNHkycGRGOU4xR0xFUUg4a21yX1JCOW9GWFpTdkczVnRhVVpZT2R4R9IBTkFVX3lxTFBld3g2UVF3bzhqUFFNTlM2STUtSmZYajNJM2pGbjdRS3ZjWmJfNXRhOVZmcXBmV1pGUFJnNjRVQWJpalVfMkZrZU1QY3lkQQ?oc=5",
      "domain": "tass.com"
     }
    ],
@@ -82,42 +103,74 @@
   },
   {
    "name": "China",
-   "count": 0,
-   "capped": false,
-   "tone": null,
-   "headlines": [],
-   "error": false
-  },
-  {
-   "name": "Middle East",
-   "count": 65,
+   "count": 23,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTN4VmdpN3pETHRsRUtJRzVGdGpURjlKRkxpUnlTa1NjalZPSHVzM0IxX2pCZ2ZfVUI4YUNtVTlRQkU5T2NvQURKaE0xbGNTcGFaSmNMOE9oOGM2OVNkMFFuSHZ5dWtfR0E4NS15bnlPRzJnc0JORXZnc3d2ZmtKLVY4YmppYVl4eTNHTFFnNVVsajlkQWtIQXBEVG40RFFJUjFRVUVEMGdyQdIBrwFBVV95cUxPdktxZzVFbTdXc0xZZGpjT3RoT1dQTHhBRHd2SE9lRWFhVUE2d3Rnb0NHbEF5dGVIZFFxVmE0dkhrRTRuUmhXSnk3QXY3dDNVdXJfWnNXd1MtYXk0WElkXzJrNlpKMzNpMl8zbXhoOGdLeHFnOW9lc3RmeDA1cHZfcUZoVmxnOHBfS2RWVXRSVlY4Y0FvdjJoQUFZNURycTFZT1YySWtKeE5mNnVGTEJN?oc=5",
+     "title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXpPSGtSb0dvNWRJSGhyaENFbjItQ2Ffdk1hWWFyUDBOQ3FUXzJzbktETXM5YmlBSGR0eFdNRS1YZWJyQkdTYmJTNHQ3Q2RveUk2S0pSMGVMajN1a3lxb0Rma2JlVHQ2TVJVVGJlaTZ6T05jTWtCTjZXaWJvZHlLbzIzTEE3OXBXakVpMGNuaVp2MUFfSGlHYkVHN3djREpoRjhJTmVDR3JEN1RlbEkwelpYMHk2T1kxaVYzZ1JidDBnQVJoUFRRWlVYTDd4TklE0gHQAUFVX3lxTE1ldE91Z3NwNkZObGV3LUJYQU80REFpY2k3VzI2dTFtV1pKZ25OeEhNaE52VW0yS1BPV1VWOFd4VjRCWkRxbEFtWldEN1dyQlo3UjItWkZwY3hLLU0yS01Sem9IVnpsQkJtUTJtUWlhYlM2RkdhM24xcVE2Yy1iUGdyZ19nMGlkMUtLbW5jdXhvUXEtUlVtcXQ4TkZxdmN3MDkzMzdnWWt2bGZUQ0JQcVJiYzFKM3V3UmVDY2F2M2NpRkZ4V091US10WGhHWkxWLUw?oc=5",
+     "domain": "scmp.com"
+    },
+    {
+     "title": "Iran's president calls for greater regional unity to counter external pressure",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZTHhRX3BmTVJtQ0dfQlVRbDNzV3VMVTVkUEtSanRCckE1Z0I3eEcyNVJVb0tVM0FIZ3ZCUWFHb3pXREljRTdZNHY5NUV1WTc2eWJJZ1R1eHZLaGtNV21QZmlWd3J5eDZEZFFDSVdmRHQyX0JTckRRMXBpQTI?oc=5",
+     "domain": "english.news.cn"
+    },
+    {
+     "title": "Iran, US trade accusations over mine threats in Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2ttS0otdWhxWnB1czFwYm9hdkMyaFpKUnJPLWo1bzAxc2pDOS1uSU5OYUFoLVQwYnpIb0VOYTJqeW83SWZqdUNkZFk0dEJmZUN5UmFnVWltWWlsQzZjSklZZV9jTDJ1OGdLazNVbjZzc3RyeUUzZWN6NmMxYU5taFpIR1BINk1vSXVfREdsdGQ5amZOeEJaZzZqVUFrUllvS3JsTVlvTWd2YWphX3NRUGdkOUUxOGRENGhxRE1ZYUVXVlNNMzVz?oc=5",
+     "domain": "news.cgtn.com"
+    }
+   ],
+   "error": false
+  },
+  {
+   "name": "Middle East",
+   "count": 100,
+   "capped": true,
+   "tone": null,
+   "headlines": [
+    {
+     "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "Iran’s IRGC says three oil tankers hit naval mines in Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHpmMHFiZHNSbWtwdElFbU5oT1Z6MXd5M2pHZzZaR3IzdGo5RVlnSjh4blB4Szc1aWNEdk5UTnNfSmx4blRZYjlrajcxMTRlLXpRWmdLMi1ZRXljUWthUzQzWUhIdGtEWUVfNFlPeXNLOGlZczg4OFh0RkVBOWZYZ0I4N0lfanU0STV5SWo1RDVPeUpiN3FJSDN1Tkw5dWRodUE1clkwY2M2TUpQSkl1a0F5RWpMYlpuVUUxRkw5Y3NaT3FGZkxR0gHMAUFVX3lxTE1kc00wQlRhVW1Xd1lwQXJza2xrV05KRG4zNkh2ZWlFWXhsTFFhdlNzV05OZGlIdkc4TXg2SWxGMm1uZDQ5WlBKbVpON0MtSk0tazZ4NFFyQmthZ3NOSVEzZHNTajdHcUNQdHFvR3VwRlNySko5bHdvX0JxRUxERzZkSGphaGlTLU82RzRfYmJhMFRvWlpsdlViUzRTMGU1Q2w3MjVaTXhwS0hRTlRUazRobXQzSzVsVHRJMHM5TnJFem5XbC1jSUJLeU5PbA?oc=5",
-     "domain": "english.alarabiya.net"
+     "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
+     "domain": "timesofisrael.com"
     },
     {
-     "title": "Bennett has likely accelerated formation of the minority government he tried to block",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlhydjI5RTVLSnFZNUxWVzRhMFdkeW1KSjk3eVZERzZLck9zX05hTmlJa1RXbzB0RVZDVTVwNXI4Rk9LY0FuMHpqVkFVOHF5UGdsVUI4Z1FiYjJCU0NULWhoM3BPYWFHeVBEMTc1dFdLdDVSb1VVMGtZOG8xczJFUHJrY3pxaFhheno1aU8yWWhpN19pRjBtVGJoc3lJZXJkUkZnZTRhNXE1ZURYcDhnN0h6c1kzVmPSAbwBQVVfeXFMT0RsaFM1UlpyRUU1aUJCYWZCOWR0cnluYnNxZ1Y2SHZEOXdHbGRHekk5UE5ZOWNaUmNrSHFzTU4tT1N0LXd4OFljWTNYcUlZQl9FZDRvVXplczVVNjZQY05wdU9KZkg0cmNZWjdQTkU3YlZXaWFjX1dmNExsTW5Damx6N2c4V0RZSGd5OXN2Tlo4Z1JhTzI2MVhOT2g0cHdyWmVuTkRNOFo2NGtfdkJLZ0swMnRQLVp0b09sOGg?oc=5",
-     "domain": "timesofisrael.com"
+     "title": "MI6 chief says conflict with Russia not ‘inexorable,’ Iran’s actions could restart war",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVozWDJkc0l2OGJkNHJFUEdibldGeS1yYXI4VG85blIzTTY3MjY5dld4SFRYc3dwNjROc3JaemtFbFFBWVhHOGgzNm5TVUJfS3UwVVBCSDdmc3BvS1lGcUZqUEJRcG9qWjBYdFRGdU05clVsMkVDOXQxdUxkei1BQXY3aVJLLUtUcFl1a0dnOWVxLTFDOUM0WGFHN1k5X2hEa0cxU0V2Nkl2emJpSDJpUkZBWG02NzZCRlh2andMc3RaRWlZcHNybkl6d0pWSHVK0gHWAUFVX3lxTE9lcktWbkFsRy14VHBjeXFmVWd1YWFBOTBGa0pGMmRzenBPTzhESlk2ZzZVODlfWFdDUm1ndS1QdzVUMFJQbEN3N25iblo5ZFdSYS1OZEh4aUhlRldnZjJBeDA2Z09IVll2bnJTd3dJUmR2OTFHWV92V25PeW9peG1aMlNfVUlrLXl5bVczVWZQYXFrRFFhNHM1TGZFZTVtNW1BTHJvc0V3T1I2Qk11RUxDQTI4TkMtUEM3Zm5hU0JzdUZXbkZ6VDVtNkVWakZUUEZwVzhyY0E?oc=5",
+     "domain": "english.alarabiya.net"
     }
    ],
    "error": false
   },
   {
    "name": "India",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Trump Says \"Pilot Safe\" After US F-16 Jet Crashes Near Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVlhJdUlqN2hybHkzWGllVFZOUmNlbVhCMzQ4THdpUndzYXkzclY1bVJkMnRmV3dfeXhodERQWHJTMnRWV05MNEFjT0M4LUh6MFhEV3MzOE1GTlI5RVBpUmdPNXo5OS1FNnViZ2hOYlYyeTNEZXRiMmFxWmtYaGlBeVdGc2JhQWdVaTNmUS1aWV95UmhvS1VFekQ0dXVkR2lQb2EwTjFhRFhEZlVIRmppZzVvek8wdnRpZENwRGxHZFVXRHFVRXJtT1FBb9IB0wFBVV95cUxPVHdHOWpWQmo3MjJ3b0FCOWxoN2t6eEF2d0FsVG5MTVRCcEtUUGxULUppRXltUDhOenU3Zk40U2hscnlhd2FjWjRsQTRHNUZIUHZ6MW5kbkJvYVpTbXp0cHFiRl9leTNiYzVfYXpiRENIUmpQbkFtZ1B3bWtCZ3ZWdEZqVFptMEUxS0d0cDd2MExURW44THdzX1Vub2xFRkswSDFYbWdZWk1YTnR0ajJ6X2x3d0R5VDFQMXVhOGZKMEhfWUpVd0xDUXI2ZS1fNVJzSXpj?oc=5",
+     "domain": "ndtv.com"
+    },
+    {
+     "title": "Friendly fire? Iran claims US F-16 shot down by another fighter jet",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYjVJVlBoYUxjWC1RR2t0RU5yaEdiOURmenVGajVobUNWOHJQNlZreWhONnlLZXVuUVJQelROTWU4dDNVTmFyZEh1RzQxaXFwSEZuSjEzOXh6M2Vhek1uZm8wTzBRUU9FVUlldVJZUXVKeVNQQnJRUGU1blQtVkM4VGZSUzFoYWY4dzQtZmRyNUM5X2xGZEN4dHpUWjIyZURFMXNyYWNuZnEyUU9laDZHaHp4TkVkSjRLaHdlbmwzZVNsSmpib09yRlBoUjcxWmlIcUlSM0MzYUxHRjRBMW9z0gHkAUFVX3lxTFBNS2F6eWxfY3E0clc3ckpKTWRzTExZcDUzX05QclZHajh2TU1ObUxNM2JYdHREVTFZTjZkaFlIaGU0Q1pPMlJsS2JFNXRVZExjai1WMzNUa19DSkFmdUc2TUNqSVNycW1meTFSSHZicXo5OWJBWXBOcXg3RGlmVnZsZjByNHdJMDlKZ2lKNWdKTVNNWlF4Y2FramE4QzRXaDRoRlc0YkdEQmE1bF9IaEMtTmZEYW5oRDQ1ekF6eC1zbF8yc283SWEwVnNyOFZ1Rno1c05CWm5LWXdrY2YzU2JmY3pzVg?oc=5",
+     "domain": "timesofindia.indiatimes.com"
+    },
+    {
+     "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5faDBiWWpLa3cyS3BWYU1RQ3BrQmt2b0d4dnp0ZjRvTWZPdndZeGNzdzV0OTF3OXlCa3A3akhB?oc=5",
+     "domain": "thehindu.com"
+    }
+   ],
    "error": false
   },
   {
@@ -127,45 +180,34 @@
    "tone": null,
    "headlines": [
     {
-     "title": "World",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Yd0YyUFI4VFZjSTlxeHkxdVprYVROTmhReUp4NHkzMmd3S1dzMDNqMzVaZ2t5eC0yaWE2VE4talZtZw?oc=5",
-     "domain": "news24.com"
+     "title": "US fighter jet downed in Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFh3THlxTXVRRWlpcUU5TXpYel9HcW91Q3FBclN4NU5aOVZrbnN4OWZSZ3hlN3QtVWdKUGZ1ZG5JX0N2enlIUmJYWkotLXhQcDhHT3ZWczlZU2RTN01NcGt6VllnSnhCUHd2c1lYc1FJNEpXN3o0eE5JUi1rN3lCYmtXbTMwRnhwRkJPb1FmZloydzV0SXVfMmdkVGU5cXM?oc=5",
+     "domain": "premiumtimesng.com"
+    },
+    {
+     "title": "Finance and Markets",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50ZVBaWUNJbFRQLVVUUE5fTERFNFUwUU11RWVSRWcxNDRMX1UxbXJINmxCOVZfblVlcU4xSDdUZEVoekMzOUdWTk5acHBDRVNxaF96VFZ5SlBJT19NYnBZdG1ZcVVVaU0?oc=5",
+     "domain": "nation.africa"
     },
     {
      "title": "Dangote Group targets Egypt for third mega-refinery – Report",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQazJyY3IyWTkzZmI1eW9ySGRwLVhuall3T1l6UXM4YTVXSlRsOGE4VTFpMXc2MlNrTnNnZWV1RnhuMnZ4ZXVMeXlmR3NfemxfUmZoM0lHWTg1UnJlOVFFeFE5TEVFVnRSVlpfTUpsWUpjOW9FUXRRRzVqeXpYeG1Eb1hkR21yM0dzNU95ZXdhemI3RG54YWpoWGd0bGdTRVpTSFcyRW9GdTNRejMzbjRxWk9qRkw4M0hDa2lNNWpReUtpQQ?oc=5",
      "domain": "premiumtimesng.com"
-    },
-    {
-     "title": "What to watch | Cupertino takes on Silicon Valley’s twisted tech bros",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWHFHNXJrLXB4Z0NrZlB0aTc5alNWNzQyaVpWTVFzMVlCU2lYT0FEWDJ0QUJ1UU1CZ1RZQnp3RlBaWUt4WGxQbjQ2QWVET2J0Slc0czhoZHBpTERGY24yb195QmJjMGQzTjNHVTVBU1NqcFdMME9SV1dMZERTQ0FGU2xCTTE4YU4xcVBFRU5JQXlicjZLdldSbFhQelRFN1Z4aU9ka1ZZZ3dPYkFiaHN3em45eFlpWGM?oc=5",
-     "domain": "news24.com"
     }
    ],
    "error": false
   },
   {
    "name": "Latin America",
-   "count": 2,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "What is the Sarov Nuclear Center (RFNC-VNIIEF)? Inside Russia’s secretive nuclear weapons lab",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDlmNzY1dlQtOG1vSUJuT3J3WkFNUmRrYll1NEUtcFFVWjVCcW5QQklfQ1gyd01nNldmVWlpdmZST3VrdW5UTzdXazU4MTUxTUdPaHpURDZhbjVxV3NhWnVfMDhRcUxGUWVxYVFFNnlkZ1JZTXdfUVFCT1Z1cW04X3BmdnkxY0M2aFlSOEZQMlR3VFJZVV82VmhjS1M1SUtXTjhQLWk2dlE3cXZ6OWNOOVRWd3lKc2pOOGhmeUIzWXc4dWJ6aFdMbXJjWFd5anptLV9XONIB2gFBVV95cUxPWU84NzBCaFBLbXItSThsTnAxS3Z1aVowaFRPY1VreVlsZkZ4MC0yT0cyZUN6RElxbzFHbHdiNFBHMXlEbGhhZ2lUNDhiY0FOT2QzZ1QxM0YyLUJ4SmlkX013YTVKUy1tN2xYRFpOOUJTNXFfaE5tNklOdzg2aFZmOEFXUHBLak16dWNESzZ0MnRpNlB2NTI2OS1sYm5QT0NHYUdZREhmamh3WUJlRk4zVXNOYnJoem5RM21TZmxWQ2pmcklLNTJNbGE2dTJIUEVXOE1ZbHRvc3Vkdw?oc=5",
-     "domain": "clarin.com"
-    },
-    {
-     "title": "What happened at the Sarov Nuclear Center? Five killed in fire at Russia’s top weapons lab",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM25LR0xlaEp5ZDJ6Y2s1cHNsX3FSX0ttMm9GYmZTZnVvaE5pV1YzTURncFJLVDBTc2wwUEx0aWRhYm10MkxoZi1MaEVuY1laQ2p3TnVsb2ZBQ1BrVEpwUi00SGFhcFQ3ZnlkaDd1TXBHUEhhMmtRQ3czRXRSS2xTSTZES09Qc0ZRdWxTdUhIVC1TWkxuSXdpajdKRW5ZbEtBTlpiOXdUaFhiZkV2c2ladDZTUXh5TUNuTVMxSFozYU1EWHBQb25VU185V29QcjE5QWI40gHYAUFVX3lxTE0wT213SU5UTDBXcnUxVGpOMUxIcFp2QXZDend3YmJObmRMNXlCXzFER2M2VXMtbHQyOHZXbEJaampuSmpTTmROaWtaU2ZnLXlhNmVqY0hJd1p3YmNLNnRKZjEtc2JGOXdSdkwwcXE1SXVFY0Z5akt3LWxVdDhobktvbjJzR1NCZy1oaXFILWR2UVlKVVo1OWRDZmNzOGZuaGx0NnZ6MXRKTXRfUnEySW9CcWRrc0R1cjJpM08wazliS0taaTVTNzdJTnRsLXFzT2ZUWW1kVjFvNQ?oc=5",
-     "domain": "clarin.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   }
  ],
  "framing": {
-  "text": "The US emphasises Russia's diplomatic objections to alleged fake transcripts and disputes over European talks, alongside the nuclear weapons facility fire. European coverage focuses primarily on the fire incident itself. Russian outlets stress geopolitical narratives including the transcript controversy and military gains in Ukraine. Middle Eastern sources highlight Ukrainian casualty figures and unrelated regional incidents. Latin America and Africa provide minimal coverage, with Latin American outlets detailing the nuclear facility background. The UK, China, and India show no reported coverage in this period.",
+  "text": "UK coverage emphasises diplomatic channels through the UN secretary general and regional security concerns. US, Europe, and India focus heavily on the downed F-16 pilot's rescue and technical details of the incident. Middle East and China report Iranian responses, with the Middle East highlighting calls for negotiation and Iran's claims about the jet's cause. Russia provides minimal coverage with brief mentions. Africa and Latin America show little or no engagement with the story.",
   "model": "claude-haiku-4-5"
  }
 }
