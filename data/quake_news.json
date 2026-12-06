@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:40:55Z",
+ "generated": "2026-12-06T20:40:24Z",
  "source": "Google News",
  "quakes": {
   "us6000uee5": {
@@ -87,14 +87,14 @@
      "source": "Around Prague"
     },
     {
+     "title": "USGS: M6.1 earthquake hits southern East Pacific Rise",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80amxLWTVBTjZ5d1h3SzJETGIyOV9YWGtFdUFXNzhQMjRPT0lVUVUyd3N4ampKbGdKU3Z4Z3A1R3pVX1ZJclFlZ1Y2OEd5aFdMNTJ4cWkzY2RobVZxSGJNdGdEaW1DWmRaN3RaR0VB?oc=5",
+     "source": "CGTN"
+    },
+    {
      "title": "Fiji Earthquake Update: Agencies Confirm Magnitude 6.4, No Damage Reported So Far",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjU3Wi1iOEJNUGkzSTFoUS13YWVLUHhaYUo1UFl3YUJnc2ZQWUtmZ0ZFLXMydktVS0pZTi1ZMF95Vl94QUhyVHhRZTdVcFZWMlk2VHFNZWljUE9WOE9hNVk3ZnYxbndvSGdHUTB3cExDY001bHR4Y19JUkszWktxb2hzWmVWMkhKdG5IQ2xKQURyQnlIRGRQNVR1WDRhd2h2WGIyYzFibld4RVNYZVE3TDFETy1BaUtF?oc=5",
      "source": "Around Prague"
-    },
-    {
-     "title": "Very strong mag. 6.1 earthquake - Southern East Pacific Rise on Friday, Dec 4, 2026, at 09:49 pm (GMT -8) -",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajZjaE9YYmlEcHdTMVRWUElkeVNUM2dQb0RCNU5NZjdaVW8yWE9PdXlZZkZJV1J4MGY4c2I4RlJVMEp6aGxRTWRjaHdOR1Y5QklYVEJNSGo5MzhFdlg4SjV5SzhyVmd0N2l0Vi1OYWhwcm1PNG90cDEyalA1V1hILWs1LTBuYmNtdi1JSHAyN2M2QTRTdThhMUtycXBUX2oxeFlfa1BrTUE1UGRaLXc?oc=5",
-     "source": "Volcano Discovery"
     }
    ]
   },
@@ -130,11 +130,6 @@
      "source": "Around Prague"
     },
     {
-     "title": "Earthquakes Today: Live List of Quakes in the U.S. and Worldwide in the Past 24 Hours",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FYkt3TzRYLUt2Y09Gb1FjY1VvcmlERzNrdW9xeXcwcEJNdWUyRWI1NklaSmxMVUdrOV9uZHNEQ2NUUEpNaWgzSEFKcW0yZURfS1FBQm5tZ2NIdlA0YW5HanhB?oc=5",
-     "source": "Around Prague"
-    },
-    {
      "title": "Strong mag. 5.7 earthquake - Bering Sea, 49 mi west of Amatignak Island, Aleutians West Census Area, Alaska, United States, on Thursday, Dec 3, 2026, at 12:59 am (GMT -10) -",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVU0bDdjelZyUFU1U3ZCQjlxcXYtRl9jVHhpOXI2aUZ3dm93bHkzZmxYTkhCR0VneFg2RV9WXzJ1TXpIb2hTQmJIdEFOWjFqX3pDaS1IZXZzeF9obk5EbXlxc3M3WmxnemM1dWY2ZGlSaHBuTzVxUFRRWUc4Y3hRMGlFaVBNS2RRZ3dOeW1IanNkaDg?oc=5",
      "source": "Volcano Discovery"
@@ -146,37 +141,46 @@
     }
    ]
   },
+  "us6000ug3j": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.6 earthquake - Solomon Sea, 163 km north of Rossel Island, Milne Bay Province, Papua New Guinea, on Sunday, Dec 6, 2026, at 10:21 pm (GMT +10)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW0xRTRCZkZrQ3prMERGOWd4dWVjNWFDMXVKZkpZYkdoaHY0alVqZmRtbjRDZFdBYWFyV1J6WW0xajA4OE1vazFvOHJVd1RBTWF6TWh2aWt1aEFtM1FZTzJBXzB5d0FRRDJPZFoxOFBjeUFER05idkRYX1NUV1pfcExtcmRrM0lVbXBGY29sODRXUEM0LXZFTXd0VDFXbUxua2xCdGtUM2EtTWZkNS03eTRlQktFR053R3d0MmFiZUlFUFZ6UjF2dmpuTl9ZOUh2Nm90YQ?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "M5.6 earthquake strikes near D’ENTRECASTEAUX ISLANDS REGION",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2J2bVRqZ1NGcU9nWDBkTnh3RFhGazBhMDJsLUl1dWRfcktjT2dQVWFJTGF0OS05bnJfVGJZOEVzMFdmczhiSkNTeWVIWHdDdEFBQ05Zd1BBOF8wbDR4Z0dCd1dzT1lkWVFwb3AwTURTVVQtX1NIeUpjTkxqOUNDa2NmLXVqZmIyUTNmUjZiOGFVclJNb3lJT3p3djRjZ3NK?oc=5",
+     "source": "cedarnews.net"
+    }
+   ]
+  },
   "us6000ug1q": {
    "headlines": [
+    {
+     "title": "Magnitude 5.1 Earthquake Strikes Eastern Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY0dXdTBSS2Q5aHNSOU5uRWYzWmZQb2MtMml5RVlnSEl0S0FyajUxNDJ3LUczaEthc2hBTERQUHZGRkplVjVqNnBXRVd4LXlPWFVIcmZ0R1R1bGJJcUZWekdPZ2RWbG9sRFhWc2Zsb2tDcFhIUFJ4VnJsSUtNWFdDZktXWmxyQnZyUG1ZUDFfSk9rdw?oc=5",
+     "source": "Fana News -"
+    },
     {
      "title": "Magnitude 5.6 quake strikes off Indonesia's Java",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FNdmR4bnlfbDg2MUdkZUNNTldmWDZFQjZuMzd0VkhwNjBNcktwNlhnVS1fTGozWEpIWkQtQVA2bjJWMXdjNFllbG9kaWM0Q19hcTZuX0JtNDc0UmJNajExNFk5N0dJa0pyOTJfaGh2NGlQMkV0MDlHdi15cEF6Rnh5M1NiWk9YSzUtR0xGdEVyRHhxTFp2Xw?oc=5",
      "source": "Breakingthenews.net"
     },
     {
-     "title": "Strong mag. 5.6 earthquake - Java Sea, 57 km southeast of Sangkapura, Gresik Regency, Jawa Timur, Indonesia, on Sunday, Dec 6, 2026, at 01:03 pm (GMT +7)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVJZXy1WUEx5SGJIZWxCSXhfazY3TmVHVTNWdUlCWFBiSzRRcVlMS181VDZjSUEwdURrVE1JeV9WdFM0dklIdVByeVcyS1V6alNEYjFHVlhral9NNGRBSTZYSWtfbXdVR0g4UDRmRkZmX1RPSkVpTG5DZm5NOXVOc3NFSTVYT0NkaGlmWDl3aFlkN3BUUmpYVmlIZmhEeGRMN1lLREhkTUpYR1dlQzgzQm1LUEhMc1hzTGJBbA?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Magnitude 5.1 earthquake strikes Indonesia's East Java province",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGFDaWRmc2xVU0R0aHBVY1I2SVZCYVYwWFA4ZmRpQ1JxUEx5R2RUTGQ5VHp5SnFoMG5GV1hVVmt4WUtVX3ZJemNxYTdOZFN1dmpWVDhiV0ZwNE1LYmcwc0FQOF9OaGVIX1hLRGxJckJrS2ZsOGhJWHg3OG5mMF9PbHF6dld2S0Q2TXg5UWFsdHo1a3dmV21WZ0lqOUotWndFWEk1bTVMeGg?oc=5",
+     "source": "Sharjah24"
     },
     {
-     "title": "Moderate but deep magnitude 5.3 quake hits 67 km southeast of Sangkapura, Indonesia, around noon",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNenAxNW9TR1RObzlyQ2VrU1B1ODJzazhIdlVpQl9NRy1kbGVXc2pLSmdRZV9RMWREbUd1Qi11V2k3ZkxHSGxfWEs2WGpTSmhBa1RwV2t6emdaMmZHcndIMkxzM25LWG1ESWgzOGdEdTc1a05MaTVQWElsWmRMWHpnWXNVbFV4bmJLWmtDckozSHpIcVBFRkFIM3BkbUZIRmtsczI5dTluUWo5X2xTd3FHT3dSc1psX0ZLUFBNZmtpc0VTMk9URGxyWnVnTVd4WXpieG9DZzVBa2N1dFdfdF81aUVLTW5LT0UwUlA4?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "Seismic-like Event, Possible Earthquake, Reported About 10 Minutes ago Near Aomori, Japan",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc2l4cUNVeFdaS2NnVjZJZ0tTVncwQWhpY2xwaDFVZFVGU1k3NDFtRGVQVHRrWWFwNkxGSlRzdEIxSkNLX3lORVhlMWhiWUxWWHUwMk90NUMybjB6Ym85Xy1EMG5vZnZfcGZUWDVUS0xEX1FEZnE2cFU4OGpybGRNZGRodkxoQ0pWaDdpSmNKajhJdksyNzdWcUN5a2JiVGNHTkt2RjZwUnpJTGlBZHJoNk1TTTRTRkNnd3VxdlhtU2MxYUM2YTNxNWdscTFVSFo4MVRJV0lSNmpGNjNSaE5Pbk13?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Bangkalan Earthquake Felt in Bali, BMKG Confirms No Tsunami Potential",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vQjhCQ1BPWU0ybjV1OThKUkUwZlNZUEhYY3NWdU5qWlBCaW96dXVlMHNlRDlyNzhCeUs1ak9DZ1FCekxiX1RXT2xDb3lSNVM3eEN2dkNiVzItZnZiVGNyNlNXZFp4N2JtdVNmNXhGTGNPOWM?oc=5",
+     "source": "Aktualita.co"
     }
    ]
   },
   "us6000uf91": {
    "headlines": [
-    {
-     "title": "Earthquakes Today: Live List of Quakes in the U.S. and Worldwide in the Past 24 Hours",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FYkt3TzRYLUt2Y09Gb1FjY1VvcmlERzNrdW9xeXcwcEJNdWUyRWI1NklaSmxMVUdrOV9uZHNEQ2NUUEpNaWgzSEFKcW0yZURfS1FBQm5tZ2NIdlA0YW5HanhB?oc=5",
-     "source": "Around Prague"
-    },
     {
      "title": "M5.6 earthquake strikes near southeast of Easter Island",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkx5ZmpCcmN1MkI2UU52QXpmME9OaXREdXFSU2kxY0xTeVhvQ1ZHRGsyd0toNVU0eDk3b2RualVWODRTM1FCbVRFbm10eC1ldFdZTm9Ya2hfaHVucUVOWmFXd2ZXdUZkQjlqdFpBWWpDNmlzTGs0Q01nVzVhUS1iMU8wYmQzR2VKOTNNV3NrTEVFTkRFZjhKUUxuOWpxN1E?oc=5",
@@ -190,6 +194,11 @@
     {
      "title": "World Earthquake Report for Thursday, 3 December 2026",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFhpLUt4dW52UlFiWldYeDdYcWxjX0ZnaE5OMkJGZ2MwMGtTNmlBUjduU01ZN2JhRlIzZXZQNVByMnpTRm5nemcta1luS3NnTnhTUEZQQUh6RmNSeHpUYm1oY3NRSHdDSEV4MlNteW9VenJfQW9RVFVoRDM2R25RTmV2Q1FrT0RUVE5VSzdneEJZTnkwLVJmM3VXRTEyM2o0NXc?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "Earthquakes Today: Latest Quakes Worldwide Past 30 Days",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16MHNGRXZQcnJBTUdhaUppTkxCOG5rUUtJVWZnTmpfQ0xPVEQxUzNJSjRrMWJDV3dyZEp3a2xGbENySHYtU1RrMlF4dFJzSi01bmZ0eHZhckJ0enJzUlE?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -220,11 +229,6 @@
   },
   "us6000ufjc": {
    "headlines": [
-    {
-     "title": "Magnitude 5.1 Earthquake Strikes Near Unalaska, Aleutians West, Alaska, USA",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQUZDVWM3WmZ2WVY1VjI2c0gyQ0VLOXdTSUt0ZFhtWmNhTjV5MG5WcEdGaW1VWTFibVZCOGRSblZfeVlPZ3RsS1gzSDMxWm5sWlBZMi1peEMyanJIZURuNGlFOVR5ZE1uSjkyb0tWMUNxZnlyeHZWZEx6cUZNMGdyUkwxQS1TRTZudW9uakxWQTdSaHdyRVc3ekZESk83S2pFZkUtRTJFUmhDTXF1S0MtcjlTVzYxZjczWFc2Nm1RR3Y3OG9DeFNUX3dubUJZZw?oc=5",
-     "source": "Volcano Discovery"
-    },
     {
      "title": "M5.4 earthquake strikes near Unalaska, Alaska",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFhFaWFpWjBTbXNMWUpkZnk2ZDBYWHJHSTVBQ2l3bWNMRGVobW1lSmtaMGNwQ25vU2o3M1NZUDFqaE9HT09HUWxNdktSN0NYTHRLbnJ0VktKbVo5R01yMEFpeHlEcHhNVl92dm15QU9OUi1OSWF2R09FdU5iZUhTLXVHWEdyVU9CazkweU9B?oc=5",
@@ -276,11 +280,6 @@
      "title": "Strong earthquake near Alaska triggered a tsunami warning",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5",
      "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "Strong mag. 5.2 earthquake - Bering Sea, 50 mi southeast of Buldir Island, Aleutians West Census Area, Alaska, United States, on Monday, Nov 30, 2026, at 02:53 am (GMT -10)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemlfN1Q0al9wcXZyMWwtNDNCS0NBUEgyem4tS1BaQTR6cnhIbTk2ci1HODNidjdzYklWdGRVYnVMQzFtUllzdUE2dWJpTWg2WHF6elBrc2drVzBRLThqU2I3ZXVxMEhjMEsyUnA0V1dLeTF6ZVB1SFpOcVBjWEN5X2N2akVlVHZKYk03cVRZd2U5eWRIWjZ2dlhleU92QjZjcWg0MjlzMjhhR2N5ZzBtWDROUFlYSVk0Q3JJWkowTQ?oc=5",
-     "source": "Volcano Discovery"
     }
    ]
   },
@@ -305,25 +304,6 @@
      "title": "Are the Alaska, LA and Mexico earthquakes connected? Very unlikely, a USGS seismologist says",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZmlEc1BrcjQxX25yTEgxa3dlRXY2ZGxBQ0hiMmg3dk5QcGxtTU9lSjNGVG5CaWhSckJYSEZBTDVJUnp2NHpyVmFjNElsQXhKZFM1WWF6LUhwMGllcWs2cXN6TmpHSXo2QzBCQ3lCWWk2cS1lak9rVHEyZWRxMG9SdGl0WXlRRndyZ1ZMUW9wMVpwQUJBcTFTOVNQcDRqWUVQdVpKQTZJT2RhdkZlSFkzN2FhZVRMMUphRWlr?oc=5",
      "source": "Nacionale"
-    }
-   ]
-  },
-  "us6000uflx": {
-   "headlines": [
-    {
-     "title": "Magnitude 5.5 earthquake strikes near Lata, Luva Station, Temotu Province, Solomon Islands",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkZQNzBmU0lnbW1Id3VDc3M0V0t0aFRpUlppS2N2OFdDdVpENjdpZTlIdkgxM25weDVLSzNuZzZGeElyeWpReDFkdHEyYWIyYnB2T18yeFpvWUt3d0J1b0doODIzb1dIZG1KaG1RRGhwci1veVpTcXRoaUZURVV0STk1UjVuT3EydXl0eS1fazJub0dxVUNKeEdvTmZBV1JaY05sLV9uV0ZSdHlkWkpnUExxUHJuWElwOHJRUUhLV3NaLXBseFA3THFHSFNYMWw3MGhfWE5VeEI4c3BvR3RTVkxB?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Saturday, 5 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xaTG1vM1hJSkl1bmlfWjd5ZGktYXNMT3EzT3hDNW1EemdEVnN6UndBWi1hQUFhaE16UWhjNURiT2tkNFc0YW1kUzlmN2F1a0p1Y042MXdCemlMQzlSV0FSMWN3NXNGTTdsMTZjamR5ZDZTVmxPUEpDdDlTdXF2aWxXdDMxZ3ptZ3V0VVFYbVFqSGhhNHBqMkVXM1ZIdUZk?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Friday, 4 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUJHaGEwc1hod3BucGVwM2d6T3JFMEtvUGNCZUE3d0ZzOXBFVnRvU2g3d2w5aVZRSmhYSF9nRm1EQjVNYjBzRmI5aEJ4RVlMdWxCTk54MDB6Q0JybTdhYjA1SFd4LXhXdUEyRlp5Sm9Na3U2OTRpNkZuWnVvTWRaMzk4SG9YMWdpMmM5VjBRQlJwRjc3dnlSMFNLbXdxSkFDa0E?oc=5",
-     "source": "Volcano Discovery"
     }
    ]
   }

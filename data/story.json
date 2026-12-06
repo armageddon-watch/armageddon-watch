@@ -1,77 +1,61 @@
 {
- "generated": "2026-12-06T07:40:17Z",
+ "generated": "2026-12-06T20:39:46Z",
  "window": "last 24 hours",
- "source": "Google News",
- "topic": "War and conflict",
- "focus": "Iran",
+ "source": "GDELT and Google News",
+ "topic": "Nuclear threat",
+ "focus": "Russia",
  "regions": [
   {
    "name": "UK",
-   "count": 17,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzBJWGhHenNITFF3cTRjbkRwRVNybm9KRFRwdWJXYVRfQWNtVlh3UlJMd21EOHZycjZqSHotVjdIV0xGcS1TSEd2Y01MdmJpQlQ5NXZtNzBrTFhJVVp2UGpLdGRqUTlNTllMOFlnUG1kSWlPYkllSVF4dkJ2dkF0cFFpeXZndmtLTXlzd0JfMXdjX3pxQnRNcXhEdF9GdTFWendpSy16cEZQTHhkVXRWdl9GV2FuUjZaNFBRVnNWQm9DMHl3?oc=5",
-     "domain": "theguardian.com"
-    },
-    {
-     "title": "Donald Trump names Mike Waltz as White House press secretary",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXV1OUF0ZUVXUFcxTnJKajdSLVVBUHB4V3JzLWlsdS1XejgzTjk1NHhjN2FvLWdwWHV1dkVVdU1YUXpqVW51dXc4cFBsTjU4Y3BlMThVamlicG50S284emR0UzVaelptTHkxa25OUGF0bjNSd2F3ZFo5ZVU0TWRuY19LSmkxaXdEOHRnbUE3dVdmOUEzVnZvb1ZGQUY?oc=5",
-     "domain": "news.sky.com"
-    },
-    {
-     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRXRaSnFtQUFzU2N3NlYyWURlanBYaDZpa3NVSm82TW5TSE1RNmp5X3NWNjNWa1ZNVXR5NDV3U3VpS3cyc3duWEE0dnFaejFLejNfbDkzdXFSMTVBSWc?oc=5",
-     "domain": "bbc.co.uk"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "US",
-   "count": 100,
-   "capped": true,
+   "count": 6,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEw3bjZSdjRjdmlXT2lTSzlWNm1Vd0hqT2tGWllEcW1hWFphRXhjSWxvcHEyT2VIWlVicEZXTHZrUVpHNG9SV0RKVTNxWWNlN051Tm1GZ3lzOHQ0aWpxd3FCNHpHNmtWMDhQTExua1VPYzlnei00eldBemRmWmxacWJJNWhPXzRFeU5ycVByai1BNU45NnBmbmdrYXo0SEZPdXZwaUhqNkdhdUxRSlFBVw?oc=5",
+     "title": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2ZLMHh0TXNjMzREUXIzXzJkMDJXNGpkb1A4ZWN2amJOOXlNTTNnakRFUHRKMjNEUWxhb21JZ2I0Nk04QzZBT3RhMVpWWVpacmFvdGJVTnkycVA0Z21PYUhQZUo2Nk5tUGR5amtZRFF6d0U4d1VJWkgwR1hxbDZfS2tQdU56cnlhTXFqNEo0dEVqdi1XTERfRkl0dnRhZDQ?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FtdFBrQ0FnVHMycVBoaEtJTWlLdU5rR2YzcXd4UjBHTS1sTW5GVzBXdmh0MDBsQ1pMN1ZYSm9CY1pEQVZnNnBvUjhjemlCOHZGY3pabmItZjE3dGJ6Vlc4QVh2MFBVU1BFaVBScFZ4WFRySTdKN2tlNl83NjI0cU5CamhQX29SMWJMYXFLbFBlRXZYSVhGMWY3TXpOaU4xTlIzdlI2bVR6Mms?oc=5",
      "domain": "apnews.com"
     },
     {
-     "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy1zem05SnRkMFpSYURfSmdLUjhTYWNBcGF2bm1kTnVpZHVLS3FfT1FpWTR6VUtBT0FHNldSSHoyWlNfbE5JYUJ5QllZUWpUcXk1LWx1QTIwSWpXX1NqWDJqbHM3UzNSWHRiVU5GZDFwckhJWW5jRjJwd2tTWU91Y3gyQ19PaE51ZGpQb1VSeVk4d1BSbTl1MnBFMkNnN2t6aDVfQzkyakp0ZzFpek11cFFxMzRkY0tkb0IzQUdpbUVhZDVvREVGVtIBzgFBVV95cUxNMlh3STVqdDdYZm53NGdONzU5X2pNdG5MQngwSWZGRnVJeFlTMnpiSFgzeWp0T3lGdzZwS3hra1JSendCRndVX002b2Z3NUpOWElMQWhjZzJldTR1ZkNLeE12NVV3SFgtV09OenQ0bnpWRGFLWGp1OTJOZjhpR2xCTUowY0NDbHFrYmVnMlFfV2xOOWZscXZTdHhHdmFqUy1EbWVLdjZjZEUwQlBMcXVadk5ZTUNIVUZqbzN0Z0c4M0NYb28tTV9iVjY1Tm45QQ?oc=5",
+     "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORC1ZRGJxWDRUWHJjMm4zbTdvTG5BME94TzJ5MDVUUzJpbUZMRzJ2TEdBQWJQaEpRZnpoNUFYSmZKcWU5bmFMVUFuUTdaVWpIMHJKWkpKTERQNjdteXBSNUl6QlRVbXFTWTc2OUFOQngxbEQ4VXRZcTJJWVJIb3FxZURpUk1pblhLMEppQUpaUjczQjdZaTAxb2gwd2JISkFLNmpyVDVQbGnSAa4BQVVfeXFMUG1OcGlJdGN0VFBFbkdWakFXWGlMUWZiMDlzaHFjTEtkanNsbUsxdU5wYXhHa1hva3UyM3pVNUM1eGdRRnJ0Ynl4cVZfOXpBMHpJal9QTzBEeFdzVWRkdFotYkZXalAzU3hYSDBFbE4yWnNQYXdUUTBIdWVrV0VDUEFZOGJ4Y2UxRzZRMkEtVG5jRDEtbmlrOGN6bmVkOTZnejAzNXR4QWtNTWFrQnB3?oc=5",
      "domain": "foxnews.com"
-    },
-    {
-     "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkRXU3pIUzZEa2QyRXBmWUJneTRUNHJiU214aDdHaFdWNmtzMXRzbVk2WDhaVW1TT2ZSa2FCaWpKR0M0SHJzMXNIWWk3NFRWRnBVS1pKV0ExV3VmTnQ5ekhPSDVwa20wWXhZZFRvUVBQeFp0Zzg0R2hYSmdvYWl5Z2tfc01WOVpLNUd6cTZ2aFRCQnFxQV9aZDJOMA?oc=5",
-     "domain": "nytimes.com"
     }
    ],
    "error": false
   },
   {
    "name": "Europe",
-   "count": 100,
-   "capped": true,
+   "count": 5,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Doha Forum 2026: Iran says US failed to achieve its war aims",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbTJjOTdyc2c3WFlTUHVBU1VQX2N5OWdZN3o2U2NhaURadUVnNWpCOUZuY3pSTjBtS1pNeWhGTTJhTU82MGF1R3h1d3NGNUVNNEhEMU02RnpOMUxXYkdqaFA4cUN5ZE9id3JCWWhEMjBOcHdQZW5sLW1GbzRwQUJGTDU1dnFUN0tXMEp6MlFwdVQ2WkFRVzNhcjItbUlYZ2JXUlZ6ajV0ZmQxejVQRTg5QVdZV0pSYUsxQ3c?oc=5",
-     "domain": "euronews.com"
+     "title": "Inside Zaporizhzhia — a nuclear plant in the midst of war",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2tvS2RLenVCRi1JUG95V0lfNkxOMHVZV3NMOG43MXJwaWJoaDg3c1NxWngxZk9fRURwNFBNcTNqYUxBYlJJRHF0MlNyVGlHZ3h5S2VrVXdJTEhJZ0R0X3JtdTJSZFUyVWN6NnFlRGszQy1TcmJBRUljZngzT1dIT1pjSjFYY0x6RGxsTFZ2d3dkODRSYU9V?oc=5",
+     "domain": "dw.com"
     },
     {
-     "title": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnA2QmtERkROb2h4TDFyaGNTcFNjVjM1WDF1NDdZQWZSRk53ajVnMFlEWTJ2blpubEdyU3VoUEpyVGRadU1lME1QZHdIWmptU2JiVlBfM0lEczFHdk9QYmJvUkRMaDZUeDJ4ZTgwRjN2WHBCTEotbjl1Si0xdE4yLS1wSGlwNVRWSnpTM3BQbjdYMGNmSlBmRWw2R0dwS1lYTUpPUDBuX0hqZE82ellfbFRfRmxjam8?oc=5",
-     "domain": "france24.com"
+     "title": "What is the INF nuclear treaty?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmclpveGlJYWhpb1p5cFhvVzlmZjYybmsxVzQ5MllENXBZcjJ6X2Mwc0t2LThNNkJ3YnVnTGcwVUg1N3R3dGVIdVh6ZmtQQU50bmM1bXQ0WURDZzl6RHVzaDBvb2VGcERTbl9obURNTdIBb0FVX3lxTFAtbWdlWUd5bVE0WnJHaHZMZFk5MklLMTFpbnR1Q0tUYzJtZzJpbWdQUFBDLXR5bm5VTW1RUW1YLVExd3d1bEdOOVQzU3dqMjN0dXNqNFNESTJfd09abWkyX292d1VHdVh0ZXJMaTdMOA?oc=5",
+     "domain": "dw.com"
     },
     {
-     "title": "Yemen: Saudi coalition launches operation against Houthis",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5",
+     "title": "N. Korea 'accelerates nuclear fuel processing'",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEpSdmxIQWJiclQxTWprcS1QUkd5UXVxNGc0dGJsSW83dU1UeVBSTGRNNm13Y05FNUwxZlhjb2w3eGNtNHRhbU1NYTQ1YTJSSURCRDNPemxTNlZ6dGlnUU9nQXVvZFRNZ3hOY0ZxTFFxM0NOeFdwM1JodWZ0c1I2ak1KX3ZSbUhIZ1RfRkx1OHhNRk42Sy1WbHhWaVpHX1ozdFJjeHRmMWzSAagBQVVfeXFMTVd6dHB5aXZpSGViT0YzR053ZGxaYkRMMnM5WnNIdW5Gc3k0WHdFbFBjTXNEbEpHOXowZjA3THFuUGV6NllQeFNWT2M2TmJQOVNBVDc3MXg5dWdfU2NkcXFIdjhERWlwM2hfU1FsS29WNndNa3cwSGpQUEc1VTBwTlAyYmM4TGtpdjVXdXNBekZpSnBWbFFrYTE1SzYxZnlYZzE2aGlCVVJ6?oc=5",
      "domain": "dw.com"
     }
    ],
@@ -79,23 +63,23 @@
   },
   {
    "name": "Russia",
-   "count": 7,
+   "count": 4,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "US F-16 crashes near Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ULU9hTjVTNUh0ajhWSDlZQXRnbHFZUFZRM3lFYm5kYUpnWDlBY185ancteFhLXzBINlF0R2pQbHdRYlZ0Ul8wS1IwTEZzUlhDV0xiVlJyRFFJT0dQSTE40gFvQVVfeXFMTzNNclZPbmliN3M1V0NrZ2xHN0hOZXVOdmJ5cEVTZUNGZTRnQ1lwYzhSYUJLaXgwVE92cEZjZVVvVDVyZ0JoblZkZ25SYVdtNS1DbjlKaWxINXd3TnZXNmxxMHhZbmJKZVhiTXlvYVFj?oc=5",
-     "domain": "rt.com"
-    },
-    {
-     "title": "CIA head says US needs no peace deal with Iran",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NSWNCRnBjdDNlWXJTakI2Rjg3dkt5NEdHM0d4RXF4Y2UtUFNtOEhxcDFvS21XekN0Ty1BQjZWQWNtSFJp0gFKQVVfeXFMTi14eUNMLUZnSG5ROG92YUs2VWhDNHdjM1N0ZzZsb1pIZ3JFalZQTW5fZGVJOWU4QUtPVnJQaXdEUV9PX3BTTk9VeUE?oc=5",
+     "title": "Le Pen says Europe should engage in dialogue with Russia on Ukrainian settlement",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5oZ0xwRHlTUGIxb1JmZ2xVaGhTTnJKOEpGTkQ1dFk2T0RNMUpDdVZ1ZUVLSXRWdWN3ZlE2UldpbDU2T0810gFKQVVfeXFMUC1sck1BeEtTOW5DNUI3WFZaOGRxdWZ6M1ZDNlRhNzdRNGNhSUpVaXhKeGNBSVBRVGlIUFczb2pIbmFDQWtoWHczUnc?oc=5",
      "domain": "tass.com"
     },
     {
-     "title": "IN BRIEF: Russian foreign minister outlines Moscow’s stance on Ukraine, nuclear security",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlV0ZxRVYwbElTQnFXOFFhWllxUWF3U2JnNHkycGRGOU4xR0xFUUg4a21yX1JCOW9GWFpTdkczVnRhVVpZT2R4R9IBTkFVX3lxTFBld3g2UVF3bzhqUFFNTlM2STUtSmZYajNJM2pGbjdRS3ZjWmJfNXRhOVZmcXBmV1pGUFJnNjRVQWJpalVfMkZrZU1QY3lkQQ?oc=5",
+     "title": "‘We know very well how much London is influencing this conflict’ – Vincenzo Lorusso (VIDEO)",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PQWJNWWlselFkX0ZuT1VabXNSMzdpS2lXbm5JQW1TeHZ4ODlld0VXSmIwVWpwYUltN2cyU1JxNVloM0RBUENCY3NaMDlHVk8tT2ZNSzdLdWNjWmZaTWtsUlVHLUVKTlFpRnZ5R21ab1NqUFRCVDVRMkVGczDSAYwBQVVfeXFMUF9hYjZ6VUF2YWFuZjduWV85eGlwTUZzNlRmUmVOTlJzUEpYZDg3RTJnRWhpcnFuR1dKZWZIb0NySlZUUDB4ZC1SVjh0dU9sd21XeTF1cHpZV09fTEtPeV8zN3BlQm45Q0ozMEx1YmVpcERZV0E2T1YySDN5X1pGSUdXSGpiUG5ETjdpd18?oc=5",
+     "domain": "rt.com"
+    },
+    {
+     "title": "ZNPP safe, poses no threat — Zaporozhye Region governor",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRVGdUaHlwXzlYaVRUbC1Mb2hKYVlFYm9rNjRySGFwS0RFVVBzdjcxQW1YeWN0dURqdXp1c3RkZzhsVkI2bDByMNIBTkFVX3lxTE95R08xcnMyQkQwYkluWTczRmoybjJzSGR0dW5TWXlPNlNJMWd2Z0o2M3o1NlYwSmFOUGl5Y1RxMGdPeVlNRWxhNnU2LUdlZw?oc=5",
      "domain": "tass.com"
     }
    ],
@@ -103,47 +87,37 @@
   },
   {
    "name": "China",
-   "count": 22,
+   "count": 2,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "CGTN | Breaking News, China News, World News and Video",
-     "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFA3a1hKY3dfcFFlWnE1Z0tyUlV3YkNSQWlVM3RJS0pSQ3ExN2c0T2pyVVZ1QjU5dExL?oc=5",
-     "domain": "cgtn.com"
-    },
-    {
-     "title": "Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQUh4UW9SdUpoc1dkd001WkNHdU1abk9lN0ZFUUJ6dGdYZXFmUWR6S0R1WWMtVGFhVjQ4T0RBRjhNX3BhNkdXUVFTMUhEcVBSTWlEaTZocmJSRjBRb0RpMGxlanpFeEhCQlA1MXpmd215SmRhMW8weXhGZnlHT3F1QWhnVllhNW1xVlpwZmhEWkxDZXRLZnY3Q25Ba2d5d1gxa0ZRazd4bHFrRi11eWNUT2dIVy10OWZvcmd1V2RsQUxpZDF5ajhYQldYbzA4Z9IBzgFBVV95cUxQQzBnTmFWUzJiQ055eTRKcERmaU9kVE45cm9Ka3RzM1dLWmk0MnZFN3ZIUnZXWS1QZkVwUDFYdHJINEFCejZPcUQyT25WT2NNS3QxYWFjWnBXWXEtTTd2QUJOX0VlQ0xLT3c2bzZZYk9Ea2xfbktEOU5BdDBmQVlDN3RqRVZlNFJRVTZPcmczZ3dJSHQtY3p1WmxudlAxVU1MRnk4UE11bHdmbXZNOTVVZDBXYThraXF5OWZDc19aTDRIb01HQlkxQWtSNGVPQQ?oc=5",
+     "title": "China’s ‘brazen’ space weapon test poses a challenge: US Pacific chief Paparo",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHFsbzduaXVMS3F1NWViME40VkdtZEdIOHQ0S0VyQWJORXRTS3B4d1NRY2U0ZXRSRktma3h6SVNhWkRqRXVfQTNzV01MOUpIUkVaYldJaURObDVYaHJmZTd1Sk85WEZ4MUh4T0hZT3pPVU1xbl9RWV9LeUR6QndndENkQUZZLWNuTkJFekV3VkhQcXdOZ3dTVGplUERLQXBDcHRObktnMmx6LTVObXlUS0NRZlV0LThBcnh2SDhyR3I5RDA1am5sQjlVRGt0eDY4LXfSAdIBQVVfeXFMTmZEbmNmZjVKY2dqSklUYlYxaVY5Yno0LXVZbE9ENTlyMXRWaXlfZ3E2MUQ1QTV5TUhtQThUdDdlRm5vbUpiYjZySG9hS0pCOVplZVR3QzJoc284Z3RUOVJ0TjdpRlZjdTJKQ1QzY0VrZXpNT2NIN1BKTzNxOFhhVW9FanplSUI5bldFRHV3NEE5UDlPZ2tPSER1NUpxTjA3Tml6OU9XTWVZTHNOU19BemNOT3BOQW5SYzZWR25wdndYbDZjRmx6UGhGT1F2YkJWNHdB?oc=5",
      "domain": "scmp.com"
     },
     {
-     "title": "Iran's FM says diplomacy still possible if U.S. shows seriousness",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XMlJMY3V6aVd3RHQ4VDljc3pUR042WXBzVWxDSkFPYm9ZQXVLendKNF9MWGo2Z0pjekNvNERUUVhBS0JVTHBCa3lTNE1wT19WMkVUcTZCNFItWkNucElsMDNvWFVMWTdKWnkxOGl0NVhPX3ZZc19qWlRlQVY?oc=5",
-     "domain": "english.news.cn"
+     "title": "Opinion | China has little to lose and much to gain if it connects Kim and Trump",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm1ZdlktZFJ5cUp0bzRsU1NIeXFQYnpQS2pqbFhRcVZHYzdNaHd5Z2dPZDNmdXVMazJPdmtUUVVqRXpuQXAxa2ZqVE5ESW90alpSR2lBR3B1Snd0alZGY3FwMTBPOEZQUDVPemJUczgtcGlCRDJCV191cDJ5RzlSX1BhR3gySWFlaWpnSXU0eU5MWGRwRU9ra1JLVGZKTXd2eUVqS0N2MHRFLTlscGVMQkdGaWFhM3ptS0ZzVm1uU2fSAcABQVVfeXFMT2ZTd3JESXpsQXZlOUMtUHkzaGtJZ1dTMjFEeDFNTDk1dmtLcGRxVUJJNDBmNEhMRlpBQi1kZWVybmRtT00xaC1aTHR2TnVpUGxuc0hGYjZZQzNWSUF4Szg5UFdfNl9sdFE4RTV5UlUtYUFycXVCNURYaEZNeHRQTU1ENlljajRFaElpMmVhRFBOVnNJWklweW1VYjFtLXVYZnpvaDcwZjUxOW5mSEdCVHpyQ0paaXlqQTl4bmtwREdk?oc=5",
+     "domain": "scmp.com"
     }
    ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 100,
-   "capped": true,
+   "count": 2,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+     "title": "Russia",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IVUZ6ck83cndFNXJpR0dDbmpWd2pjRTgtNkxjeGJ0RlFqWU9rT2tQOFA2bkw0a3JUX1luc0I1MkNaWm90aUtLV1pTcWtxd1JU?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "CIA chief: Trump using ‘strategic patience’ against Iran; they’ll ‘run out of rope eventually’",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeW9JMUs0UlBnMkpBN3hRcUp5bkM2elRCX2I4endLRURjWEwwbWFLcnJINXlYZ3FmUkZ2T1oyX0hSa3dCMzJVUS1VNXhjM3VTVlphVkRjSV9LQ2lIWUJDdGJ3dUhOOGtIMWQzSDAwTS1ZQnN3TGVFNzJ6TU92eGRBRlNoMkF1Q0d1T3JoNXZhanFpdmRzeXlYTU9FbTZVT0o5bjZ3NWw3N3RhNUxwdmRKNTBEQ1lpMlNhanZVSW80LVVsYS1PTTdaR0xXNEg5UQ?oc=5",
-     "domain": "timesofisrael.com"
-    },
-    {
-     "title": "Iran ready for diplomacy if US agrees to Tehran’s demands, Araghchi says",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVloQ2R0SXRlaUZYcXljdzRnYTY1cEFUOE1HczFMTGttZ2dWRzNDQXF3QlR3OFZjUG9uNmpIanhIUlg4TVZjWGR3eVVHTTdRamw5Q2NmRVNaZGdBNHdKeFB3OFVpbWp0NE9OekdNV055dzhtV2M4bmRvS0JrSUFsbFVTeG0xMURXVXFUcVltM1VjU0JweGZiYk55aUtfelJjMUpqSzRaYVp6T1o4ckNQZFVuQUhOT25OUkxrSFhoSkt5TnlnNGFpadIBzgFBVV95cUxPQ2hscVc5aVFMbEdDRHhFdlJoS3l6eTNCb2xzdTJQczZqTXlRYWlnMXU0djJxbUp5Q1V2LW9UaUxtVXVyUUdNbHVJQzVPMXRpcW83d3NmM3FOX2ZUal9FVHl4b1hnOW5LdFJ0TklFMWNIMlZoQWg2anhLWmE1TVM5V3hWbWU4S1NqWEVXeUJBdFpxNjRJa2VlSXNMVW45OHUtYk91Z21HOGpHNFV0aHFzVC02MTQ1dnZaaEc4aHpybm50MWdHc1dnVmNmc3ZBZw?oc=5",
+     "title": "EU foreign policy chief says Trump’s envoy Kushner ‘takes in’ Russia’s narratives",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWUzNlNiWXk0S1B6TmVqMUNjN2xXMXF3TWpGRmFCa3RpaWY2NTFtcTFucXhfSW51alBtbEVCemVXbDR1WW9kSnRMQi1nbFYwNVlHbG5mVVRXV1BBRnEySTJRWmZYNFNuRm1pa0FiQzdXUmdyUlpiSG9sZ0lnWUNBYVJ4aXlmYnJubWNIbXE5anU3UHlTRGNTMHhHVTBXNFJOQmF6THJtaVNwdUxFVERNcTRwM2g5S1pPdjhQLVRSU2IzRDlxRjJCWWdRb9IB0AFBVV95cUxONVBiSW1fZUZZTmlkX2E3aWdXQ3lRYmRZeUJRb1FPQ2xabC0yMU1LRXU3WW1pWXc3Tkk1Y1B1RWFoc1NPS1h1VDdrMFFadmVwekVyVWNNUDkxUTl4enMycnF0TzFZZURCT1hNUzRZa3p6SlpWXzZ3aU9rdVB5c1VteTl2VXNaM1Q5NVo4N0toNUtxc0o3MW03dGM2NGk5ZmZWbWd6enZ0UFpqR0MwTFFiOU9hY0tTbWhfNmpnM1F2LTBZZ0ZsQTJZNlZBbDlKZk5y?oc=5",
      "domain": "english.alarabiya.net"
     }
    ],
@@ -156,40 +130,29 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ28yaDBXNFJxOE16aFMyVGZsRTNaR041ZC1vcm9LcnAybWFEdmJRUi04NmNocmZFMmlVOXpsQXJ4UzdmYjlRSHZBdE4xQUVOMENwQVlfaVRBSHBKRmt6UWdDVW9QaEtIejFsdUVlbWNLd2ZWRUQyNjczRlRWWmU3T2dUelI1YTBsUzJrdmsxTGZIcWtOVjNWZUJybzFjY2ttMFRic1lscy1uTTE3WFJsMTZKVFl3dS0wSkdKVFktS1oxTkc2cHlaOVc4WU01Rm15OW1jSWxNS1d0TWQ1N3FuS19qV2M4bV9jQTI5SVg3YXd5NjVPUmtCM3BhWm5tX1nSAYQCQVVfeXFMTVVyWnc2RXlBNXBfVGJCOW9DR1VBMkpCdVJNRjNyOHhyajNrYlNWbFdOLW9yYkhHVzMxVTJyWXkyZHB2QzZsRWxmN2t4Wk9IdmRsQkVKM0NNVm9GTXhocVZMNWJ3OWhWYkhWU1Z5OW9GSTdsN18wOXFNLXdTeEtSRWR1eHVfOVZCSzR4Q3RCaTZtM2czd0p6OVo1Y293XzFHYzhvaU8xQTVQeGZoSThadUJTd2tYVnZSMUw4TWNYRHBFM3RnZW5lQVpCa2FubmNzUUM4LWNncV9VbHFxbHNlTmw2bVFMdnFPYms5bUIxc1EwaWt3aWNQdkxQeGgwRVFKbFROckg?oc=5",
+     "title": "'Release our people': Bangladesh warns KNF, says evidence points to 2 countries",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWcwdVVjVEpfWUpmN2dweXZGV3NSZTIwd3VYVmxNdTVqMjhpU0ZJS1V4cjVQXy05aC1SbE5uQ256Ylp3TVI2RmpwREwxTDl0UlRIcEhBRXZ0aEZvaVNhLXl4bWR3TXhEQktZVFdLdW5aejFibkhFWE5EcUhBRE5Pb3FLb1dpRU9HbmNST2g4MFlaejJvSEVKVDRYVS1UYzdDeS1rMVRUX1o0MmMtaS1yRTE5aGNZbG41elBmSDhia1lfM21MRnJKSHh0a19oU2VPMXZnV1N3ME1vaVYzVnBhUThUWlBCcGpnblHSAe8BQVVfeXFMT3RiVVRkSDVFYUdBSkRKSmpxb2JvamNkWDNmSlZMeVhJdTBQWGdBdmE0SVI2SnBzV2h5X1hGbzdiWndZOWZGaFpZanFfY25ndjUzSkVZUFI3NjFkSUNfazN5WHFrVy1yWEN1Uy1XYzhDc2VadFlmczNhTjFUdjI4WkVhUm9xY0l4emhKQV9XRHZ5cXFWOW5CbkxmVUdscG9jUU8yRjhOMV9SbUNILUxZWm4wb0lVY1dXRmlqV19PSjU2bEVXbGhZU01vZDJQMlBITUY0dHp1emduQTl4S2c3MzVwT2h0MldBRzJISkIwY1U?oc=5",
      "domain": "timesofindia.indiatimes.com"
     },
     {
-     "title": "Watch: Iran is prepared for both war and peace: Abbas Araghchi",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVc3N2E2dDZLOFJILTVwMnBfQ0xCTEhraFpON1pVWExlTkRvOE1SVjNDSll0b0NMUms1eEl4d19NOU16MnFkd1Z0THdHQVhJUUJUQjN4eTJlbjBBcW9zM3l1WWpkTWtyTWF3RTJOZnpTQTVVamtTNER5d0QzdGRaSDlJUWFMel9zMWE2SWZpbUNRSmtNQVNEZ2hWRWVfU09wQy1vYjBkLUJpa2E3WHRDcWRtaVBDOTJoX1pj?oc=5",
-     "domain": "thehindu.com"
+     "title": "Who Rules Under Oceans? US vs Russia Submarine Strength",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1FmZTZJeFNsVDhIVkRkSXl1cVF6MG9abDI0VTdrM1hYTTFBem94OXNoVXBPaHVuV1ZxakM5ckphOHoyRFQ0eHFqb052Zi1CaFBFNUlVU0tLdF85SGdPaFlhdkw2NUNYQTY3ZjBybDBSSUR3cF92X1RuWTVkNGlWSlVxUWlBN2s2aUZmbWR3SVQzbWcybjdXcA?oc=5",
+     "domain": "ndtv.com"
     },
     {
-     "title": "Iran War, US-Israel Ties and the Push for Peace",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3BqQ0lwSkRsZ0ZlVmdLcEVNMUttaFAtTjJabV9kVlpYUlhacnlvS1ZxOTJkcnpnNnhvWWg5ekNNd1FnQmhsR2pIaUVKMDZsNVZSNy05WHZhNU9TUVIyMll0R2hHWjJOaEFxcXB3YjdtODQ4SlRxZ1ZJUGZoMDBIeDQyajZRb056QzA5TDZZVkxsdTZIdUZlanBB0gGgAUFVX3lxTE9jYjFpSzhqSkJ4ZlpfbklDMEgxaEh6blYtMHNpOUMxWHo2Y19FMUtsYzlTZXNXdTdzZndDTkUxRTBJNnNtQzZwMHhMa2lwbG9tYXk4UktYWTVlbFc4R0RBZ1AtY19vX3RsTTV1U3R4NGlweVZDN0pja0hvaFZfckZYTXA0Rk9VQkdoN3NYVGN6ZUtJVFNPc3RPOThxUjRzWXE?oc=5",
-     "domain": "frontline.thehindu.com"
+     "title": "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT3VRTFBFMUlPYmxCeFVCVFpSeVlsN29fOC11bXFZVzA0ZUY2Z3doLVdPX2FoTDNwcGNlVndOem8tSWNZSjlXVngyaUgxZ2kwN1hYemc4ZXctb0VFWFZhcXB3V1pfRElaOFdSOXpYdV9KRzYzMG1ZYXpzRG1JaVZFTk1xZ2dKWUxwYWw0bVY2QkhuVTBVU1QtTWJ1TldKTld4WW40YXVCazRWUktRY3ZaUDNWcmp0ZG9aYVgtVk54NHc4ZXlXUjFuaC10VWdnaXQ5Z1lWbTV2dFE0NXp1NndZT015aDJSdVZBNWw2eGo4NDkzMk1KN1pvNdIB_gFBVV95cUxPdDJjbFlXb2VaU0Eta3FyeG1la2ZDUm1lS0NmbDBQaGwyTERkTmV0dURhSkRfQ2stcjlybDA4Y3RXTmV3MHZnQU9qMG82eENWbU5mZXMzUVdKb0l4RmRkWVBZcVFwX1o5RHRodVBZcUx0ZlhmSVBvQ3c1NVItUENDc2dkWDhiVjlGV1J1VnNhQXExMTdFbkFEYWlwQi13UWRlb045UlU5cG85dmVxeXpyOU9WWHFDVFdpUGhVc0tfWFkySDhHVXpfVTU4ZHV6a1o1YnVmOWRxTFFFcUJfVVdaLTlWN3JHYXNETm1TSnFPeUEwNDZTOG9PeHItekVzZw?oc=5",
+     "domain": "timesofindia.indiatimes.com"
     }
    ],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 2,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Strait talking: Lewis Pugh on his Hormuz swim amid tanker strikes to highlight toll of war",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdUJ1b3A5MW5Sc2h6bFZuM2hLWGlmeUQ2aHhKMlZiX3hRNHc3M3JRMENkb2hBMWdOWUFfWF83WXNLaDByclFWYnp0R0VCbEV4LWo3NWVhTEZZbnprbUNNbjV3X3ZqUjA0azlObFE0MG1JQjNySmhLTHVHM1hJVUtkMG1icV9TVG16MnR3QTJSZDVzRG5mTlVidUI1WV9ZbHJEMmZfOGUzZFNkUF9Fb05IXzc5V2dsNnJIbDBaLVo5a190blI4TjQwREtMNnc0S1NwQkxJVTlhSEp3c3RSTkpQbE9YeFpGbXBlNHpj?oc=5",
-     "domain": "news24.com"
-    },
-    {
-     "title": "US fighter jet downed in Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFh3THlxTXVRRWlpcUU5TXpYel9HcW91Q3FBclN4NU5aOVZrbnN4OWZSZ3hlN3QtVWdKUGZ1ZG5JX0N2enlIUmJYWkotLXhQcDhHT3ZWczlZU2RTN01NcGt6VllnSnhCUHd2c1lYc1FJNEpXN3o0eE5JUi1rN3lCYmtXbTMwRnhwRkJPb1FmZloydzV0SXVfMmdkVGU5cXM?oc=5",
-     "domain": "premiumtimesng.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
@@ -202,7 +165,7 @@
   }
  ],
  "framing": {
-  "text": "UK coverage emphasises diplomatic statements about the Strait of Hormuz and broader security concerns including Russian threats. US media focuses on domestic political dimensions, including government shutdown leverage and military operations against Houthis. European and Middle Eastern outlets concentrate on the downed F-16 incident and Iran's diplomatic messaging. China highlights US military spending and Iran's willingness to negotiate. India reports on tanker incidents and peace prospects. Russia has minimal coverage, while Africa and Latin America have almost no coverage of this story.",
+  "text": "Europe and India emphasise the nuclear threat most directly, with Europe focusing on the Zaporizhzhia nuclear plant's safety during conflict and North Korea's nuclear activities, whilst India covers submarine capabilities. Russia's coverage stresses dialogue and denies threats to the nuclear facility. The US and Middle East largely sidestep nuclear issues for broader geopolitical concerns. The UK, Africa, and Latin America show no coverage of this story in the past 24 hours.",
   "model": "claude-haiku-4-5"
  }
 }
