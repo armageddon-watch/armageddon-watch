@@ -1,12 +1,84 @@
 {
- "generated": "2026-12-06T20:39:46Z",
+ "generated": "2026-12-07T08:23:34Z",
  "window": "last 24 hours",
- "source": "GDELT and Google News",
- "topic": "Nuclear threat",
- "focus": "Russia",
+ "source": "Google News",
+ "topic": "Extreme weather",
+ "focus": null,
  "regions": [
   {
    "name": "UK",
+   "count": 100,
+   "capped": true,
+   "tone": null,
+   "headlines": [
+    {
+     "title": "‘Untapped potential’: How households can use natural solutions to plug the flood adaptation gap",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakdjRjI5VDVRLU8wTFFPRlMtcFpyMUJTcGZDd19CUkpKTHFyT1BXRlEzZWIySHJKUzl4UE03U0xaSDlBXy1UWXZ5MVdEM2FfMkY0Tm1JMnNEVWViTENBdk5GeDJFaWpydFhJaWlJOFo1Nkk3R19kMFpvVFBUcG1MM01rLWFvX1owVnlmdXY1VFZDVjBaYkhpZUgtSWc5SEZuREs0X19XSEhudi1GaFN1WFJONA?oc=5",
+     "domain": "theguardian.com"
+    },
+    {
+     "title": "UK Weather: Mild start to the week ahead of cooler weather later",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJMThyOGMxNmlGTkdpNzZVRVdqM01WMUdzNWxobThCRWNNTXpCS1FFZG4zV2xrbThpLXZpQ1h0azdycEg3djJ3Y01LanJYRWFDc2VObFZaWjlmNW83THhHdXBn?oc=5",
+     "domain": "bbc.co.uk"
+    },
+    {
+     "title": "Man due in court after injured man dies in hospital in Orkney",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVkE3Z2VwZHRja1dFNWZTcUpBaDRoS01sb19EdkJCNThwc3Btc3JaalYzc1ZYMUhTMXJOYnh1QmIyaXJJUHR5N2syZE52WmxMYlZHU01SZ1BaZ1BBY2c?oc=5",
+     "domain": "news.bbc.co.uk"
+    }
+   ],
+   "error": false
+  },
+  {
+   "name": "US",
+   "count": 47,
+   "capped": false,
+   "tone": null,
+   "headlines": [
+    {
+     "title": "Video: Australia Honors Victims of Bondi Beach Shooting One Year Later",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1JwelBqYm56U0R1QnZFV1UyX1d0dUF1V2loQ2xQRDAyNzdRcDlVMW1WY2Rxb0d1M1AweW52TmZ3SjJGZW5tdUxQbklNUU8wbEdCbkdwNVhIVFZFeERDR21CeGFaa0NvQnVkRU9kb3daXzNhampiRk90cXNjcVB4NC1lNEVEeE5RZDFOTGlodEVWLWRfbk42MUdkNllwRjZIQUhwaQ?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGV6UmV6WG1ZSTM0TER2VHRlSDU0NDk2eV9IRHgwZ3M2MzNreEdFanJiS1BiSnlpdmdYV3hjZ0VheUV0bWFUUV9wdlNlRHRpeE9BbUYwMUNSUVRxUjZjeW5jbmh4VjM1OGZyYkdaTVM2eUZDTUNOXzR5c3VTdDQtZlh1ZUJqUUY0QnVRTEV5WVBtOG9xN3dfQlctSHh4YUlGZVQ4akVrSC1QX09tYUJPRtIBtgFBVV95cUxOLWloMzRqN05jb2xHaU1Mb3A0VXZEaFY2cWNIUTNSV01rRm1IVVZEbWlkTUR4SktMY1NGUm0walZFZmJyV280bVdjdy1mNUNvelJJemowY1ZWN21fS0lSdnlBdkctTlBsZDU5QXYtQ2R3M0R3UTdZMkhYeGZZaVpjMGwzSm1fVzdwWlN2c1hJWl9qYVpGUVBOUW1GTlFvUlZCZno2Nnd1ak5LVzR6ZTdrRnJmMXhkdw?oc=5",
+     "domain": "foxnews.com"
+    },
+    {
+     "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWozTjNBV2dURkVuSl94UDFRbk5ONjRGd3I3MEpUVFN4RHN6eVlpT3ZZUzFmbS1sVjd6WWZDMkJlRmlYVGJIQWg4YTAycWw2b3VVZGdyN3NpTU5CNEVZZjZ2dzR2U2pZMld2NjJIQ0g3SGFxUzdhSjFOaEg1SDNxQjBPZmx0THhKbDJzQkdic0dxOW1HSnZCU3pEZ0NWMzlNVUVPZFlhbGtFOTk3QnRNVEtMQ2swV3hvQjJQcDBkSVZtckU3MUxMZnhB?oc=5",
+     "domain": "apnews.com"
+    }
+   ],
+   "error": false
+  },
+  {
+   "name": "Europe",
+   "count": 54,
+   "capped": false,
+   "tone": null,
+   "headlines": [
+    {
+     "title": "Why El Niño may leave Europe freezing while other nations bake in 45C",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGY2cTBnc2hQQWhtZ1h2ZXhnT2xyaEJjNVJVbk01TG5MbXVMZ1JxUkc2cDN2eTd2ZXA2TjBaMi1adGstOVprQjZrUHdsSFE2SVZIbDFlVjRxd18xdUhpcDVBRlBPYzZsNG9nWFg4R08zZEU2YUJleHdGVDRMOXIzU1ppVjhCY00za19mblZGeEpKNHBJdmlrX1NaMHBsY215cC1GUjdnaVp1TGdfc2J3NjBBYWFRTU1uelpRUl8zWnYwUkdE?oc=5",
+     "domain": "euronews.com"
+    },
+    {
+     "title": "Search resumes for missing MH370 plane, families say",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHZQVUl5OS0xRUVweVgwMFZiSnlNQUVsMFQ1MkxURmFPY1p1LTA0ZExxaUcydzRRX3FidjFNQzZhQXc5QjhHNzNtc3B3NU5iaUFNOTlEU0NHYXVyUV9qMXR0bG82WDJ0SFY5NVdzRVEybE1YOW9NQlhXYS03eV95TWtDTkJ4TVlmX01jbtIBjAFBVV95cUxOSjNHbkp3QkZEd1NfcF9rbkJZQzF3dVNyTE53X0xqazRpNE9ORk45WWRzUVNJbEluZlU2NExjZF9PamVnMlFpVFYzNXFxSG82VFVHWGVTdFpNa3lwWGVnb3RoVFFMUjFrM0ZsZDE4eUpVbTJSZWQyZC00NGJENWVUNGowTEtvdEpWOWpoXw?oc=5",
+     "domain": "dw.com"
+    },
+    {
+     "title": "Grieving Nepal families receive first flood victims after DNA tests",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPREdUOS11SXZESHQtSHlKU3l4dW14SzRKR0hpTFBTbURLY2hOWGpsZGxFOHJ5WFBSYWd4NkFPMDA5WExHdjVKS0taYzQ5V2RXYWM2QW1HQzBWWjI5OUZ0bVpIMm84RDRQeVhDTGJId2VWSFBTZlBaRFZtMEpBRmlicFBtb05MZWpjcGRISTlMdXNDNV84RmxHSl9SUlZsM3ZkdThadElaQkFwRUxVc1FRbkpfUUM?oc=5",
+     "domain": "france24.com"
+    }
+   ],
+   "error": false
+  },
+  {
+   "name": "Russia",
    "count": 0,
    "capped": false,
    "tone": null,
@@ -14,111 +86,49 @@
    "error": false
   },
   {
-   "name": "US",
-   "count": 6,
-   "capped": false,
-   "tone": null,
-   "headlines": [
-    {
-     "title": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2ZLMHh0TXNjMzREUXIzXzJkMDJXNGpkb1A4ZWN2amJOOXlNTTNnakRFUHRKMjNEUWxhb21JZ2I0Nk04QzZBT3RhMVpWWVpacmFvdGJVTnkycVA0Z21PYUhQZUo2Nk5tUGR5amtZRFF6d0U4d1VJWkgwR1hxbDZfS2tQdU56cnlhTXFqNEo0dEVqdi1XTERfRkl0dnRhZDQ?oc=5",
-     "domain": "nytimes.com"
-    },
-    {
-     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FtdFBrQ0FnVHMycVBoaEtJTWlLdU5rR2YzcXd4UjBHTS1sTW5GVzBXdmh0MDBsQ1pMN1ZYSm9CY1pEQVZnNnBvUjhjemlCOHZGY3pabmItZjE3dGJ6Vlc4QVh2MFBVU1BFaVBScFZ4WFRySTdKN2tlNl83NjI0cU5CamhQX29SMWJMYXFLbFBlRXZYSVhGMWY3TXpOaU4xTlIzdlI2bVR6Mms?oc=5",
-     "domain": "apnews.com"
-    },
-    {
-     "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORC1ZRGJxWDRUWHJjMm4zbTdvTG5BME94TzJ5MDVUUzJpbUZMRzJ2TEdBQWJQaEpRZnpoNUFYSmZKcWU5bmFMVUFuUTdaVWpIMHJKWkpKTERQNjdteXBSNUl6QlRVbXFTWTc2OUFOQngxbEQ4VXRZcTJJWVJIb3FxZURpUk1pblhLMEppQUpaUjczQjdZaTAxb2gwd2JISkFLNmpyVDVQbGnSAa4BQVVfeXFMUG1OcGlJdGN0VFBFbkdWakFXWGlMUWZiMDlzaHFjTEtkanNsbUsxdU5wYXhHa1hva3UyM3pVNUM1eGdRRnJ0Ynl4cVZfOXpBMHpJal9QTzBEeFdzVWRkdFotYkZXalAzU3hYSDBFbE4yWnNQYXdUUTBIdWVrV0VDUEFZOGJ4Y2UxRzZRMkEtVG5jRDEtbmlrOGN6bmVkOTZnejAzNXR4QWtNTWFrQnB3?oc=5",
-     "domain": "foxnews.com"
-    }
-   ],
-   "error": false
-  },
-  {
-   "name": "Europe",
-   "count": 5,
-   "capped": false,
-   "tone": null,
-   "headlines": [
-    {
-     "title": "Inside Zaporizhzhia — a nuclear plant in the midst of war",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2tvS2RLenVCRi1JUG95V0lfNkxOMHVZV3NMOG43MXJwaWJoaDg3c1NxWngxZk9fRURwNFBNcTNqYUxBYlJJRHF0MlNyVGlHZ3h5S2VrVXdJTEhJZ0R0X3JtdTJSZFUyVWN6NnFlRGszQy1TcmJBRUljZngzT1dIT1pjSjFYY0x6RGxsTFZ2d3dkODRSYU9V?oc=5",
-     "domain": "dw.com"
-    },
-    {
-     "title": "What is the INF nuclear treaty?",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmclpveGlJYWhpb1p5cFhvVzlmZjYybmsxVzQ5MllENXBZcjJ6X2Mwc0t2LThNNkJ3YnVnTGcwVUg1N3R3dGVIdVh6ZmtQQU50bmM1bXQ0WURDZzl6RHVzaDBvb2VGcERTbl9obURNTdIBb0FVX3lxTFAtbWdlWUd5bVE0WnJHaHZMZFk5MklLMTFpbnR1Q0tUYzJtZzJpbWdQUFBDLXR5bm5VTW1RUW1YLVExd3d1bEdOOVQzU3dqMjN0dXNqNFNESTJfd09abWkyX292d1VHdVh0ZXJMaTdMOA?oc=5",
-     "domain": "dw.com"
-    },
-    {
-     "title": "N. Korea 'accelerates nuclear fuel processing'",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEpSdmxIQWJiclQxTWprcS1QUkd5UXVxNGc0dGJsSW83dU1UeVBSTGRNNm13Y05FNUwxZlhjb2w3eGNtNHRhbU1NYTQ1YTJSSURCRDNPemxTNlZ6dGlnUU9nQXVvZFRNZ3hOY0ZxTFFxM0NOeFdwM1JodWZ0c1I2ak1KX3ZSbUhIZ1RfRkx1OHhNRk42Sy1WbHhWaVpHX1ozdFJjeHRmMWzSAagBQVVfeXFMTVd6dHB5aXZpSGViT0YzR053ZGxaYkRMMnM5WnNIdW5Gc3k0WHdFbFBjTXNEbEpHOXowZjA3THFuUGV6NllQeFNWT2M2TmJQOVNBVDc3MXg5dWdfU2NkcXFIdjhERWlwM2hfU1FsS29WNndNa3cwSGpQUEc1VTBwTlAyYmM4TGtpdjVXdXNBekZpSnBWbFFrYTE1SzYxZnlYZzE2aGlCVVJ6?oc=5",
-     "domain": "dw.com"
-    }
-   ],
-   "error": false
-  },
-  {
-   "name": "Russia",
-   "count": 4,
-   "capped": false,
-   "tone": null,
-   "headlines": [
-    {
-     "title": "Le Pen says Europe should engage in dialogue with Russia on Ukrainian settlement",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5oZ0xwRHlTUGIxb1JmZ2xVaGhTTnJKOEpGTkQ1dFk2T0RNMUpDdVZ1ZUVLSXRWdWN3ZlE2UldpbDU2T0810gFKQVVfeXFMUC1sck1BeEtTOW5DNUI3WFZaOGRxdWZ6M1ZDNlRhNzdRNGNhSUpVaXhKeGNBSVBRVGlIUFczb2pIbmFDQWtoWHczUnc?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "‘We know very well how much London is influencing this conflict’ – Vincenzo Lorusso (VIDEO)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PQWJNWWlselFkX0ZuT1VabXNSMzdpS2lXbm5JQW1TeHZ4ODlld0VXSmIwVWpwYUltN2cyU1JxNVloM0RBUENCY3NaMDlHVk8tT2ZNSzdLdWNjWmZaTWtsUlVHLUVKTlFpRnZ5R21ab1NqUFRCVDVRMkVGczDSAYwBQVVfeXFMUF9hYjZ6VUF2YWFuZjduWV85eGlwTUZzNlRmUmVOTlJzUEpYZDg3RTJnRWhpcnFuR1dKZWZIb0NySlZUUDB4ZC1SVjh0dU9sd21XeTF1cHpZV09fTEtPeV8zN3BlQm45Q0ozMEx1YmVpcERZV0E2T1YySDN5X1pGSUdXSGpiUG5ETjdpd18?oc=5",
-     "domain": "rt.com"
-    },
-    {
-     "title": "ZNPP safe, poses no threat — Zaporozhye Region governor",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRVGdUaHlwXzlYaVRUbC1Mb2hKYVlFYm9rNjRySGFwS0RFVVBzdjcxQW1YeWN0dURqdXp1c3RkZzhsVkI2bDByMNIBTkFVX3lxTE95R08xcnMyQkQwYkluWTczRmoybjJzSGR0dW5TWXlPNlNJMWd2Z0o2M3o1NlYwSmFOUGl5Y1RxMGdPeVlNRWxhNnU2LUdlZw?oc=5",
-     "domain": "tass.com"
-    }
-   ],
-   "error": false
-  },
-  {
    "name": "China",
-   "count": 2,
+   "count": 10,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "China’s ‘brazen’ space weapon test poses a challenge: US Pacific chief Paparo",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHFsbzduaXVMS3F1NWViME40VkdtZEdIOHQ0S0VyQWJORXRTS3B4d1NRY2U0ZXRSRktma3h6SVNhWkRqRXVfQTNzV01MOUpIUkVaYldJaURObDVYaHJmZTd1Sk85WEZ4MUh4T0hZT3pPVU1xbl9RWV9LeUR6QndndENkQUZZLWNuTkJFekV3VkhQcXdOZ3dTVGplUERLQXBDcHRObktnMmx6LTVObXlUS0NRZlV0LThBcnh2SDhyR3I5RDA1am5sQjlVRGt0eDY4LXfSAdIBQVVfeXFMTmZEbmNmZjVKY2dqSklUYlYxaVY5Yno0LXVZbE9ENTlyMXRWaXlfZ3E2MUQ1QTV5TUhtQThUdDdlRm5vbUpiYjZySG9hS0pCOVplZVR3QzJoc284Z3RUOVJ0TjdpRlZjdTJKQ1QzY0VrZXpNT2NIN1BKTzNxOFhhVW9FanplSUI5bldFRHV3NEE5UDlPZ2tPSER1NUpxTjA3Tml6OU9XTWVZTHNOU19BemNOT3BOQW5SYzZWR25wdndYbDZjRmx6UGhGT1F2YkJWNHdB?oc=5",
+     "title": "‘We don’t need bags of rice’: anger grows in Nepal over sluggish flood aid",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU09xTmpoYlczc0VYWVk5Sk5TajUzaV81WXc4LU0xTU1hcVBwUVlXeEtweUVGNVczVUt2b1Rvbm1YUXRjeG9yZU52c05Nc3NuTHRldV94QWtzS3JqbWt6b1NJeTFsNjhPRGM4V2xscHVIMkRfZE1ISkp5ZXNQVG1Qdy1Dem1yUnpYc0JBWUtOd012ODRTRnI4cklPZGJQV1V5clRYWGZpdGh6UXZqcHNibWRBR3ZaZVhaU0xOZzVNaG14QTZaTWE3OW5WcERIQdIBzgFBVV95cUxQNHpOVmRmVmluMGVlNXJOLXI0bXpPajVBb1daWjAyS0dSZGxMUTZDUHpidmtEbFhsWWIyODhaSUtMSTMzMGNENkw5U3FKMm8zX3hWNDNpeUloTHlYdHBiSEVwR1I3UEx6ck5aMUJvaS1WTEJJeW1BcUFDT3hNUUZiRjdySEI2T2pLSnJCSlJ4eUJnVzItelZtSXRkSTItTDNxQXpFODhLT0t3dVFDamVxNmlOaXNvSW1NX0pRUXBvTGV1Nzl5alhnMDBuRkdvQQ?oc=5",
      "domain": "scmp.com"
     },
     {
-     "title": "Opinion | China has little to lose and much to gain if it connects Kim and Trump",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUm1ZdlktZFJ5cUp0bzRsU1NIeXFQYnpQS2pqbFhRcVZHYzdNaHd5Z2dPZDNmdXVMazJPdmtUUVVqRXpuQXAxa2ZqVE5ESW90alpSR2lBR3B1Snd0alZGY3FwMTBPOEZQUDVPemJUczgtcGlCRDJCV191cDJ5RzlSX1BhR3gySWFlaWpnSXU0eU5MWGRwRU9ra1JLVGZKTXd2eUVqS0N2MHRFLTlscGVMQkdGaWFhM3ptS0ZzVm1uU2fSAcABQVVfeXFMT2ZTd3JESXpsQXZlOUMtUHkzaGtJZ1dTMjFEeDFNTDk1dmtLcGRxVUJJNDBmNEhMRlpBQi1kZWVybmRtT00xaC1aTHR2TnVpUGxuc0hGYjZZQzNWSUF4Szg5UFdfNl9sdFE4RTV5UlUtYUFycXVCNURYaEZNeHRQTU1ENlljajRFaElpMmVhRFBOVnNJWklweW1VYjFtLXVYZnpvaDcwZjUxOW5mSEdCVHpyQ0paaXlqQTl4bmtwREdk?oc=5",
-     "domain": "scmp.com"
+     "title": "Brussels event celebrates five years of China's Global Development Initiative",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMHkySGRlYVNPYkJ4M3RHQWJMeDl3ZGRRZG5waTZHQUpXZFc4eU1vamJma2JnX25Fc3hhazZyaVVUbDZyTG5lM21fMTBVUXl4SndVUV81Z2ZyME42V3dKVHBiZ0trNXhiVVlMcnc5VnFacnBVNTRwX1l0ZGs0dk05dzJnSW9xOTBSTG5FMzVMaUcxcm1KNFQ2Y3AtdkdGSzZUNHJCY2Y0cktMeGlFX0VDVXlmLUhwUzBVejIyNmdUaVBaZ1FQUmVwaU02em91ZkU5SFFF?oc=5",
+     "domain": "newseu.cgtn.com"
+    },
+    {
+     "title": "Record-breaking El Nino Raises Climate Risks Worldwide",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00SWlVSmZ2bm04LWJkMnpCazN4bHpJZm53bmhfZk9Pa29lZnN1U2hsLUVHM1l4UmxVLVkzZXVzQnk5Uk9xdE9KaUk0VkcyVGpldVdCN1M1Nlc2SFBONGJGY1FUOW92eTlpNmc3YllmcVkzRWh0T2EwZ1QyUWo?oc=5",
+     "domain": "english.news.cn"
     }
    ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 2,
+   "count": 15,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Russia",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IVUZ6ck83cndFNXJpR0dDbmpWd2pjRTgtNkxjeGJ0RlFqWU9rT2tQOFA2bkw0a3JUX1luc0I1MkNaWm90aUtLV1pTcWtxd1JU?oc=5",
+     "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "EU foreign policy chief says Trump’s envoy Kushner ‘takes in’ Russia’s narratives",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWWUzNlNiWXk0S1B6TmVqMUNjN2xXMXF3TWpGRmFCa3RpaWY2NTFtcTFucXhfSW51alBtbEVCemVXbDR1WW9kSnRMQi1nbFYwNVlHbG5mVVRXV1BBRnEySTJRWmZYNFNuRm1pa0FiQzdXUmdyUlpiSG9sZ0lnWUNBYVJ4aXlmYnJubWNIbXE5anU3UHlTRGNTMHhHVTBXNFJOQmF6THJtaVNwdUxFVERNcTRwM2g5S1pPdjhQLVRSU2IzRDlxRjJCWWdRb9IB0AFBVV95cUxONVBiSW1fZUZZTmlkX2E3aWdXQ3lRYmRZeUJRb1FPQ2xabC0yMU1LRXU3WW1pWXc3Tkk1Y1B1RWFoc1NPS1h1VDdrMFFadmVwekVyVWNNUDkxUTl4enMycnF0TzFZZURCT1hNUzRZa3p6SlpWXzZ3aU9rdVB5c1VteTl2VXNaM1Q5NVo4N0toNUtxc0o3MW03dGM2NGk5ZmZWbWd6enZ0UFpqR0MwTFFiOU9hY0tTbWhfNmpnM1F2LTBZZ0ZsQTJZNlZBbDlKZk5y?oc=5",
-     "domain": "english.alarabiya.net"
+     "title": "Lebanon’s Aoun warns against escalation as pro-Hezbollah unrest continues",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHBrTDVMbnpEWm1FTzRHaDZyeDBqYm50SzgxVHVpUVNFWGdfM3pHbFg2WlUyVngyalQ3SUVIQ1BSSkRvMHJ4bUl4S2VJR2tXUjRzdGg5MEs1c291N3RqNGFMWnhta1BBV0hvZ3JudUVLYWN1UE1kVE1jcENNSVZYcF9leEFrUWcwWk5oY3Fld0FzR3ZMbTlCVW5ORl9VejFzNUVSRm1B0gGrAUFVX3lxTFAyRDdKSENhRjRSYnVHSkpwMGl2V2hpYjhKb3pSR190Z1VhOU1ZYzNXcG4yNWVDOVZwTUlnNndZaXpEQ01RcHNZT0sxT1hiRDVDdVd0ZEVFNTREbF9CT1Q5UktvWW5FMzFzWmtjVTlQWGJ2ZHhOWHFDbzBMWG03ZFpldWVUUEtvVm9rYzJpZU5IdGxUQTQ4UlZRdEhYVDNLWFZIYnczd2RLZUU5dw?oc=5",
+     "domain": "timesofisrael.com"
+    },
+    {
+     "title": "The Blogs: Seeing Today by Tomorrow’s Light",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DSnhjX01GenhvNUVVYTlmbkZEUlFrVDRHSFRBcm5kZkR4eDExZTMxU0E2YkU2X0VmZ25YNXhCQWFvSEZGMVc3dEQ0QjVLVlBIMjAyaDUxT3pzM1B3MkRvRkF4NVVVSEZ3elpFalg5MTlkUQ?oc=5",
+     "domain": "blogs.timesofisrael.com"
     }
    ],
    "error": false
@@ -130,29 +140,45 @@
    "tone": null,
    "headlines": [
     {
-     "title": "'Release our people': Bangladesh warns KNF, says evidence points to 2 countries",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWcwdVVjVEpfWUpmN2dweXZGV3NSZTIwd3VYVmxNdTVqMjhpU0ZJS1V4cjVQXy05aC1SbE5uQ256Ylp3TVI2RmpwREwxTDl0UlRIcEhBRXZ0aEZvaVNhLXl4bWR3TXhEQktZVFdLdW5aejFibkhFWE5EcUhBRE5Pb3FLb1dpRU9HbmNST2g4MFlaejJvSEVKVDRYVS1UYzdDeS1rMVRUX1o0MmMtaS1yRTE5aGNZbG41elBmSDhia1lfM21MRnJKSHh0a19oU2VPMXZnV1N3ME1vaVYzVnBhUThUWlBCcGpnblHSAe8BQVVfeXFMT3RiVVRkSDVFYUdBSkRKSmpxb2JvamNkWDNmSlZMeVhJdTBQWGdBdmE0SVI2SnBzV2h5X1hGbzdiWndZOWZGaFpZanFfY25ndjUzSkVZUFI3NjFkSUNfazN5WHFrVy1yWEN1Uy1XYzhDc2VadFlmczNhTjFUdjI4WkVhUm9xY0l4emhKQV9XRHZ5cXFWOW5CbkxmVUdscG9jUU8yRjhOMV9SbUNILUxZWm4wb0lVY1dXRmlqV19PSjU2bEVXbGhZU01vZDJQMlBITUY0dHp1emduQTl4S2c3MzVwT2h0MldBRzJISkIwY1U?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    },
-    {
-     "title": "Who Rules Under Oceans? US vs Russia Submarine Strength",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1FmZTZJeFNsVDhIVkRkSXl1cVF6MG9abDI0VTdrM1hYTTFBem94OXNoVXBPaHVuV1ZxakM5ckphOHoyRFQ0eHFqb052Zi1CaFBFNUlVU0tLdF85SGdPaFlhdkw2NUNYQTY3ZjBybDBSSUR3cF92X1RuWTVkNGlWSlVxUWlBN2s2aUZmbWR3SVQzbWcybjdXcA?oc=5",
-     "domain": "ndtv.com"
-    },
-    {
      "title": "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT3VRTFBFMUlPYmxCeFVCVFpSeVlsN29fOC11bXFZVzA0ZUY2Z3doLVdPX2FoTDNwcGNlVndOem8tSWNZSjlXVngyaUgxZ2kwN1hYemc4ZXctb0VFWFZhcXB3V1pfRElaOFdSOXpYdV9KRzYzMG1ZYXpzRG1JaVZFTk1xZ2dKWUxwYWw0bVY2QkhuVTBVU1QtTWJ1TldKTld4WW40YXVCazRWUktRY3ZaUDNWcmp0ZG9aYVgtVk54NHc4ZXlXUjFuaC10VWdnaXQ5Z1lWbTV2dFE0NXp1NndZT015aDJSdVZBNWw2eGo4NDkzMk1KN1pvNdIB_gFBVV95cUxPdDJjbFlXb2VaU0Eta3FyeG1la2ZDUm1lS0NmbDBQaGwyTERkTmV0dURhSkRfQ2stcjlybDA4Y3RXTmV3MHZnQU9qMG82eENWbU5mZXMzUVdKb0l4RmRkWVBZcVFwX1o5RHRodVBZcUx0ZlhmSVBvQ3c1NVItUENDc2dkWDhiVjlGV1J1VnNhQXExMTdFbkFEYWlwQi13UWRlb045UlU5cG85dmVxeXpyOU9WWHFDVFdpUGhVc0tfWFkySDhHVXpfVTU4ZHV6a1o1YnVmOWRxTFFFcUJfVVdaLTlWN3JHYXNETm1TSnFPeUEwNDZTOG9PeHItekVzZw?oc=5",
      "domain": "timesofindia.indiatimes.com"
+    },
+    {
+     "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5faDBiWWpLa3cyS3BWYU1RQ3BrQmt2b0d4dnp0ZjRvTWZPdndZeGNzdzV0OTF3OXlCa3A3akhB?oc=5",
+     "domain": "thehindu.com"
+    },
+    {
+     "title": "Bengaluru Spent Rs 6,028 Crore In 3 Years, But Pothole Menace Continues",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHNBYkVNTjBHMktYcFp1QVZwcS1TSGtqMF9yWFpnTFlSX3c3QmZ3b1ROSXBFRWFKZmJqTElaWW1zVFVvQnkxQl9Ta0cwc201dFdrdHBldUhTZzlzbU52N29UclJhYXJnVGdtX20xSk82NkF6eWlra2VUWUN6ZExST3hhT2s5V0Jia0lJR1hqaUhUbUNRaUhEQWJkeXJHbGNnLU9LMG1kWC1sVEo2cTd0ddIBuAFBVV95cUxQUGhvczFtcE45eHk0MDJXcEdsZklZNk1jTDA3N29MNThZOUdvZVhDWnh2bHIxRFJ0aExDS0VrYkphZmJ2UC1EaXp4NU1yT2hVLXZCb2FpYUhXSzItVFdHSDd3QXJMQ3MtWkN0QVF4S3Jqd042TVZYenlRa01lQlJrWVRwRUxYRnpsdUNUQm9odTBLa2FLWWEzbFMxTFNZeVhES0FlQXNfbHk0dnVmTG9DY3YwR3hLY3BY?oc=5",
+     "domain": "ndtv.com"
     }
    ],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 0,
+   "count": 54,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "SEC boss calls for stronger cyber security measures to protect capital market",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0p5SnBkMjc0MVR2NUFpZHRDWFpLb0FDdEJxREs1NHdrMW9TRnhpeEhTZkVGNHNwODVCQXE5UTBvTE5Yek40dVItcTZmUl9oaHRaaUkxZWVwMno1RXdNbnFmRVp5OEg4VHZ6eFBITU5TMmJUSEpKbVNEY1d3MFRYUkdQLXp6NjJaYnNQdUVwSDQ4ZzFXUHUwbVVrZFVyMDdxeFlVLUdiMkl0QVlIT2ZJVi13dTIzRzJNMmxQYWQxTmJMRzVtT0h1YUJmaWs1MG9D?oc=5",
+     "domain": "premiumtimesng.com"
+    },
+    {
+     "title": "AMR: WHO urges countries to move beyond promises",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGtIQUZkVmxkYUxfdDZrYllMb2U1Z3pMRGdPTkZVN3I5RnQ4S1ZWWEFIUEpsZUJRb3JOaEpkWUtheTRGWlhSRjFDQ3RwZkJLVHdGREtSdHhpdkRfdWthbERXOEdyZkNMdWZWYXdUU2xadHU4UlplSEo0OHhKZ1JzRGthckszUU9jLXotMDRHVUl0cGpGQUJDU2Z1Y09wYmhWNzU4VHd0OA?oc=5",
+     "domain": "premiumtimesng.com"
+    },
+    {
+     "title": "Enugu Christian pilgrims take off for 2026 Israel pilgrimage",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmtCMVNPT2pjUFpROC1CR2lJalpsTnhxY0hGMGIzbERiODhQQzE3ZTdRT2VBMkFLNXRScmZ5WmFGNTBoWTNpaEtBVmVQY0wzVEU5ZnhVUzVKWjhZcU5vR3NGOFIxdXBta3BaNGxaSDE1N2RFRUlpQXY0V1AyU09YMi02cnE3bXdzazZyaTQwNWFGWm5BcmZRSHVEeHluNnZleUNnWnd6WDNWME82NEN6NjdR?oc=5",
+     "domain": "premiumtimesng.com"
+    }
+   ],
    "error": false
   },
   {
@@ -165,7 +191,7 @@
   }
  ],
  "framing": {
-  "text": "Europe and India emphasise the nuclear threat most directly, with Europe focusing on the Zaporizhzhia nuclear plant's safety during conflict and North Korea's nuclear activities, whilst India covers submarine capabilities. Russia's coverage stresses dialogue and denies threats to the nuclear facility. The US and Middle East largely sidestep nuclear issues for broader geopolitical concerns. The UK, Africa, and Latin America show no coverage of this story in the past 24 hours.",
+  "text": "The UK emphasises household-level adaptation solutions and local weather forecasting, whilst Europe focuses on climate pattern analysis and global weather extremes like El Niño. Nepal's flooding receives significant coverage in Europe, China, and the Middle East, particularly regarding inadequate aid distribution, whereas the UK's coverage centres on domestic flooding responses. Russia, Latin America, and Africa show no or minimal coverage of extreme weather events. India's headlines do not clearly address the extreme weather theme.",
   "model": "claude-haiku-4-5"
  }
 }
