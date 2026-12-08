@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-08T02:09:20Z",
+ "generated": "2026-12-08T18:34:56Z",
  "window": "last 24 hours",
  "source": "Google News",
  "topic": "War and conflict",
- "focus": "Iran",
+ "focus": "Ukraine",
  "regions": [
   {
    "name": "UK",
-   "count": 33,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVllkWVBycFdiVndVNWR1ckgwRC1jbUpaQkNoQmt4RG1IVmFEZVY2Q0NQVy1JTVJ1TUhfWl9DdUNwV2FmYUZmMTdieUJkbGlIYkxJc2ZyMXNlN0Q3aUxQOEt2elRyT1o5N3JpcVBGNGRWcjh1bGJ4S3VLcUJaNzZqcm1LTU5yREJpVnVqWGpKZkI?oc=5",
+     "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
      "domain": "theguardian.com"
     },
     {
-     "title": "Panorama - Why Are Energy Bills Rising Again?",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1hlSVEtY2NwY20zMWZDYnNiOV9LNVZkZWN5WWNkUV9RSDExOFVNcnRDVDlCcW14Sm5IczlKMDRoUXpDdW0zblZRNXVnYnhLUHR2cFA2NExoTkIxeFNEdVROXzNOb19IZHVkc1AyWW9OYXBnTEFYWkZYaEk0MFBERmFBOEtjT1hJaHFtYmhZUFl3RlE?oc=5",
+     "title": "'Athletes should compete even if their country is at war'",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aM2oyREpOQnEtc3ZWZ2hpanJaazNZcWlidWUyZ1pkQ3dlSFJETFQ3WmZmbHhGZ1Z3Ukl0WU9IZi1ndlNnWGlWN2loSjBzeDRrQXN6Vm81eGZsLXNHNkFKMzVPd1R2RXY0NTlR?oc=5",
      "domain": "bbc.co.uk"
     },
     {
-     "title": "Global Media Decoded",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBJdXcwcTJuQ1NRRmFLbi0tSzg0TkJnWUNtWnlvQnIyWkxUY2hfZUF6b2dQQUNrSjVYSm9rbGloNENhMTA?oc=5",
-     "domain": "monitoring.bbc.co.uk"
+     "title": "US ambassador replaced by Peter Mandelson breaks silence",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcjRVdklEcFAwdmRONy11UHR6dDlMWXNuR1JTcFFNT1NoWmlrRDJWTGRWaTkxVndtS0QxZEJWNUl2U1dEZWtBVWEzamhiR0lLcFVLR2liekc0NXF5eWpLeGV6em4tSEoza3VwdW1zcWlNQ1RJSGdXcmdkME5BN2RycEtDVkpVcGdDcmRoR3N3eE9hWW5CbEUwaWRCSnJSYXlfcUdqNDZuYW00S0k?oc=5",
+     "domain": "news.sky.com"
     }
    ],
    "error": false
@@ -36,19 +36,19 @@
    "tone": null,
    "headlines": [
     {
-     "title": "'Death to America': Iran cements Mojtaba Khamenei's religious authority to declare jihad",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1ZIUHU4V3pzbWZ1MGZnTjA2b29IdGlyTmNhel85VlZ5QUhDMEhnTlNjNElTNVlYc2dqOWZ1RDdXa2RaR1EyOXB4Um05OVFJRDQyX2RyYlFYaGF1ck53MENBUDRDajFuTHo0aTRXbVN3djhBMF9Jejd2ZGZWM3VIV1EyWUNNLURQVmJMV1pqZ21oNzlwLWZmY2FXSHM3Z0FrUFZDMWZ2a2JKRHfSAbABQVVfeXFMTWZHMk1vb0VYU1BxS0tjZkQ2WU81bHZSRGxLY2hZQVJTMHdvLTZFNWptUWdEUUFyR0I4MmlZZzVydU1tb3NXQkVlaTRLRmh6NHRCbjNndlBndTF3TzZaUV9aaHo1bm9jQVdlSDlsYjB2aW9BQXJOc2s0NF9Hc1NaMURFWlV5bTFFRnIxWms5eEMzOTJJc3k5V0xwb1NCUEd1RDNpT0xPSXRXc2tVWHQxNUQ?oc=5",
+     "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+     "domain": "apnews.com"
+    },
+    {
+     "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLU5FYklXWlQ0VXdZcUxSc0ZtV2J0OTZGazBTekViOUQ2QkFqVmN1dEpramx1UUFoelBjb21RaldwXzBTQko3VDNHYmNRdGhibzUzRUMtOUxxTGhaTUJhRU85blBpMGNwZG5QZnZWV1BQNkIweU8wUWdkSV9TaDN3YmM3YVJ5NFBxV0NRbmNtRjFkR1ZyUEFMZ0Iwa0pTU1lpeEtHRHJzOWl2dXpzVVNvZDRyVENOOEpNVy1qUzg2SE5VYU9BV2pz0gHMAUFVX3lxTE5IZU5qSWoxb0Njd3dHS2tQcFE5QkJrc3FEWTNsdzA0UHBybjlDeVRfb0c4Vl85TXNjdTVjWktfeDVNYWQzMEdxbFpxMWNnTDFtVkdzLTdhVGxCZmEtLXE2TjI4WTVyM00xWG52WHh4ajNOZ0p0MEdlMFNhYjdTQkFiVVFGZlg3eFdRODFsOGZGTU1mbFZmZUQxUUFjd3BSeUhyYzBfNk9BUkhzRzZJdk1FU054TGtmZDVTLTF0bE5KYlZPS2ttbnRZQU43Vw?oc=5",
      "domain": "foxnews.com"
     },
     {
      "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
      "domain": "nytimes.com"
-    },
-    {
-     "title": "Israel’s would-be prime minister has vowed change but largely supports the ongoing wars",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3dkRzc5MTZad3JwdzM0Z2lrZ1plN0lmTUNTRmlWajRQaHdzTXMwUF8zXzU0MHZ4UTM3cm5INTNrV3ZMRjFqVEc5UjN3LWVDZkR1ZnU3ckttVG1vTlBSNDYtbkU1LUdaS0RJT0RHOWtRamdrM3c5akxPcWNvRUo0WTV3eERUS1R2ejd5blR4MDRObzE3VFVQQU1TR0tzYlRGNkRFSWtqQQ?oc=5",
-     "domain": "apnews.com"
     }
    ],
    "error": false
@@ -60,42 +60,42 @@
    "tone": null,
    "headlines": [
     {
-     "title": "US F-16 jet downed near Iran was due to 'incorrect targeting' by another US aircraft, CENTCOM says",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXIwU2w4UUk5aUNVMXgza3diUDVRVHNYbnRyWUdVNUZ4SG5YMEZHTjdIWHhuakh6d0RmWWRDTXI0c2pscWZyVngxaFRscjV0Ulc3WlQyRUNMOWlEMDItLXpCRmtqLVR4YkIzbDVhVW9qelgtLXpzV3NxSkEwQndYMFRwbWZjTWlidzNNTlFWV2xvV2RQX2Q4NTZCZnNKUdIBngFBVV95cUxNcm8wUEN3MkJUSzRTYmN3WWZRWDFtbnZ3aUxnRFh0VHRlelp0a0pHRi1MNko3U1FJTENHcGFnSVlOYXFsTktrSmduY2lEWXlhb2lKaFhsOGVTQ29ydUpEXzlyRy0tdGhYV3lPTDFUdXpHamZhSWE2Z3d1MVJwVzIzMmhvQ2ZNSjhzSVJUVXBxZjVQOHY5Y1FSbFd5N1pvUQ?oc=5",
+     "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpuRWRFWkZ0dHhlSTdPV244ZXRPblpLMGJLUkk1eG93R1p3SnZxdDF0SFg3RklnMVZWaVowd3NXWnAxYnczX1dqSzFsZzJYZFBtUy15MHdJeThEcFNtR3FjWG5pS0VkcjA0NVNaXzBJM3FXamxvc2dxSnNheDg2TXNIbkJmbVFKdFVZUmVTLVFnNThsY09qRmt3d3dpZw?oc=5",
      "domain": "dw.com"
     },
     {
-     "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkI1Y3BaWmFLc0V0VnhqcFhkODVraW9kZnVmdTZuRmIwcERRb1Y1QjRTRUFncG1DU3ZPeWl6eTdLRmMtUFBmRERoVXY1ZHc3cEZFdUlaTTVwMmRRdzhDdWtEaF90dktJbzZZMFBITlJuVmxRUFFGUHU0OVB1T1ZGaFo0UFlXbG1TOVN1MjZWZWtjYmx0SldRSU0yWGdTQ2NUSjVFeVRCNGk4TGJoYno5RVk3Q3ZBQ3NWNV9sZkgwekw?oc=5",
-     "domain": "france24.com"
+     "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU51N2FXdko2T1UxN2E1MHY2amluRUU5ZU4ydUI0MkFMNWVlUG9hRkN5SS1mOWd0VGlPb1R6VWM2WHlYZnhyZ1YzZGdOMHRQS0tNNVYwS092NUp5c1VIM2lYWGFtbTUtd2gyOVp4WFI4TGFxVEF3bTZVOThsd1RJaE5UenJRMHRCajEwa0NCQ2FiMWdVOWJaa2IyMVU1cjhUMHBhVQ?oc=5",
+     "domain": "euronews.com"
     },
     {
-     "title": "US military says downed F-16 'incorrectly targeted' by own side",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMWRsLWlkSFM2R0djYkdGaG41VjRnNEVlc0hhOEZCTTYxX0E1MnNuOFlaMmhzVXVhVjNjMlp6Y2ZiYUxKRGVhaXBsOGYtazJmYzdNUE1wZjFRUmNoSERFMGEtNW1TZERxU1kybmRjV2R3NGoyYTNvbUpwWDZ5aUJoXzUwMHdBTzkwUE56T3RnamRxbXlYOFZ0TndQVkRDM01aelgxSUs1Y1NzcENXeTluVEVrZ2xxT25hR2FGXw?oc=5",
-     "domain": "euronews.com"
+     "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1JuWmpmRFgtVV9reHBHdXFxVkhoNEFiQkFSU2l4cGk1Nmx5REd0cXZXTy0xMC1TbFZrR3lSMTNhZllRZnB2dFA0bjQ5aURGMk5BVDFVXzFmOXJKMndtbnQ0UVBZUE5wYllXOVpIMlBsWVRHRVN5WXF0bGxLTzBSTlNrUVFvOWZj?oc=5",
+     "domain": "france24.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 20,
+   "count": 65,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Russia’s Lavrov backs Iran's diplomacy-oriented stance around war with US",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDQWw2ZVBNaWk4OERvV1RBay1MU1lZZWh4LW01RElJQ3lEN3B1ekVVWFBCY29Ya2xjNkt5cTh3SEJhdndPaFNzQtIBTkFVX3lxTE5CMVROTXIyRU5lZFNLd0JaREpuaFNqcjVfN1VzeFM2eF96ZERzQTJPX2syRnpkak9FcEUxaEVfR1lodW9SUWF2OHAxaUkydw?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "Iran Latest News Headlines - Persian Stories from Iran",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05UUdPR2E4MnpzejZEY2p4SU5pV0dBcnJpX1RLSWNkSFZIRU41b1RFcUJRUzJUYmxfMjBMUVloMVJVNUVGU3lhb3FMZzN3bDFETnpQb0J4MA?oc=5",
+     "title": "Trump threatens Ukraine aid cutoff as US shutdown looms",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PZFJpTFJPNXNOYXl0LU05bDZpandmVXljTTFyN1p6cWM0VVViLTNQcGh6emFVanhiTmxnSVp0SzRJN0RBeDBMRTRwbENadmIySm90OVFNZmpJN0FRcmN3QTBBT0PSAXRBVV95cUxNVDV3RDcxSTd1Snh6cVhOSHBhYkRlZ0JGM2ROSHo3TTZyMFVJbDM4c243QXh1YnE4VGZQOXpsdFNpaDRDZDRWa2hxV1Z3d2ZjenpSWUFROW5ERGFKSENacVAxeTlYdnZwdlZTOE1ZN0xyYXA4Wg?oc=5",
      "domain": "rt.com"
     },
     {
-     "title": "Submissions for Hainan Film Festival from SCO, Russian-speaking nations see a rise",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wUGVoVUNkNUhqOFVZZTJ1amhnX2RkYXQ5VDNDX09vejdmTWRtVXlGZXpDQl9GbFdLTjAya2RnQkVGa3Mzc0VZ0gFMQVVfeXFMTlFzOEJYaVNNZEY0dER6VnlDTWIxZkt2NjZOd1lxb3hzTTVZQ0k5XzBGSGRtTzJJU0VhQmRvb2t0SzM3cW9XcTU4al95Nw?oc=5",
+     "title": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZTnNkWnQzTDdUSUxvSUw2bTVDSS1mSVlnTVZsRldUQUwtOUdxbkhpdVlMRVp0Z3NXc1ZfNEpIT0ZjbjFWWXViS9IBTkFVX3lxTFAyQTlTWnMycFZGMDNYZWxkZ2o1azNzTEpfQ2ZWTE9USjY2Q2NyN01FUWRIeUViZ055U21SajNGMzJhNi13VXFrY3QybDlSUQ?oc=5",
+     "domain": "tass.com"
+    },
+    {
+     "title": "What we know about Russian overnight drone strikes on Ukrainian industrial sites",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83enExNG9wc2pwYWw4M21nQmdTcHVrQkpDdE05Sjg1cDRSZVp0NUozSkE1MU1tNnhpU1M1UVVRU2FWWjVSOHk00gFMQVVfeXFMTkNmUWo0cGJKeGZ4eTR5aVlxd19FS0tteF84MDJ2OERDS0JkY3FhampNMnhBSnFXX0VZZUxqT0dyX3B5STM5Q0JmSHFhRQ?oc=5",
      "domain": "tass.com"
     }
    ],
@@ -103,24 +103,24 @@
   },
   {
    "name": "China",
-   "count": 15,
+   "count": 14,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "CGTN | Breaking News, China News, World News and Video",
-     "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFA3a1hKY3dfcFFlWnE1Z0tyUlV3YkNSQWlVM3RJS0pSQ3ExN2c0T2pyVVZ1QjU5dExL?oc=5",
-     "domain": "cgtn.com"
+     "title": "Trump threatens troop withdrawals, halt to Ukraine aid if gov't shuts down",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnBKMnJhOWRHRGswVmdYamczeHhLN2Mxa3pqQzZqLTNZWk83NTJjZ2FkQnNGV2FBU2V1a3E0WHJsRm53UGJOSGhTbzRCYzJ6UEtwdkY5NDlVQ1lxTGloR0JRbHFvSnBUZmNQRlhMT3FmSHZoWlNzRG16TGptZGtta211VUJZTkZfNUhlb3pwclZoWjYweFBha2VWSkNOM1lPQTFFRnk0S3NBd3Jwd1FOU3RJMGl4THJPYjEyaQ?oc=5",
+     "domain": "news.cgtn.com"
     },
     {
-     "title": "Iran's atomic chief says nuclear talks not authorized by supreme leader",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNUlMwRGZLRmNyaDRLNGRXckJFMk9qaFh3WmNxdllDbnY2dWp4QVg0WDBVSHFnQXRjRnhaaG9GREY5TFhJNng1eU43VHRpV0o1SGluRWlpdnFtUXBQQVFPNWlPTnhiNUZZRGNiUk9XczBGWVAweXNvUTJLMW8?oc=5",
-     "domain": "english.news.cn"
-    },
-    {
-     "title": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSk5yV1FwNk4xOW9ZWG9fbFg1a1R0WVVCWU5HYUxFbUk0eFRuMmJZY0JlMTdiWHY5dVVMaVhfWWhQWEZVZGU0emdNVzNXRmJWNUx6U2gtVVNDQ1gyMk5sSGtRU1c3ZjZuTmlQU3h5VnZfYjVSX0VVNmdsZzZabWZuRjVfV29lazlKUVBiWU1KSEtvWmV2VlJOTWZEd3E3MG9qVmM1WlJnLWJHU1NIUWFMR0FlYkl5T3c1bVlB0gG7AUFVX3lxTFB0UFNURXZMM0szVFFrTXhNTU9KUXlvRWpRSEpQYVRwM0RvUURBaFdlelkxeVc5R1p4Z3hLLVZ3YXJVYVljVmljVWl3aHVmRjF1RWptaDZwSnFBRS12RkFmdWtjYnd4SzFWeUc0dXMzdUZLVEgtU0lOVERUZVZoNTRaRkt3aGhtNHYtUHpyaWw2MDVoY3lUU0FqWVFEcEN4eHBhTVlNdGc4S3VSYTFFY2dZZzZ5LTAwbU4tZzA?oc=5",
+     "title": "Carol Mang: Latest Articles, Analysis and Profile",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4cnFVVFkzY1BsZUxCUnhOcXlGRVV1NlAxMzlvQ0VTUXg0d0tIUmdSRjJSc1RMT25BT0JXZXJTVWw3ZFpDZmZlSWxEZktDR1VuWmlld2tPVms?oc=5",
      "domain": "scmp.com"
+    },
+    {
+     "title": "Urgent: Hegseth prepares Ukraine aid halt in event of gov't shutdown -- WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qR2tobEc0ZXJ4YUxFOG5NVkJ3VjZLOTJsS0ZMZXExd1hKbGxJM2dLVl9QRzJnc1ZoV2RZUkdrYUdsdmstQWhzXy1keUpycWVFd3ZCdWtabEhKSHpXYjZsaVJ4cElKdHZrZHdZbF9VZFZDU0pnM3M0a3ZreVY?oc=5",
+     "domain": "english.news.cn"
     }
    ],
    "error": false
@@ -132,19 +132,19 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Does the US have an exit strategy for the Iran war?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGNHNVNweWFIYklDNVJKRWhreEpiRGF4M3BLQnJGUElxYm9vaFVpNUNzc1ZNeUNXdnhSWjlaWHplWEhLNlZMMy1BTVBUMFBlWWZ1WjUyT1ZKZDIzM0JEQ1NTaEgteEk3MmxlUWVBSV85NjZJa3NFVXZxV1BqeFExNVBtVHlUMzBoMVBkSm4za2VlVV9UdXfSAZsBQVVfeXFMUHBSZXNXZVNERlZYaHEtUmxUV19leUVyNEFEV2ZNMG9mNV9sZVFrM241cXotWDBNdzBXTlNObVZGdEMwdm9MeFpuaDRPUk1iQ0Y5cUdVM1dQX2JpZGxSc3BzUlBiRXFaTmY1Nm1qM2EzUzNnWERHZlU5Qmo2NnhGS0VYVkdwTkJhMDFBWXJNa1dCbEVoS0c1YzRzbTA?oc=5",
+     "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "Iran says change in Israeli government makes no difference to it",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDdWSm13SlZVZWFIZHdMWThVTzhqLXJCcndja1lCUHlobzZURmlyRUlHVEhEeUltN0lPT0otMFJuR1JrdkZZSXhLbEo5OFppdmY3c0I3RDZzQVBzQnRibnBRaU00TUZINXBOakE3X0lLemtKYjVFTVJTWk9rSlFsYlZpQ2szVjc0MkRydkxqWlZVU1U3LVNVLVFVWdIBoAFBVV95cUxOMzBzZzVVczMtVXZjV1I3Yk9nNDM4X3RaM0gzRG5sNS14TlIxSGRkREN0bkZJRUJpZ0RmcGZTaFdGdXcyb1VPS3B1QTg2RXFxS2c3RGJWdVNJZjdEeDQtTG1PSG9DeHpsUzJmVEw5cWRldlZuS3V1T1FTR0RobWlQY24wdGJCWVdIWUQxR3JtMm1ZTWM1WUlLSFRJX2tZY3hG?oc=5",
+     "title": "Over 100 states sign declaration to uphold rules of war amid rising global violations",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnpPYkNsdWJvX3J1M3dabEdDQUxzbGRrc1MtMXRlTXpwRWNieEFtemI2TjlPU0ZwMnRicDdJNWpQd09TR3FfZ0dEVmJwdTZudEp1bFNsRHJZeXk5OXlrZkYxRXg2SXVyby0tb2d0RjduOVIwLUdERHF1X3VfcEt6cndGY0lndVNzc1dxN3VTMi1VR3hVQ2hhZjB2V0RqOG5FLUpLUWpUbFhrTDVKWTA2UmRqOW1aZEHSAbwBQVVfeXFMUFZuUlNTVzRDMG5ZWC1IcVhhNFRfUGNXbGJTOXRFMTFvTFZISlNlWTBYWmp3UWVVLUlWMUJCNU5obGlYaXB4ejA1cEZTa0Y3a0lSMU1SVDc4SHdyYmpGTmdUR0FKQmtkR2Fpc3NYazdka2FWVmxkMFJWQmliUHNieDBMWTJBaXdhQjI1OS0yNHBaNzhET3pyS2xmTkRkTFk2ME91QXVEY25RVVVPVm1oZGNVV0t3UTJueERKOGQ?oc=5",
      "domain": "timesofisrael.com"
     },
     {
-     "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3pwejNXR2FJNTBrc2pzekNRYXdlMUZodFpfOUt2Q29fQXpoNkpzOWhMeFg0a2pMRzZ5OEQtV1dpeDhXcHl6OElkMVBiNEVIUGdJRV9NaHROU0JzUGhVM2NvZlZjNUhsTW5EV19lUzkyZVpKLWVLdUMtekhDME8yNDJxWTh5RjUzTHN6RGtIM3k4ZF9Rcl9QaFN5b3RidnpSZFZRN190RFLSAa4BQVVfeXFMTUZ2NXhTX2V3d3g5d0FobU56aUkzMG95bm5IeHRsaFo3dXBQSWFwYy1USHktT1BjNlhXdmY1NlN5N2F5TVJOTnNNekJCRnlOTUFDRVo2Z1J5ajI3NnpMMndGeXFFRG5xSnNSQWdlZlhjWk5yMU5VVVlBdVRrZUJienNqZkxDX0ZtMVljRFpielJfdnp1TENpd3JaMTNvWmRBMVhqNU82cVBGRUxFdGt3?oc=5",
-     "domain": "aljazeera.com"
+     "title": "Trump threatens troop, Ukraine cuts if US govt shuts",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd05MaUdrM0I2YXg5RS1hemFPbWhIMUxSZUM3YW1SUDc3OXREdktOLWx3ZDFocnBkUDdEam50NTA4ZWlkZkhzUE9hcm1IOUtvQkExVm1abzZTNWZkenJwTzRuNTZ4MGtOZS1mWk9UTHgzaHByYTIxcnBjY3JMVTMyWl9CUkFXaHpQekpiTmZjeEg0em9QM1RPR3pRRTc1ZlVaaUpycUdR0gGrAUFVX3lxTE5pbndEWG5lTW5ndHhzZW10UFlYODYyY1Z3eHIycHdEWFpONGdOZ1p4MGxwY0JLcm1mSFE2RC1meEdST3JfNzJrekNocFlsOFlJQVdBWVhHWU12N3RyaVVkNF9kUHJtQ2hVc3hvNUFVYmdndzlEbjhhaVVFZGJ6MV9NdW5SMmRpRUVnUDJrZFJYTDdCZW1fckRXU3l4NmtDeTBNcHZoUTRQeHJyTQ?oc=5",
+     "domain": "english.alarabiya.net"
     }
    ],
    "error": false
@@ -156,18 +156,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "'Ball is in America's court': Iran ready to reopen Strait of Hormuz in two days, but sets conditions",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOODVsc3ZZdUc2YnI4Mzh6OW90OG15djJ4ZzhIMU1ZNW1IckxnQV9HNk1tWGtTNFEyZHBOVXFSWFpMMnNzMzdwakQ4T1lkYWVzazBIY2w0OGcyZGdmTWwxMVB6REVwVzVDTmVwR3dmWUJ3RWo1d3I4ZURTLUNYVDVsdDRHN25UR1VCSElHVDd6U09Yd0JCc29xdW05VzUxS2VJNmhveXZSSnlyTDFtdjZBTWV0TUk4WV9ocU91WWZNNTJiMzZWdmNEQ1FlRGIxQ2FRRlNaU1F0VW16a1VvNUUxcWlYOFFWR0x2SXF4aC1Tb0Z6UHhlY1BCWUtmSnhXU09ydldVb3hR0gGLAkFVX3lxTE9ZRTduZjdHdlMyMjVzTlZaTEtseDVJOEpYVXVmVUl4cTQzMWIzVlJKMmhMNzZDYTVSMThqZ0lIT0cwVWRsSEMwX21uRjVTQnZrLTRfMFpKUl9hc0dudWNrOVF3RzB3ZnZiS1JmU19ZRmoxbGh0S3NhOUJYeHRjZGhGajFSV2I3a2tONEQ3NEtIZ0V5STMtbkY2Um1ZQkhQN25ObnpURUhIQTZqcmNOclVxY3Y4SEJSZ0duaE1Hd0FaOV9jaGJHZkdfQ09XY3RKWlYxMkVoUEoyX09VQ0lBSnhPbVFjSUoySXY3dExhVnBKYlpQVmFiSUd0MVlKN180Zi1EaGlnOHg4SlNlVQ?oc=5",
+     "title": "‘No oil, no money’: Trump says US no longer needs to deal with Iran, leaves military action unclear",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNXR0eEZvSWhqMFBubE5CVzEyTDd4LUhyWUhXWV9QczVHUzlsblFUTTNYblg4SFczd0Y2Z092RkdONGdMLUw0bzMyZ2NCbDVBa1BZQXlvdWdfR0xtaGJPR1p2aDk1VTNlTElza3p4c3ZyS1FQNk1icUcwSG00dmprVzNQcElFRVIzOGpwa1VLeDJWc1MyYUFwWTF2M3l3aGhaV04xQ1V6SzR6S0dFVHBpaEl3cEUwWnl1ZmJXdXk0aFpIa1hSb201dVRTR3hKaDBWTklrQndsLVNaUV9QQVlEaFNMaEg0M01JT1BxZnNFaFZmRnhjeWRKbNIB_gFBVV95cUxQMXpxd1VNMWwxUlZpc1Rza1RRcVpkOHdwaUpEdGljdEJiWDdXUkNPUkJpblRXODBVR3JGRG5JZFE0WnNUZ0l1dTlNdHNwaWdkZjV5eHlRamFzSVd4OHh6dlhFaW91Um1jQ1RLbklSSzVrcDJUejNEYlRfUHJSUUZJcnZoeVNPU3Etd1NrXzh1X0c4VTNDbEluTWtvcGtYMlZtdGN5eHNuaWNMTGtoM3VlNWdwQ3ZsaUlHa245WWlGSXRMejdQQTNvM3VDMUtIcHlnRVcxQVpiX0swbVRVV0JFVGdCOW1YVHMzQkRRNXNiVk1UVTgxbzdPUENXX0dMZw?oc=5",
      "domain": "timesofindia.indiatimes.com"
     },
     {
-     "title": "Top Saudi And Iran Officials Spar In Rare Public Debate On War",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlY5NjlaclNiWS00NXJjLWpQemxsZWg5WUtocDJRMF9kbjBHWWRzSmwtSW5wRGxIclNocG1XUHBYRnpiWUhYVDJiQi1rR3VhMHVlRzJYWFdIaFAwQjZjNzFMUnhHTmppLTNoTy1pQ0s0VUFZTmRIZVBNTEZFVTg5eWNKQ0lZcy1YYllSSFRWS3d1V3hPQnB3QlNjRTR0aU1HSENJZjln0gGuAUFVX3lxTFAweFBKV3pFMy14enhIT0JwTDlmWWNpMnBlcW1ua3Q5NHdpOTZSTWhfQUZENWpKRGU0Q01OWGNfRl8tZm84WWM0X2UzVFRpMFVQVjE0S2JFZmN2bHlOZ2d0b2dMYUR0ZnZkWkdRb25yWEloMEhoQXJPOVF4X1l3NV9lbktCTW1SMThUT05HcnVSZ1d1TUNvUnpGNTA3WkloYzBZbGZDUVNqdTJtWlJ3UQ?oc=5",
+     "title": "German State Elects Far-Right Premier For 1st Time Since World War II",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0J0Q0lpazFRaVBjaUJFcTQ4dGtnSnQwbTF0Nlp2U1FCQUhxTTgzSDEyZW5mSE11U2ZYMnQwaDFUNXNWa1JRSWZHd0lTdVctbTRyS0d1R2E4cXF0Zl9pUTZPYzVxMURTZ3JRd05YUl9LUEtrelR5NWVKVU9Uak9mME5KUndPY1RIdkt2ZlJOeUlIckduaGJNQWZLY3o2QmxzUm9lRlRmbU4tMzRvZ0xv0gG3AUFVX3lxTFBJbGpNYzdEQnBnTjJTdWpCV25YVmNkZVlWLWw0NTZNX1lwRWdBcWo5UzdiNWF6bDB4ZEFsX3pna0l0ZEk3SHBLQUgzUHEwWmhDLVVmVWRKTWE3dTdBdWhrY3BnOWdSeldSaHVNVFF2aTlFdE96ZmxEcThTMTY1WXNiMEdUM1B1RENBckNidFVwaGJIb1AtVzBmbC04eEt3ZFFYclgzdk9mQ3hIbWU3TmlqNXUyWFItYw?oc=5",
      "domain": "ndtv.com"
     },
     {
-     "title": "‘Shows Army in bad light’: SC declines to interfere with HC order directing removal of song from ‘Maatrubhumi’",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQzVReFF6cGVnNEFMZ0NaWUdwMXpnV1N0RzZZMUwxSzRHcmtVVmFJYVBlaDJxLWRYRkNTajMtdklwdXY3bHJaWWZtaktldDI4VXAweVFIV2VpYU5OWTAzVF90S091UjBBNUNKUGtsYU9YaG1TZWlKUVl4QXBjTmN5Yko4eEpJcXl1bHNhRzRjYnRXUFMwcl9ka09nSy1qOTBiSjlkb3MzdzRuazJaa211V0E3blhYNlFrS0I3dWs4YnZBWEY3NGRGdVJtR1dtRkhnZTJubXhPNnotVzRqQll5NFpOZE5oM2RMLVFyTHlTQ0rSAfcBQVVfeXFMTkFLSzFvRTR4dFNVS0hYM2RuZ2JqS2lraHBLSkU1NzJXcDF5bUhNZ01vcllJRkZlNzdveEVlal9Pc0szeTdFQjc5MU9pVHNaSWFESWxtblNVTndYTVBiY0w4aXZ1VGxSeVdia2d5ZWNpUWhZWWtQa0paVXIzdDc2dVpGSUpiWXpJbS1URC1mS3ZyekxITG5SZ1BRcmdaczJ4WTZfSTFFWWRHSE4zRE4wQWxpME1VbldHU3o5a0lqQ1M2cmhhZmp3ZkNmR0VwbEhkWnRLaktEQnhqNTRDYTJWMGw0Qk1LQmUyTkVuU3NtVjhnYkViMm9Eaw?oc=5",
+     "title": "Far-right party will lead German State for first time since Nazi era",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGI1d3REQW0zd0tPajd1NHdrNm5CcmJmNzFCQkFXMEdfNDZoOVI2S0xCd25mUWU2OHNsbWp1eFpTZDk1cTVWZm1qMVpaYkM1RlVBdXBpQU1Id2laMHdqNmZ1ZDFyMWJuS3hVRTJYLUJsVnNJU0tZVUpGTkZWTXdmMDN2LVhhdi1LcXpOTm9qSkNsc0MyUzV5X0hTdVlINkpVUDl1S3huRlotVFJhbWVXclBHTklBMWp1dVEyQ1NDTUg0cDl6R3BEdV9tWXfSAdMBQVVfeXFMUDc3VlhsME93T0NQWFVfamFaMTdRZ0FrTGJmbjlxTFI4Z1daZlE5TjVyMkV0VXZOb0xOSWFYTDB3eFRjM0ZRejZfNWhKSVFyMjRYMXFJb0J4N1ppUGRSQVotOHdUVTdVellmRFJ5QmJxdDdJSG51QkR3NWU2MWJMazhRM1NVRTNpM1dIX2pkOTVIdVpPc2dBcDcyRGZkeV9TT1FLQWNwVzYtbVNSWGxYbGpqSklLQ0praGhVS0hma1NLNTY5aEZVX0F4S0lUQ09FSzB6OA?oc=5",
      "domain": "thehindu.com"
     }
    ],
@@ -175,23 +175,23 @@
   },
   {
    "name": "Africa",
-   "count": 5,
+   "count": 3,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Ramaphosa distances himself from state body’s bid to continue SA arms sales to US",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHl2Skh6MWh4Skx1QkZRdUc4ZUNHVFFhdFBod05pSUJYMDItZldpajdMamtySi1IVlMtWGIyTzhiY1dYX2tCeFgwTk5FWUZPTUdJckNFUG9UVFJwWmtVc0RCTmdfVEJwdjlibFk1UE1nT1hWWlB3Qk5LLUJqamxNek81eU1TaE9DN3htNUVrSHJfWEw0UU9UU1R0amtoQjVwNFRsSFpoMTI3QWlUNG52VGFQZXA4c3RIOVB6MHAxQ1l4ZHh1cEdfaw?oc=5",
+     "title": "Global chaos puts Glencore on track for one of its best years ever",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWtXNXRNZ3plZ191TVlCNHR1cm9BTm0wR05SYUZqZWJWYjF2WV9QN0VYRU1GczV6MGJWa3I3YV82T1l3SmlHaTIwcllNVGcyMTZJSm1CUTNCVDdld3dvYmd2OWYxRXlUNVJLN3NJd1Y2ZW12TWlMbUduc2Fod0RQSTNob19tTXdwdUQ3eDlFMzZQYXRtQjA0WENmRWszeGNIREpCemJpNVlYWWt0WUVmRWpTeTB4U0dqV0gxckl6OA?oc=5",
      "domain": "news24.com"
     },
     {
-     "title": "Fuel surge pushes core inflation to eight-year high",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnFoNjdhcGV2R0htbUpwd0w1NnhzUk1jWWJ6Qk5OckFocHVmeEVnT2xySXh3Mllkek9zZG5RV1RQRUxqR29NeGlRcFd1WWZoWEV3dUFxdk9fQk5lZmp4VnBrMEJ0NzNSOVlmRFhRMDJhTkNtTmdsRWxzSTM3NnhWeUN5SFpKb0ZVTjVla3ZOSURfMWFXVndORGp3M1g1Rms?oc=5",
+     "title": "Statement by Japan’s Foreign Minister Motegi",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEgwLTE3YnRVby1peWFXd3JoZkVZWVFNUURfR21HOWx4aEJmUFBDRDEyUEZTY29Mc2tHSFBsUXR0Y19NaFYtV1lYNG56cjJudVdwZUllcmppcGo5eHVWU1FKU1VFTlM0YkNoc1NjZWtNZW0tWDk2Uk1KczdIV3huRmdCTkNLQ3pXX1E?oc=5",
      "domain": "nation.africa"
     },
     {
-     "title": "Global chaos puts Glencore on track for one of its best years ever",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWtXNXRNZ3plZ191TVlCNHR1cm9BTm0wR05SYUZqZWJWYjF2WV9QN0VYRU1GczV6MGJWa3I3YV82T1l3SmlHaTIwcllNVGcyMTZJSm1CUTNCVDdld3dvYmd2OWYxRXlUNVJLN3NJd1Y2ZW12TWlMbUduc2Fod0RQSTNob19tTXdwdUQ3eDlFMzZQYXRtQjA0WENmRWszeGNIREpCemJpNVlYWWt0WUVmRWpTeTB4U0dqV0gxckl6OA?oc=5",
+     "title": "Zelensky says Russia ‘now at its weakest on the battlefield in years’",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPXzAycFVISXFrSHU0Tjd0Mmh2b3BXcDB4dDJ2V20wS2lDNjRNay1KeW96TVBxQ0xkcGtrWUJ0SUQ1VWZVM3Y5YjAzSDlkRkx5VWxidzJjTW03NHM1UldoWjhwWUpuYlJMVy0tY19zcEF1dE5STU11dG1GM3dEOVA4Ri1iTFZ1U2lCd2Nmek5UQUUxQXlXWnp4SnhOeU5Ld2lLYjZ0dEFOcG1OZ0x2UWZR?oc=5",
      "domain": "news24.com"
     }
    ],
@@ -199,15 +199,21 @@
   },
   {
    "name": "Latin America",
-   "count": 0,
+   "count": 1,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Will the government shut down in December 2026? Dec. 11 deadline, Trump threats, and Congress talks",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSm9BQ3l5NVJ0QTV0em1TZUttX0FLZlpSbFdnTXZlQ1VJOUw0ZnNxekd6ajdZZFRHWGVwekhjSjhWUWp5aVRTUG9LcExHNUhEb3BaRkplSXBUZmFXSEpCQkJNMzF0aGZEb0RLQTdhZlRJbjVBdEdKYTJ2MEFXcVM1MEJRSS1KczlyaHZTRlcyallZMGJ1UXJLUE9QMnVGY3NqYzBNZ0RiQUFmM3BIc3FZVGRGbmstZzc0RUVfQ0dwUDFDNFZKaHlYZDQwWk5ILS1IejR0Yzh4cVREcEhqNFo1eEd30gHiAUFVX3lxTE9Kb0FDeXk1UnRBNXR6bVNlS21fQUtmWlJsV2dNdmVDVUk5TDRmc3F6R3pqN1lkVEdYZXB6SGNKOFZRanlpVFNQb0twTEc1SERvcFpGSmVJcFRmYVdISkJCQk0zMXRoZkRvREtBN2FmVEluNUF0R0phMnYwQVdxUzUwQlFJLUpzOXJodlNGVzJqWVkwYnVRcktQT1AydUZjc2pjME1nRGJBQWYzcEhzcVlUZEZuay1nNzRFRV9DR3BQMUM0VkpoeVhkNDBaTkgtLUh6NHRjOHhxVERwSGo0WjV4R3c?oc=5",
+     "domain": "clarin.com"
+    }
+   ],
    "error": false
   }
  ],
  "framing": {
-  "text": "US and Middle Eastern coverage emphasises Iran's military and political tensions with America, including nuclear diplomacy and potential Israeli-Iranian conflict. European and Russian outlets focus on specific military incidents, with Russia highlighting Iran's diplomatic approach. Indian coverage stresses Iran's negotiating positions and regional disputes. UK coverage shows minimal Iran-specific reporting, instead foregrounding US domestic politics and Ukraine. Africa and Latin America have negligible coverage of this story.",
+  "text": "UK, US, and Europe coverage centres on Trump's threats to cut Ukraine aid and reduce troop presence during a potential US government shutdown, alongside Zelenskyy's calls for continued Western support. Russia emphasises military operations against Ukrainian infrastructure. China has minimal coverage. India, Middle East, and Africa show sparse reporting on Ukraine itself, with India and Africa featuring unrelated stories like German far-right politics. Latin America has one article on US government shutdown procedures unrelated to Ukraine.",
   "model": "claude-haiku-4-5"
  }
 }
