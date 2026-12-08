@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-07T08:24:13Z",
+ "generated": "2026-12-08T02:09:58Z",
  "source": "Google News",
  "quakes": {
-  "us6000uei4": {
-   "headlines": [
-    {
-     "title": "Map: Strong Earthquake Shakes Southern Mexico",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJPYXEya3hwQWZCOWxYbGtqekg5dXdESUFRUHdIUHlabTFuYVY2UFFibC1pU3dsekE1bXFMRTkyek9uc2F0aEJocGkxOE9ETXYxNG5mQllsLTNFWTlrRXF4UzExdXVjZjJ0MkZNZjBHb2M2U0Nfb3Y3aTlXSk9NSGlRckhaVTJick44RA?oc=5",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Strong earthquake shakes southern Mexico; No deaths reported",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajE3alFxM18zT2V0QmJZNWpVXzNHLVNRY2hhaUlJTWstRlRiV1d4Uk1BaDVnWGhVZUd0YkRlcDVBZFZnLWFTTHAxTG8xSHJwQXhpNmFkUFltSjNpUWxKVDMyc3MxV3E4NnpIMlZZWjhyeHk3MEZsWkRDRkQ2R3F4ZmJQOW5fb3NVV1ZzQVNWalpYWmxydVE?oc=5",
-     "source": "WORLD News Group"
-    },
-    {
-     "title": "Magnitude 6.8 earthquake shakes southern Mexico; no tsunami threat for West Coast",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVM0OElTcWRjUmRoR2dITG5fTXNLV2ttUkhQNzRYSFpLejIxRGN1d0RYcl9PNkpEbWdQLXB5SWFqMTNCbUpfbU5LQ3lJbE1rX0RJS3RNcG83MEktaWNReVYtbzRXbmhqcXlGaVJ5Tjc2OTJxTWdVTjBmWjZVVkotT0VQWGdlM1JIQzgxR1F5RWRvWllLeV9acXR5QmhaR3Fi?oc=5",
-     "source": "KSBW"
-    },
-    {
-     "title": "Pemex Shut Down Refinery After 6.8M Earthquake",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYjNTaFlTcHNKbVR2RDZjVW1WOGVsN3M5ZHlJOUlJbEZHN1pWcFVvdWxCajExWnhLUFczMWY2TlpFOEFSNVpDRTdFN21OVnBOamJuNkdCN2NmRzlZaEhxVEJTaG9NSXBrZ1ZCbHByemJtanNMNWpDVzkxWHhjbHlTeWdwck9CUDZNc0JOZUFMdmZ3YUEzaXlLazN5YnV0OTF2UHI5Tw?oc=5",
-     "source": "Rigzone"
-    }
-   ]
-  },
   "us6000ufsm": {
    "headlines": [
     {
@@ -68,8 +44,8 @@
      "source": "Around Prague"
     },
     {
-     "title": "World Earthquake Report for Sunday, 6 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnZZTEhUUlZxMXBZaXR3S2FjMXUxRWl3Yk5ieUZSZ3BwWWFVaV9sRENma2dSWFFQa2t6QWhJU3ZNZFA2dUJHR2RkN1NXWlFOTjlnT2s1aUdPVDdHcTJTVmVsMmF0Q3Y0S20tbDJlckxob0RlMy01X0ZLN2xac1RZaWtYOV9lQ0NJa3FOTndfcmpuczFFTzlaZExTSlktOU4z?oc=5",
+     "title": "Very strong mag. 6.1 earthquake - Southern East Pacific Rise on Friday, Dec 4, 2026, at 09:49 pm (GMT -8) -",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajZjaE9YYmlEcHdTMVRWUElkeVNUM2dQb0RCNU5NZjdaVW8yWE9PdXlZZkZJV1J4MGY4c2I4RlJVMEp6aGxRTWRjaHdOR1Y5QklYVEJNSGo5MzhFdlg4SjV5SzhyVmd0N2l0Vi1OYWhwcm1PNG90cDEyalA1V1hILWs1LTBuYmNtdi1JSHAyN2M2QTRTdThhMUtycXBUX2oxeFlfa1BrTUE1UGRaLXc?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -134,13 +110,13 @@
   "us6000uf91": {
    "headlines": [
     {
-     "title": "M5.6 earthquake strikes near southeast of Easter Island",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkx5ZmpCcmN1MkI2UU52QXpmME9OaXREdXFSU2kxY0xTeVhvQ1ZHRGsyd0toNVU0eDk3b2RualVWODRTM1FCbVRFbm10eC1ldFdZTm9Ya2hfaHVucUVOWmFXd2ZXdUZkQjlqdFpBWWpDNmlzTGs0Q01nVzVhUS1iMU8wYmQzR2VKOTNNV3NrTEVFTkRFZjhKUUxuOWpxN1E?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
      "title": "World Earthquake Report for Thursday, 3 December 2026",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFhpLUt4dW52UlFiWldYeDdYcWxjX0ZnaE5OMkJGZ2MwMGtTNmlBUjduU01ZN2JhRlIzZXZQNVByMnpTRm5nemcta1luS3NnTnhTUEZQQUh6RmNSeHpUYm1oY3NRSHdDSEV4MlNteW9VenJfQW9RVFVoRDM2R25RTmV2Q1FrT0RUVE5VSzdneEJZTnkwLVJmM3VXRTEyM2o0NXc?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "Very strong mag. 6.1 earthquake - Southern East Pacific Rise on Friday, Dec 4, 2026, at 09:49 pm (GMT -8) -",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajZjaE9YYmlEcHdTMVRWUElkeVNUM2dQb0RCNU5NZjdaVW8yWE9PdXlZZkZJV1J4MGY4c2I4RlJVMEp6aGxRTWRjaHdOR1Y5QklYVEJNSGo5MzhFdlg4SjV5SzhyVmd0N2l0Vi1OYWhwcm1PNG90cDEyalA1V1hILWs1LTBuYmNtdi1JSHAyN2M2QTRTdThhMUtycXBUX2oxeFlfa1BrTUE1UGRaLXc?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -154,21 +130,11 @@
      "title": "M5.4 earthquake strikes near Tosya, Turkey, Türkiye",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHRBNTMxamFxaDU5WTUyUzlTak1qNDY4ZVZaU0FRMmp3QlEyOVZ3RC1Fd2E5Szh4MC1MZ1dSTGYxR2ZRRWYwREc3WmN4blpZTVlzQTRqZno0cW4zNTdYXzRhU0xSTVRCUk1DT1JGeGZISjhSRDNKZ2RWdkYwZEpFRE5veWVBaVdFNTRhZ3F3?oc=5",
      "source": "cedarnews.net"
-    },
-    {
-     "title": "Minor mag. 1.0 earthquake - 25 km southwest of Cankiri, Cankiri, Turkey, on Friday, Dec 4, 2026, at 09:13 pm (Istanbul time)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWV3czA3dEdJSDhCMTlOYmdNS2Ytb3NQdE9Dd1BBem42X05SeTVMQWpoMWFRN19tVXVNclhXV2c0N0h3Y0tHRTNsUFF5NlJnTDhVS01EZkhTTmpNT2U4Rm55YVhWUGNtUWVvZzY2Wml3UTZ2Yi1NYWdXM1N5UGN1MXBLNmFlMDdkSVNRbHdOekhlYmpUc2VBUzNjZE5tZm4wWXZsTnhKb1k?oc=5",
-     "source": "Volcano Discovery"
     }
    ]
   },
   "us6000uf62": {
    "headlines": [
-    {
-     "title": "Strong mag. 5.2 earthquake - Maluku Sea, 101 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Wednesday, Dec 2, 2026, at 03:59 pm (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1aMmZQX2NRbVhmUlc0c0JXRXJ6NXBnRDVOM3lpNTZ4X2l5dzdwYjVuLTR3dGd4ZGRVZ0RiWHYwRFQ4dXkxcU52d0Z1NWNrVk9OQ0phbjJDUHF6X3BWMmVpVllTUDd3UWZ5OUFlUmdvOTlxM2g5S2RXd0xNanZ6MWFKeGRxYlJWWm1OaVo0aFRLUkNDSGtZTkthTHlfMzBUMklIWVpIN2tkM2hOR1JZVnlVWG0xV04zTUgxd2JB?oc=5",
-     "source": "Volcano Discovery"
-    },
     {
      "title": "Strong mag. 5.4 earthquake - Maluku Sea, 90 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Wednesday, Dec 2, 2026, at 08:07 pm (GMT +0)",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmEwRHY0RDBDcUJ4OTNVRGpFdVVHOW0tR0pCdDZxdjlYSHJPQTZKYnlpRkNKUWxGME1HVl9pR1NkcjdzN1p5RXJJcEhHaUx3UXhrYXNrOHZKQldwTEFndEF1YnFfbGQwQktjcERRajc0TDlXOVdCeTJKbFlUaXBoTURjODkxQ2tZalJ6UW9wOU1WY01yU3ptOEw0ZkEzSUtLUmVZY2MwMGU5TEwyVjUzc3NzTHkxQQ?oc=5",
@@ -189,13 +155,13 @@
      "source": "Volcano Discovery"
     },
     {
-     "title": "Strong mag. 5.3 earthquake - Coral Sea, 144 km west of New Jersey Island, Solomon Islands, on Friday, Dec 4, 2026, at 11:47 pm (GMT +11)",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVUxMZ2J0LVN3NTlLXzdWdS1pWWkxbmhCb1BmZnV3QS1Jb2I4a0lscThSaFd5aG0yZk5WbEtoN0VVOElXQ3VEcEVPOHFUbU8wbW9rWkJzdDdUelRTcTJhbjNlTHVIRG1mbElwLXdXT0JKcjl2RmQ5QzNHTTdzQ0M2eGppZWZEVHBCNU12TWxlSm5QVWtGODQwamF0bmMzWGFXQ1ppMnVHOXhxby1yMmFYbkctQTF5UU55YmRBdXlFRi15c3NZNXJxSXE2NzE?oc=5",
+     "title": "World Earthquake Report for Friday, 4 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUJHaGEwc1hod3BucGVwM2d6T3JFMEtvUGNCZUE3d0ZzOXBFVnRvU2g3d2w5aVZRSmhYSF9nRm1EQjVNYjBzRmI5aEJ4RVlMdWxCTk54MDB6Q0JybTdhYjA1SFd4LXhXdUEyRlp5Sm9Na3U2OTRpNkZuWnVvTWRaMzk4SG9YMWdpMmM5VjBRQlJwRjc3dnlSMFNLbXdxSkFDa0E?oc=5",
      "source": "Volcano Discovery"
     },
     {
-     "title": "World Earthquake Report for Saturday, 5 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xaTG1vM1hJSkl1bmlfWjd5ZGktYXNMT3EzT3hDNW1EemdEVnN6UndBWi1hQUFhaE16UWhjNURiT2tkNFc0YW1kUzlmN2F1a0p1Y042MXdCemlMQzlSV0FSMWN3NXNGTTdsMTZjamR5ZDZTVmxPUEpDdDlTdXF2aWxXdDMxZ3ptZ3V0VVFYbVFqSGhhNHBqMkVXM1ZIdUZk?oc=5",
+     "title": "Moderate mag. 4.9 earthquake - Coral Sea, 121 km southwest of Tegua Island, Torba Province, Vanuatu, on Monday, Dec 7, 2026, at 10:08 pm (GMT +11)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3kxc3RRai14c1YxUjNKT1JmQjdSSEZiMUxEel9TNjZXNFRQUHQwOC1RUnZ6WEVXcUdLYXc4UjlETmk3S0ZGc285VlhkUmFYenhrOHpEVm9oTTUwLV9DYWd1Mi1uN0RUX2Vnbm1mR2RmZmtidnh5Z1lYTk0xWS1kTzRqaTloVUg3Zi00ZzVnN05KSDE2QXJWS0c4eVFMRnhGX3VwVDZqLWpDdXRtenF4dUN4OXBYRWdHTnVQWl9n?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -230,24 +196,10 @@
      "title": "Earthquakes in or Near Isangel, Tafea Province, Vanuatu, This Month: List, Stats, & Map",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbndGQTVWbTR3VGVGMGJkQzNiaVRjZmtWUW5aZGR4eFRhMm11eUJWNHYxLXh0R0sxNVdkOVlXVUdGZ1dQaHVlWGZOM0x5cXJ1T2t5cEZoNTYyOUlBNjl6bi1PWkg4a1ZwalI2VUhNclNzSUFUYnJFZTRXUS1rSk45SEh3M2N3MTh4RV8ySkNMa2Q0dVdxNE1HREF5UEwxVVJqdmpTeTFHV2lldnJFMy10MU8yMkVmbFdnV0MzWVRQckpKWWhfbDhSR21pNUhsOWtROWpPNHU4a0d2QkdEZnQxaG8ybDBSWHN3?oc=5",
      "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us6000uehk": {
-   "headlines": [
-    {
-     "title": "Scientists Explain Recent Earthquake Surge Across Pacific Region",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcG5OOXFocXByM0ZET095UkFXWFRhVzVaUF8xQUtBZl83cXZldVNncEJpLV9TOENJUzFmYlpLNzd0SE5TS0RxNVIxMUxUUExkX1NOeXVWOW9tXzZualN5b29qeWNib2hwdEN5ZTVwZUJQVTBkTlQ2dFF6dw?oc=5",
-     "source": "Demokratis.co.id"
     },
     {
-     "title": "World Earthquake Report for Sunday, 29 November 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlp5MnNHU0taY2sxZ2xsZ0R6engtTVBXbHBsc1prZ0plNHA4UzBEQzdzamcyZlNfa3VqejdEdjVWR05acmlrbTJWRXNkNGxjX1FrTEpiZW15MHo4cjVta3ZJZDBtbjl0VzlpMndfa1E1a1dZMElIZkpkQTYySmthUE1aZFRCLU9MYlR0dzJOUTV2dWRjbmtQMUNIT3RKNDlxRnQ0?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Monday, 30 November 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGpySDYxSmRzOEFRRGJtWWFsZkUweE13SVhzYWthWkZkOXZfdi1iTkJCQURXQTlWZlg3al9PNUpVWlh6S0VuRG4xQjhPbXhJR1lqdXBjWGx3X3lsbEc0VmxJSXpmdEM2dHo3Z1FHeFJJaDdOTTI3NlRXdUpNUEczYTBqWFNiZllKSXhZT3Q5cDhycEo2dWVvOWxPNlNZSzlLT1VV?oc=5",
+     "title": "Strong mag. 5.2 earthquake - South Pacific Ocean, 239 km east of Mare Island, Loyalty Islands, New Caledonia, on Sunday, Dec 6, 2026, at 11:47 pm (GMT +11)",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTdTLWtzQVprU0NPY3hXdlRRQ2lHNW5SRHVwTzNKVzRxeFBCNHlZRzRBY3lmdW5JVnlFcmF4X2xPcGJXbDFwQWlEeWFxel92dG5OalhUZVdaZEVsM0VQamtfeHh1Y1k5TnBWSnNCbFY0alo1UzV2bFFma1dTRDZ6elpwSFlSN0JCOW5pSzVIbmstcWxEZU9FUGxyZ1RLLWxuUkVEaW5mV1lOaUNMejJRaHdIRmlISTVUZHpHS0hTdVV1bDQ?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -270,8 +222,36 @@
      "source": "Volcano Discovery"
     },
     {
-     "title": "Possible Earthquake Reported Minutes ago in North Sulawesi, Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQVJYSFZ2UV9Gb3ZIV1k5MmdDYy05SFlRbDg3dnI2a3RTTjVtcjZUWlBEY3RqX05zbnpkSm1SZEtNV0dYZ3NteDlMRTZvZWhuTkNNT1FkV3Q1Y0NhNHhrS2V6LWs5dHk1a3l4YVoxbHJQSkdSdXV0Z2h4TWZVOFFZRzRveElKbkNHaGQ2TWd1ZG9iXzIyd1ZKV09yTmJsUWVsU2lZbDBiS1BENUhUSHZGVGRzYW91eVI2S2xqUkpfNmdaR1I4NkJHRjdR?oc=5",
+     "title": "Significant 5.4 Quake Strikes Near Kupang, Kota Kupang, East Nusa Tenggara, Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEpoRmJ4VlBQNi1TOXZhcHJ5djJFbFVFQ3M3elRMZGI4ZjJlaHM0NDMxYU5lY1YyWXpaWU5TWTBCLXJQZGdjWXM2TGZRWGpiZzVncXdCMmxHbnhhX2U3SGVnQ3hxTFluTTJwQjl3V1RkYS05SS1HcUwyVXdHRjVjbDBZQS1CM3JuSHRGZHl4LTRCemdEbmRfaVBaTGptMko5NnhuSHdtblhnUjJDLVpNdklyWWh6ZTQyQ1NxX3RhUUJ4M2xpazkwc1ZCdnZIV2pCa1IwWk81RkZlRm8?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us6000ug3n": {
+   "headlines": [
+    {
+     "title": "M5.2 earthquake strikes near Tadine, New Caledonia",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXpMbzFodmdZWm1tU3FrcmFpc2dndjB3bVI4YWw3aWt5LUhnTl9oWkdXOTdmX0xhcWVUWHpmNnBGVE0ydmtadnl5RFVtNmRoLWtZRXprS2lsVkxxWG5lOFJON0ItXzUtYlZfZERCNndfcEVoZFV4MmkxMmc4MkVybkhJLWZTWUNjTEpNRnZFX3RPRXVf?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "Strong mag. 5.2 earthquake - South Pacific Ocean, 239 km east of Mare Island, Loyalty Islands, New Caledonia, on Sunday, Dec 6, 2026, at 11:47 pm (GMT +11)",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTdTLWtzQVprU0NPY3hXdlRRQ2lHNW5SRHVwTzNKVzRxeFBCNHlZRzRBY3lmdW5JVnlFcmF4X2xPcGJXbDFwQWlEeWFxel92dG5OalhUZVdaZEVsM0VQamtfeHh1Y1k5TnBWSnNCbFY0alo1UzV2bFFma1dTRDZ6elpwSFlSN0JCOW5pSzVIbmstcWxEZU9FUGxyZ1RLLWxuUkVEaW5mV1lOaUNMejJRaHdIRmlISTVUZHpHS0hTdVV1bDQ?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us6000uf3p": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.4 earthquake - Maluku Sea, 90 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Wednesday, Dec 2, 2026, at 08:07 pm (GMT +0)",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmEwRHY0RDBDcUJ4OTNVRGpFdVVHOW0tR0pCdDZxdjlYSHJPQTZKYnlpRkNKUWxGME1HVl9pR1NkcjdzN1p5RXJJcEhHaUx3UXhrYXNrOHZKQldwTEFndEF1YnFfbGQwQktjcERRajc0TDlXOVdCeTJKbFlUaXBoTURjODkxQ2tZalJ6UW9wOU1WY01yU3ptOEw0ZkEzSUtLUmVZY2MwMGU5TEwyVjUzc3NzTHkxQQ?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "Largest earthquakes in or near Pulau Manomadehe, North Maluku, Indonesia, on record since 1900",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVRGUkdMRE5rMzJENURJeXM0Si1tVTd4bFhWTzcxM3ZVT3pwclRtYTNRUkdkN1BOSVlhS3RLcHZHQ2FTNXFvNDdnQmdpNnJaMmV4QnRFUlZsVGJaWk9yVWRXeGhkX2dwNWg0LWtJZ2UyOW9rZi12dG9BSGRRdGN1YkxpeXltcUN2QkRIU2xjSDlUQ1R1aGpxUGxNaVNyUQ?oc=5",
      "source": "Volcano Discovery"
     }
    ]
