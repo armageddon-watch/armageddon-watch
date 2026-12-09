@@ -1,219 +1,102 @@
 {
- "generated": "2026-12-08T18:34:56Z",
+ "generated": "2026-12-09T11:33:29Z",
  "window": "last 24 hours",
  "source": "Google News",
- "topic": "War and conflict",
- "focus": "Ukraine",
+ "topic": "Food crisis",
+ "focus": "Somalia",
  "regions": [
   {
    "name": "UK",
-   "count": 100,
-   "capped": true,
+   "count": 1,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
+     "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUdNQTBiSlZ0NVNOamdtczZzU2d1SWJldzMtRXNtTURFVWkzallZMm1lMnRIT0U1Y3NRVFBJX1lqTmxkZ0hVVWVxUE1mTWtTdmtBU1A0dzlPeDJiZHJud1dubHUwWm53NzA0TFlPMmktd2paZFMzdldXamhKQTczZnJwTEFUWE0xaVY2WllaZnlTQ0ZaNGhFX1BXRDBRTmtoMTJPaTVhSFNJcXNUT0dmTTNwNjNoaU9sc3c5RHpmOUlUMmNuLVFscmF6eTlDSG8?oc=5",
      "domain": "theguardian.com"
-    },
-    {
-     "title": "'Athletes should compete even if their country is at war'",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aM2oyREpOQnEtc3ZWZ2hpanJaazNZcWlidWUyZ1pkQ3dlSFJETFQ3WmZmbHhGZ1Z3Ukl0WU9IZi1ndlNnWGlWN2loSjBzeDRrQXN6Vm81eGZsLXNHNkFKMzVPd1R2RXY0NTlR?oc=5",
-     "domain": "bbc.co.uk"
-    },
-    {
-     "title": "US ambassador replaced by Peter Mandelson breaks silence",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcjRVdklEcFAwdmRONy11UHR6dDlMWXNuR1JTcFFNT1NoWmlrRDJWTGRWaTkxVndtS0QxZEJWNUl2U1dEZWtBVWEzamhiR0lLcFVLR2liekc0NXF5eWpLeGV6em4tSEoza3VwdW1zcWlNQ1RJSGdXcmdkME5BN2RycEtDVkpVcGdDcmRoR3N3eE9hWW5CbEUwaWRCSnJSYXlfcUdqNDZuYW00S0k?oc=5",
-     "domain": "news.sky.com"
     }
    ],
    "error": false
   },
   {
    "name": "US",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-     "domain": "apnews.com"
-    },
-    {
-     "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLU5FYklXWlQ0VXdZcUxSc0ZtV2J0OTZGazBTekViOUQ2QkFqVmN1dEpramx1UUFoelBjb21RaldwXzBTQko3VDNHYmNRdGhibzUzRUMtOUxxTGhaTUJhRU85blBpMGNwZG5QZnZWV1BQNkIweU8wUWdkSV9TaDN3YmM3YVJ5NFBxV0NRbmNtRjFkR1ZyUEFMZ0Iwa0pTU1lpeEtHRHJzOWl2dXpzVVNvZDRyVENOOEpNVy1qUzg2SE5VYU9BV2pz0gHMAUFVX3lxTE5IZU5qSWoxb0Njd3dHS2tQcFE5QkJrc3FEWTNsdzA0UHBybjlDeVRfb0c4Vl85TXNjdTVjWktfeDVNYWQzMEdxbFpxMWNnTDFtVkdzLTdhVGxCZmEtLXE2TjI4WTVyM00xWG52WHh4ajNOZ0p0MEdlMFNhYjdTQkFiVVFGZlg3eFdRODFsOGZGTU1mbFZmZUQxUUFjd3BSeUhyYzBfNk9BUkhzRzZJdk1FU054TGtmZDVTLTF0bE5KYlZPS2ttbnRZQU43Vw?oc=5",
-     "domain": "foxnews.com"
-    },
-    {
-     "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1hrUm9QZjFCUHMxRjNCUkpfanY1SWlrZjRyNDloc2Z4VDRQUGhUNjUtN1pnbE8xa19MMUxRX214TWpzUWJqQUdfMjR6Y1lWanZiMkFKaVc5NDJmdXJoWGVLMzR4cGRPYnpKTEx4eXVjeWRLRWR4RnpqMnVuenpHZXNHaEpnVXFDR1Qyc3ZyTEMwd1U?oc=5",
-     "domain": "nytimes.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Europe",
-   "count": 100,
-   "capped": true,
+   "count": 2,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpuRWRFWkZ0dHhlSTdPV244ZXRPblpLMGJLUkk1eG93R1p3SnZxdDF0SFg3RklnMVZWaVowd3NXWnAxYnczX1dqSzFsZzJYZFBtUy15MHdJeThEcFNtR3FjWG5pS0VkcjA0NVNaXzBJM3FXamxvc2dxSnNheDg2TXNIbkJmbVFKdFVZUmVTLVFnNThsY09qRmt3d3dpZw?oc=5",
+     "title": "Yemen counterterror camp hit by twin bombing",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWQzZmoxZU0tRzhUejk4N0YtUGUzYWJpcWdSekNLR2R3SnhidmM5R2xCcVdtRHd5eExpN0NmR2hJdnM4UGxYYm5pNzhxcC00Q3dFVXNDdmhSeGZyTDhmSUlOSlZSQ2FoNXl4dDllMmNUb0p3ek14NkE0UmpfbWloM2Y5dWhLMTlWZjBRWHUzdFplS0c0bmhVctIBmAFBVV95cUxNQ1R2LXBXZzUwQWFLc3JYRHAyUXk1a1pIU1ZVVGxqZjJzMUZTbGNXd0Z2Y3BZZlFVRzhSOG5VdUpvSlVrZ1ZXM2VTaXd6UldOZzNZZTNfbTQ0X3g0TGlmWmV5Y3BVRHY3eDExUkEteWJtaWc3LXczNnBmU3V5VWFMX0ZJc0xfV1FzQVQzT3kxMXRKVkZwMGc1SQ?oc=5",
      "domain": "dw.com"
     },
     {
-     "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU51N2FXdko2T1UxN2E1MHY2amluRUU5ZU4ydUI0MkFMNWVlUG9hRkN5SS1mOWd0VGlPb1R6VWM2WHlYZnhyZ1YzZGdOMHRQS0tNNVYwS092NUp5c1VIM2lYWGFtbTUtd2gyOVp4WFI4TGFxVEF3bTZVOThsd1RJaE5UenJRMHRCajEwa0NCQ2FiMWdVOWJaa2IyMVU1cjhUMHBhVQ?oc=5",
-     "domain": "euronews.com"
-    },
-    {
-     "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1JuWmpmRFgtVV9reHBHdXFxVkhoNEFiQkFSU2l4cGk1Nmx5REd0cXZXTy0xMC1TbFZrR3lSMTNhZllRZnB2dFA0bjQ5aURGMk5BVDFVXzFmOXJKMndtbnQ0UVBZUE5wYllXOVpIMlBsWVRHRVN5WXF0bGxLTzBSTlNrUVFvOWZj?oc=5",
-     "domain": "france24.com"
+     "title": "World commemorates victims of communism",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50RXJFYnhFaFJzTlB2LW5CQm81bUpZVldPZzRwTjNOM1NGeXJ2dGFIX1N2d1lCOE9DY09QMjN4Q05aakVXUFJpVlZ1blpUN1FXRmNadnpEa1UyRWRGb2RBWTJoNjRWYmJUMG5NLW9nanNZVWYxOUxVVXdtazU?oc=5",
+     "domain": "dw.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 65,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Trump threatens Ukraine aid cutoff as US shutdown looms",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PZFJpTFJPNXNOYXl0LU05bDZpandmVXljTTFyN1p6cWM0VVViLTNQcGh6emFVanhiTmxnSVp0SzRJN0RBeDBMRTRwbENadmIySm90OVFNZmpJN0FRcmN3QTBBT0PSAXRBVV95cUxNVDV3RDcxSTd1Snh6cVhOSHBhYkRlZ0JGM2ROSHo3TTZyMFVJbDM4c243QXh1YnE4VGZQOXpsdFNpaDRDZDRWa2hxV1Z3d2ZjenpSWUFROW5ERGFKSENacVAxeTlYdnZwdlZTOE1ZN0xyYXA4Wg?oc=5",
-     "domain": "rt.com"
-    },
-    {
-     "title": "Russian forces pound Ukrainian army’s transport, energy infrastructure over past day",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZTnNkWnQzTDdUSUxvSUw2bTVDSS1mSVlnTVZsRldUQUwtOUdxbkhpdVlMRVp0Z3NXc1ZfNEpIT0ZjbjFWWXViS9IBTkFVX3lxTFAyQTlTWnMycFZGMDNYZWxkZ2o1azNzTEpfQ2ZWTE9USjY2Q2NyN01FUWRIeUViZ055U21SajNGMzJhNi13VXFrY3QybDlSUQ?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "What we know about Russian overnight drone strikes on Ukrainian industrial sites",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83enExNG9wc2pwYWw4M21nQmdTcHVrQkpDdE05Sjg1cDRSZVp0NUozSkE1MU1tNnhpU1M1UVVRU2FWWjVSOHk00gFMQVVfeXFMTkNmUWo0cGJKeGZ4eTR5aVlxd19FS0tteF84MDJ2OERDS0JkY3FhampNMnhBSnFXX0VZZUxqT0dyX3B5STM5Q0JmSHFhRQ?oc=5",
-     "domain": "tass.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "China",
-   "count": 14,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Trump threatens troop withdrawals, halt to Ukraine aid if gov't shuts down",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnBKMnJhOWRHRGswVmdYamczeHhLN2Mxa3pqQzZqLTNZWk83NTJjZ2FkQnNGV2FBU2V1a3E0WHJsRm53UGJOSGhTbzRCYzJ6UEtwdkY5NDlVQ1lxTGloR0JRbHFvSnBUZmNQRlhMT3FmSHZoWlNzRG16TGptZGtta211VUJZTkZfNUhlb3pwclZoWjYweFBha2VWSkNOM1lPQTFFRnk0S3NBd3Jwd1FOU3RJMGl4THJPYjEyaQ?oc=5",
-     "domain": "news.cgtn.com"
-    },
-    {
-     "title": "Carol Mang: Latest Articles, Analysis and Profile",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4cnFVVFkzY1BsZUxCUnhOcXlGRVV1NlAxMzlvQ0VTUXg0d0tIUmdSRjJSc1RMT25BT0JXZXJTVWw3ZFpDZmZlSWxEZktDR1VuWmlld2tPVms?oc=5",
-     "domain": "scmp.com"
-    },
-    {
-     "title": "Urgent: Hegseth prepares Ukraine aid halt in event of gov't shutdown -- WSJ",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qR2tobEc0ZXJ4YUxFOG5NVkJ3VjZLOTJsS0ZMZXExd1hKbGxJM2dLVl9QRzJnc1ZoV2RZUkdrYUdsdmstQWhzXy1keUpycWVFd3ZCdWtabEhKSHpXYjZsaVJ4cElKdHZrZHdZbF9VZFZDU0pnM3M0a3ZreVY?oc=5",
-     "domain": "english.news.cn"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
-     "domain": "aljazeera.com"
-    },
-    {
-     "title": "Over 100 states sign declaration to uphold rules of war amid rising global violations",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnpPYkNsdWJvX3J1M3dabEdDQUxzbGRrc1MtMXRlTXpwRWNieEFtemI2TjlPU0ZwMnRicDdJNWpQd09TR3FfZ0dEVmJwdTZudEp1bFNsRHJZeXk5OXlrZkYxRXg2SXVyby0tb2d0RjduOVIwLUdERHF1X3VfcEt6cndGY0lndVNzc1dxN3VTMi1VR3hVQ2hhZjB2V0RqOG5FLUpLUWpUbFhrTDVKWTA2UmRqOW1aZEHSAbwBQVVfeXFMUFZuUlNTVzRDMG5ZWC1IcVhhNFRfUGNXbGJTOXRFMTFvTFZISlNlWTBYWmp3UWVVLUlWMUJCNU5obGlYaXB4ejA1cEZTa0Y3a0lSMU1SVDc4SHdyYmpGTmdUR0FKQmtkR2Fpc3NYazdka2FWVmxkMFJWQmliUHNieDBMWTJBaXdhQjI1OS0yNHBaNzhET3pyS2xmTkRkTFk2ME91QXVEY25RVVVPVm1oZGNVV0t3UTJueERKOGQ?oc=5",
-     "domain": "timesofisrael.com"
-    },
-    {
-     "title": "Trump threatens troop, Ukraine cuts if US govt shuts",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd05MaUdrM0I2YXg5RS1hemFPbWhIMUxSZUM3YW1SUDc3OXREdktOLWx3ZDFocnBkUDdEam50NTA4ZWlkZkhzUE9hcm1IOUtvQkExVm1abzZTNWZkenJwTzRuNTZ4MGtOZS1mWk9UTHgzaHByYTIxcnBjY3JMVTMyWl9CUkFXaHpQekpiTmZjeEg0em9QM1RPR3pRRTc1ZlVaaUpycUdR0gGrAUFVX3lxTE5pbndEWG5lTW5ndHhzZW10UFlYODYyY1Z3eHIycHdEWFpONGdOZ1p4MGxwY0JLcm1mSFE2RC1meEdST3JfNzJrekNocFlsOFlJQVdBWVhHWU12N3RyaVVkNF9kUHJtQ2hVc3hvNUFVYmdndzlEbjhhaVVFZGJ6MV9NdW5SMmRpRUVnUDJrZFJYTDdCZW1fckRXU3l4NmtDeTBNcHZoUTRQeHJyTQ?oc=5",
-     "domain": "english.alarabiya.net"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "India",
-   "count": 100,
-   "capped": true,
+   "count": 0,
+   "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "‘No oil, no money’: Trump says US no longer needs to deal with Iran, leaves military action unclear",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNXR0eEZvSWhqMFBubE5CVzEyTDd4LUhyWUhXWV9QczVHUzlsblFUTTNYblg4SFczd0Y2Z092RkdONGdMLUw0bzMyZ2NCbDVBa1BZQXlvdWdfR0xtaGJPR1p2aDk1VTNlTElza3p4c3ZyS1FQNk1icUcwSG00dmprVzNQcElFRVIzOGpwa1VLeDJWc1MyYUFwWTF2M3l3aGhaV04xQ1V6SzR6S0dFVHBpaEl3cEUwWnl1ZmJXdXk0aFpIa1hSb201dVRTR3hKaDBWTklrQndsLVNaUV9QQVlEaFNMaEg0M01JT1BxZnNFaFZmRnhjeWRKbNIB_gFBVV95cUxQMXpxd1VNMWwxUlZpc1Rza1RRcVpkOHdwaUpEdGljdEJiWDdXUkNPUkJpblRXODBVR3JGRG5JZFE0WnNUZ0l1dTlNdHNwaWdkZjV5eHlRamFzSVd4OHh6dlhFaW91Um1jQ1RLbklSSzVrcDJUejNEYlRfUHJSUUZJcnZoeVNPU3Etd1NrXzh1X0c4VTNDbEluTWtvcGtYMlZtdGN5eHNuaWNMTGtoM3VlNWdwQ3ZsaUlHa245WWlGSXRMejdQQTNvM3VDMUtIcHlnRVcxQVpiX0swbVRVV0JFVGdCOW1YVHMzQkRRNXNiVk1UVTgxbzdPUENXX0dMZw?oc=5",
-     "domain": "timesofindia.indiatimes.com"
-    },
-    {
-     "title": "German State Elects Far-Right Premier For 1st Time Since World War II",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0J0Q0lpazFRaVBjaUJFcTQ4dGtnSnQwbTF0Nlp2U1FCQUhxTTgzSDEyZW5mSE11U2ZYMnQwaDFUNXNWa1JRSWZHd0lTdVctbTRyS0d1R2E4cXF0Zl9pUTZPYzVxMURTZ3JRd05YUl9LUEtrelR5NWVKVU9Uak9mME5KUndPY1RIdkt2ZlJOeUlIckduaGJNQWZLY3o2QmxzUm9lRlRmbU4tMzRvZ0xv0gG3AUFVX3lxTFBJbGpNYzdEQnBnTjJTdWpCV25YVmNkZVlWLWw0NTZNX1lwRWdBcWo5UzdiNWF6bDB4ZEFsX3pna0l0ZEk3SHBLQUgzUHEwWmhDLVVmVWRKTWE3dTdBdWhrY3BnOWdSeldSaHVNVFF2aTlFdE96ZmxEcThTMTY1WXNiMEdUM1B1RENBckNidFVwaGJIb1AtVzBmbC04eEt3ZFFYclgzdk9mQ3hIbWU3TmlqNXUyWFItYw?oc=5",
-     "domain": "ndtv.com"
-    },
-    {
-     "title": "Far-right party will lead German State for first time since Nazi era",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGI1d3REQW0zd0tPajd1NHdrNm5CcmJmNzFCQkFXMEdfNDZoOVI2S0xCd25mUWU2OHNsbWp1eFpTZDk1cTVWZm1qMVpaYkM1RlVBdXBpQU1Id2laMHdqNmZ1ZDFyMWJuS3hVRTJYLUJsVnNJU0tZVUpGTkZWTXdmMDN2LVhhdi1LcXpOTm9qSkNsc0MyUzV5X0hTdVlINkpVUDl1S3huRlotVFJhbWVXclBHTklBMWp1dVEyQ1NDTUg0cDl6R3BEdV9tWXfSAdMBQVVfeXFMUDc3VlhsME93T0NQWFVfamFaMTdRZ0FrTGJmbjlxTFI4Z1daZlE5TjVyMkV0VXZOb0xOSWFYTDB3eFRjM0ZRejZfNWhKSVFyMjRYMXFJb0J4N1ppUGRSQVotOHdUVTdVellmRFJ5QmJxdDdJSG51QkR3NWU2MWJMazhRM1NVRTNpM1dIX2pkOTVIdVpPc2dBcDcyRGZkeV9TT1FLQWNwVzYtbVNSWGxYbGpqSklLQ0praGhVS0hma1NLNTY5aEZVX0F4S0lUQ09FSzB6OA?oc=5",
-     "domain": "thehindu.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Africa",
-   "count": 3,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Global chaos puts Glencore on track for one of its best years ever",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWtXNXRNZ3plZ191TVlCNHR1cm9BTm0wR05SYUZqZWJWYjF2WV9QN0VYRU1GczV6MGJWa3I3YV82T1l3SmlHaTIwcllNVGcyMTZJSm1CUTNCVDdld3dvYmd2OWYxRXlUNVJLN3NJd1Y2ZW12TWlMbUduc2Fod0RQSTNob19tTXdwdUQ3eDlFMzZQYXRtQjA0WENmRWszeGNIREpCemJpNVlYWWt0WUVmRWpTeTB4U0dqV0gxckl6OA?oc=5",
-     "domain": "news24.com"
-    },
-    {
-     "title": "Statement by Japan’s Foreign Minister Motegi",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEgwLTE3YnRVby1peWFXd3JoZkVZWVFNUURfR21HOWx4aEJmUFBDRDEyUEZTY29Mc2tHSFBsUXR0Y19NaFYtV1lYNG56cjJudVdwZUllcmppcGo5eHVWU1FKU1VFTlM0YkNoc1NjZWtNZW0tWDk2Uk1KczdIV3huRmdCTkNLQ3pXX1E?oc=5",
-     "domain": "nation.africa"
-    },
-    {
-     "title": "Zelensky says Russia ‘now at its weakest on the battlefield in years’",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPXzAycFVISXFrSHU0Tjd0Mmh2b3BXcDB4dDJ2V20wS2lDNjRNay1KeW96TVBxQ0xkcGtrWUJ0SUQ1VWZVM3Y5YjAzSDlkRkx5VWxidzJjTW03NHM1UldoWjhwWUpuYlJMVy0tY19zcEF1dE5STU11dG1GM3dEOVA4Ri1iTFZ1U2lCd2Nmek5UQUUxQXlXWnp4SnhOeU5Ld2lLYjZ0dEFOcG1OZ0x2UWZR?oc=5",
-     "domain": "news24.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
    "name": "Latin America",
-   "count": 1,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Will the government shut down in December 2026? Dec. 11 deadline, Trump threats, and Congress talks",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSm9BQ3l5NVJ0QTV0em1TZUttX0FLZlpSbFdnTXZlQ1VJOUw0ZnNxekd6ajdZZFRHWGVwekhjSjhWUWp5aVRTUG9LcExHNUhEb3BaRkplSXBUZmFXSEpCQkJNMzF0aGZEb0RLQTdhZlRJbjVBdEdKYTJ2MEFXcVM1MEJRSS1KczlyaHZTRlcyallZMGJ1UXJLUE9QMnVGY3NqYzBNZ0RiQUFmM3BIc3FZVGRGbmstZzc0RUVfQ0dwUDFDNFZKaHlYZDQwWk5ILS1IejR0Yzh4cVREcEhqNFo1eEd30gHiAUFVX3lxTE9Kb0FDeXk1UnRBNXR6bVNlS21fQUtmWlJsV2dNdmVDVUk5TDRmc3F6R3pqN1lkVEdYZXB6SGNKOFZRanlpVFNQb0twTEc1SERvcFpGSmVJcFRmYVdISkJCQk0zMXRoZkRvREtBN2FmVEluNUF0R0phMnYwQVdxUzUwQlFJLUpzOXJodlNGVzJqWVkwYnVRcktQT1AydUZjc2pjME1nRGJBQWYzcEhzcVlUZEZuay1nNzRFRV9DR3BQMUM0VkpoeVhkNDBaTkgtLUh6NHRjOHhxVERwSGo0WjV4R3c?oc=5",
-     "domain": "clarin.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   }
  ],
  "framing": {
-  "text": "UK, US, and Europe coverage centres on Trump's threats to cut Ukraine aid and reduce troop presence during a potential US government shutdown, alongside Zelenskyy's calls for continued Western support. Russia emphasises military operations against Ukrainian infrastructure. China has minimal coverage. India, Middle East, and Africa show sparse reporting on Ukraine itself, with India and Africa featuring unrelated stories like German far-right politics. Latin America has one article on US government shutdown procedures unrelated to Ukraine.",
-  "model": "claude-haiku-4-5"
+  "text": "Coverage of the Somalia food crisis is very thin. The only UK headline that touches on Somalia presents Sudan as at risk of becoming a failed state \"worse than Som",
+  "model": "claude-haiku-5-5"
  }
 }
