@@ -1,46 +1,77 @@
 {
- "generated": "2026-12-09T11:33:29Z",
+ "generated": "2026-12-10T03:10:29Z",
  "window": "last 24 hours",
  "source": "Google News",
- "topic": "Food crisis",
- "focus": "Somalia",
+ "topic": "War and conflict",
+ "focus": "Ukraine",
  "regions": [
   {
    "name": "UK",
-   "count": 1,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUdNQTBiSlZ0NVNOamdtczZzU2d1SWJldzMtRXNtTURFVWkzallZMm1lMnRIT0U1Y3NRVFBJX1lqTmxkZ0hVVWVxUE1mTWtTdmtBU1A0dzlPeDJiZHJud1dubHUwWm53NzA0TFlPMmktd2paZFMzdldXamhKQTczZnJwTEFUWE0xaVY2WllaZnlTQ0ZaNGhFX1BXRDBRTmtoMTJPaTVhSFNJcXNUT0dmTTNwNjNoaU9sc3c5RHpmOUlUMmNuLVFscmF6eTlDSG8?oc=5",
+     "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJ1VDQzOE85dGh3bGdVZW95akZMd1F2OGR5dzQtMUpoNktoMURLcTdMT05MYk54dENLV1RzUE5yVHlOcnlNaFBoSVhZMEtTbkhLOVpfelBrSk5wMmUxYjl5OXpkM2lUbXY1MTFQZkRTNlB0U0Z6VXBHVEVjVFdQTV9tRHl6d2xKSDBMNkdZcjliS2VHd0JkazBtcG1xang0?oc=5",
      "domain": "theguardian.com"
+    },
+    {
+     "title": "Who were the people killed in the bombing of this Ukraine village?",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6b1dWd2F0SEQ5ZjRlaVZfNDNUbW1CUEJPWFNEUUczc0VmcFdzcEJvOHRiSV9vMjg5UHNSVXdYaGE2SzNJeWxTcjk5dTladGJnTjlHLUlzRHZDbWc?oc=5",
+     "domain": "bbc.co.uk"
+    },
+    {
+     "title": "Rubio brands Zelenskyy 'ungrateful' for doubting US support",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT24wVEh5TVdlZlJMMVpjMXVVZFBNdkVmMmM5YWQtLWhqRVZoWFJ0WlkwYmJFejdBay1lSjVmckV6SEl3QTlSOEFMazlwdmZBMzVpeVZDMVhIZDBRbmQtc2ZHbG5MMFgxRGhMYjlXWVFjcGhNODRmQkhlX05RR0t2ZkFsNFdkV0xuRXZxU0dIYWlPVE4tSmdjZg?oc=5",
+     "domain": "news.sky.com"
     }
    ],
    "error": false
   },
   {
    "name": "US",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
+     "domain": "apnews.com"
+    },
+    {
+     "title": "Is World War III Closer Than We Think?",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM1hMdE8yVGxJdnNVTXlVeWlMVTF0ZVppLVF5S09MaHMzaHhiVGlBNFFvaFhUWkFFZWJmaU9RUkh4Uk5RcHI0dXhNa0FJNjR5OXRSaUN3NWVKaWswVHpGb3FmNkU3YTFjbjZBOEh4LVhaSEtpR2xLMFdFWC10elU?oc=5",
+     "domain": "nytimes.com"
+    },
+    {
+     "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzJodGhpV0pXSEhZNjYxN0JtenhVdHlfUFBfSm9PZzU3UkhpV1p5TnZaVk1xRGktSUZjRkgxa0wySGRDZ0otbWlMWno2OEdRT1BXeHlzN1d5a1NIazZlb2FWcFhHaTB1NXdaTzRKbFVoaU1JZXZMOFE2cUhqUm80R3E5VW5HWVRIdTMyNHBfNk1ub3g4ZllFWWtiR1c1NUMxZ0tVeUFOWHpEdHZlRkNXUTBHNFPSAboBQVVfeXFMUFJFVDdhVVhUaDZpVmNMZk9rNGFBNUotU2FfeWxZdUJ2N3V2dW80dXFuc19RbW9oMEkxamExQ09naUs0ZERSVlFheXVRUW9sTEJMdFdOdzRoTGFfREpFZkFCV28tVllDZHJ0RTByN2Y1bE80a2loMGpZTHl6VzJzdHFqNko3c2w3TFlNYlU0c3AxSXJnNVRIaUVTRlZYU2hMa0pzY0VIUE44UTZZYVVOVmN3bmRNRnd0QzhR?oc=5",
+     "domain": "foxnews.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "Europe",
-   "count": 2,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Yemen counterterror camp hit by twin bombing",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWQzZmoxZU0tRzhUejk4N0YtUGUzYWJpcWdSekNLR2R3SnhidmM5R2xCcVdtRHd5eExpN0NmR2hJdnM4UGxYYm5pNzhxcC00Q3dFVXNDdmhSeGZyTDhmSUlOSlZSQ2FoNXl4dDllMmNUb0p3ek14NkE0UmpfbWloM2Y5dWhLMTlWZjBRWHUzdFplS0c0bmhVctIBmAFBVV95cUxNQ1R2LXBXZzUwQWFLc3JYRHAyUXk1a1pIU1ZVVGxqZjJzMUZTbGNXd0Z2Y3BZZlFVRzhSOG5VdUpvSlVrZ1ZXM2VTaXd6UldOZzNZZTNfbTQ0X3g0TGlmWmV5Y3BVRHY3eDExUkEteWJtaWc3LXczNnBmU3V5VWFMX0ZJc0xfV1FzQVQzT3kxMXRKVkZwMGc1SQ?oc=5",
-     "domain": "dw.com"
+     "title": "Austria extends compulsory military service amid Russia-Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUJsckJQYnB3LXlwT2VzQ0pfdFF5dUVQM19rVE1fOU5ZbVk0a1BkX0tZdzgxUGxXSzBZYnZlLXJWNE9WQVNZekJXYktTNXlEbHRmUXROS05OYzllTHFzN25JZzg4R2FKWE8xclo2LTZWYWk5WDBaN3ZsSWdQX0dNSnlvTVVoN0txV0lydVQwbm9ueXhNNGdjMXg0TEdLaGxVTFFqV253?oc=5",
+     "domain": "euronews.com"
     },
     {
-     "title": "World commemorates victims of communism",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50RXJFYnhFaFJzTlB2LW5CQm81bUpZVldPZzRwTjNOM1NGeXJ2dGFIX1N2d1lCOE9DY09QMjN4Q05aakVXUFJpVlZ1blpUN1FXRmNadnpEa1UyRWRGb2RBWTJoNjRWYmJUMG5NLW9nanNZVWYxOUxVVXdtazU?oc=5",
+     "title": "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbE1QdUs0UTJNQTBmRGJ6b19GcWYzYnFUXzQyN0t1RGlOOVVWZVUzamw5R2l4cTlTSEpzZXpreXk0UTR0WTdOX19vQkdOZTZQTXJMUkwwaW9fcnllbGQ2NUVMQ044eUpmbDZKNm1QaDBaeDNOY29mMXlvOHlHenprbUpPbnBiRm9FTldfdk9iQV9FWElrekNza1V5VldLUjFGUVZXR0I1M0d5T0pzMVVLLTRFY3hBVDNILWtz?oc=5",
+     "domain": "france24.com"
+    },
+    {
+     "title": "AfD rule in Saxony-Anhalt: deportations, rainbow flag bans and a shrinking state",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd192cXo0UUh4VzFZMXFLdW9zUHg3UkpoWUlVYUVEZlJvWFVudWs4ZWdkeTRxcUppb09wcjR6MWZRZVp1RVNwbWtpdGdibmhjRVV5ZXhrM3pnQTFGYWw4U3pnTVNlNzdodTRldmowUERZMGROUlFmUFEtbl82SldPcmVTRXR4M2PSAYcBQVVfeXFMUDR4bGFrNU42cXFlUmNIUGpteTVXeGE5TUc1b2JEb2dRcDdMLVY3WUFHQVJwYWhtN3BFOV9uNzVGTHh3WUFSN0dmQXN4TU9ZaHlIWEl4QUxjVU1seVJBNWZQUkFPeDJkbzB4ZC12aUQ2UEJpTld5OFdESjVRZnhZSGxvSndXMkEw?oc=5",
      "domain": "dw.com"
     }
    ],
@@ -48,34 +79,98 @@
   },
   {
    "name": "Russia",
-   "count": 0,
+   "count": 80,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Leading Russian and German public figures issue joint peace appeal",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxUmVZMHBwamxUNjY4SUZMTUpoYmVaTFRNNzVOMUhuMEFYTGhEb016SzFSMkpEUjNtdTBUMXRISndsaGRKc2dVbHp1cVVhNS13a0taTFRaUU5DN2NESUhIU0owYXZaZktWMDY3RjRn0gF-QVVfeXFMTVVqZ2xIMTdsdGVQbmRsQ0U4eTEzNHVZR2ZlTW1Pb2FGeHdoYTljMFZ0bExxcU9VUXRKR3l6TXZwR3ROcVdVWjJRRzJnME8wN0dsQ0VQRnRIcVB2b24xSlc3dFRTdXBHRG5rUU9idnJiZ3pBQkcweUl6U0l3UFNn?oc=5",
+     "domain": "rt.com"
+    },
+    {
+     "title": "Russia’s advance toward Zaporozhye, Kiev’s illusion of success: General Staff’s report",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQZ1JqOXZBM21XV2FmSUlUMkl0UVF3MVR4YkpBckd3a3RLVExRcFh4MUlfeXJvenhuMkpTb1pYU0c3RW9raGxN0gFMQVVfeXFMTU5iUHA1d2pCSzJOc015ZmZSYjhPZi1zeklnZFJpQnNpWWYzNFVsQkx2eGRIT3FBcGh3ZnZVV3Bfb1ZZVFBFdXd0NHFSRg?oc=5",
+     "domain": "tass.com"
+    },
+    {
+     "title": "News",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hODBtUzN6Nmg5ckN4cHNBVHlhcEYxc1Z4ZkFUaGxpQVB6SUdDbjVFRUVyb2s0UXNzajBzbXJzbThxMkdtRHREeEZVOEdyRjV5?oc=5",
+     "domain": "rt.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "China",
-   "count": 0,
+   "count": 8,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Hong Kong Palace Museum postpones Russian art exhibition over transport woes",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTmJ3dVBUOXZydTVXU0FTdW1fRmJTNnIwR2U1V3pvOTN5OGo4WjY1SDRERlpLbVpONGNmNXhxcF9BenB4UVhoeWxCWkctZFgyLTVTaW5vbTI4WUtxTEdqX2xudVBZTFFRNWZvbkZTZHc5OG5aamdWTVFzNmFXV3lUQnRRc3NmZ3VDbC1iU2UxaFM5LWZXelZkQTlkQWs1UlZDZEF1SlIyZ081eW5mWFVJblJ0dlNZLWo2NjJjTEt1Mnl0dW0xb2pVUzBxZ2hlaUhkZVHSAdIBQVVfeXFMTXhDbWgxVHBwSkpUcF9rbnIwRW1XOHFIeHRvcXZGcDBQbWJWdHFXWTMzV2UzdFNLUnVJYTJOODZQRjhrMEt3YVdxWFlld0hpM1dGeEY4OC1iVWNGNHB0cDdYajlnX01zSGlxQi1TUWY0MVFtclBidDNLd1h0SjYwX0FiLWRQbllTWVNwbkx3c3hLc2FVTnBjQ19pb0ZtNzU0SF9XMUlzMXBYcnhDdHFGMjZwblAxbktwMDlYLUZ3UnhqdlNxcXd2YWs5TVlBWmoxMkxB?oc=5",
+     "domain": "scmp.com"
+    },
+    {
+     "title": "Russia gains ground in multiple fronts, strikes key Ukrainian facilities",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQelQ3emwtRmpra003djN3eVduOFdtNVNxNGVQZUxpQmpPUnktUXdtOC1weWtaSkh1dHJuMkpDeU9majRRTjg2Um13MmE1Wl94ODIzZFBEcm83Sk1fN2p3ZnF2Yk45bWJSWUZtUlI5azdhdVJtbUtUVGZRcWdFUHUtN2dXMFEtZw?oc=5",
+     "domain": "english.news.cn"
+    },
+    {
+     "title": "EU leaders aim to meet China’s Xi Jinping at G20 in Miami",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX21ZTXpnRTRGX2dYTE1vZ0xaOEVyUjNHN2xta1R5Z0llaFhFcWZlNk9kMmp2WmI4dWRkOG1TQTlTZWt4TmtqQmJyU0ZCX3ZaNFJEbkNHM2poR24xUkltOF9oZzVfT1NIMGdSaHJab0xxbG5xNU5WNkgtOGV5RElwcWJRdXNuQkR0dXNKZ09Ua1ZPNWQtMHpkUW8xWdIBmwFBVV95cUxPX21ZTXpnRTRGX2dYTE1vZ0xaOEVyUjNHN2xta1R5Z0llaFhFcWZlNk9kMmp2WmI4dWRkOG1TQTlTZWt4TmtqQmJyU0ZCX3ZaNFJEbkNHM2poR24xUkltOF9oZzVfT1NIMGdSaHJab0xxbG5xNU5WNkgtOGV5RElwcWJRdXNuQkR0dXNKZ09Ua1ZPNWQtMHpkUW8xWQ?oc=5",
+     "domain": "amp.scmp.com"
+    }
+   ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
+     "domain": "aljazeera.com"
+    },
+    {
+     "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk?oc=5",
+     "domain": "timesofisrael.com"
+    },
+    {
+     "title": "Russian strikes injure seven people in Ukraine’s Zaporizhzhia, official says",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk9aNDczb2tRQnFRMG1zY1BBR2RkZEY2TER3UEMtbi1zdnpDTEdMWjhZQXExZlZFU2hsTmxvMUY3Y2pzZVkyWWxoRFktZlRaWmg2Uk1LSWMxai1VZTlTeEpPT2t0N2RQTjZRWEtFUDl4b3pFNEF0UTZ6dnJhWTF2VEZBeTNlOVdfMXBEWlBRTVlLVVVLYy0zWGMzNExCM0J5YlF5ZGF2Z3R1M3FRR1BUT2t6R0VBekVHZ3JvNUwxdWFrdTRfc2c?oc=5",
+     "domain": "english.alarabiya.net"
+    }
+   ],
    "error": false
   },
   {
    "name": "India",
-   "count": 0,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "'US doesn't want Ukraine to win': Zelenskyy's blunt message as Trump threatens to halt aid",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbE9ZVWlmRzY3a3Y2dEg2ZUVmUEZBRDVFX3RXSGxVTXVjVUR0TGJEZ0c0NDA2ek1COTI3bXNad29OTWdYVVdHN2VfZ0xaMElCRmtGNndvUVlCQUcwZk5CRWJZS3NiTnJ5VmY0SGdlYzR6b0VQNFgzU1hxTGY2dE1uY0VMOWxZUFExMl9LQXpGRXlBVjdjendXR2JMOHBJRzlHSUlHR2FscGdTTlVIbFJ5RXlWYmt3dnlxUTZUaWxmZDlUTnRadlEtXzlINGRCM3ByRmQyUUVBZ01mbkM2ZTNMSU9CdVlISlE0czB0VlppajZ0UQ?oc=5",
+     "domain": "timesofindia.indiatimes.com"
+    },
+    {
+     "title": "Zelensky Reveals Why Trump Fears A Ukrainian Victory More Than A Russian One",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHBRUElSdHh0VUctd0Vva1RWUkJCMElaVzg0XzktYlFPVDNWRUhsUXlrSnBQOERkUF9tTG85SUxIWUlqYW9yQ0kwSUNsaGNLazRPbXVGbUdmcEFORGhMMVBESmVhS1B4aTE4RmpyZlFvejhsM1BVWEl2UEx2MnB4SkhpaGwyNEc3c2NldUJTMktGeDdLUUdoaldFZTZXZ2FJRWhPck9HSzNwMl9LLW52dmJUQS13TVR1RTh1V2pxRUtXaXJIVG5TRDJPX091TVHSAdcBQVVfeXFMTjZQRlRjUmlRcnlPd1M2M082ZG1OdTBTcE9hZFpPaXR5NHVvVzA1eDhiQmwwenFfWDF2WWhoeXhwMnFsbGdQbHJlZmMxdnZrODdPdEpwMkxxdjM3UTU4eW5mZzd5VWdQTTFoOFpjLXdaMlFQNHJ0RFNEbVdGLUxXWE9tdks2U3hybFVfZUxnR1JtMUlLeFNzZEFBSHBmdnc0SmdWY1lDczFHT0s2Z2pxenZ4VFh0dVhveFBpQ3JYRThycDM5c1lfbUlBV3ZINjJwM2tHWnRaZWs?oc=5",
+     "domain": "ndtv.com"
+    },
+    {
+     "title": "Russian military claims troops are closing in on major Ukrainian city as Putin vows more advances",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdTBuRHRseGpwUUJoN3N6cll0MTVubjBySC1PczVtUkZCdWJJcTQxX1M1MFVxVDROZjNVVG5tb0o0YjZqR3QxZG45ZHRWVW1icGlPeDVTT2RLVk90c0tCMGV4b0E5ZXJXOHlqYXRjZUVzSFJPSlpwR2ZxZUFJSUZlWGpSMDZCSDJJd0hhaDY3ZzBhNHBENmhlY2hyemRsbGt6c0hWZVBWN1I5dE5mY3NDTnlYVXBNNnZjek9Sc1BwNXVmbnJndjVYazBqVmljQUNFSHRiWFVhMTkzajQtUDMxVkhPWnBYb0xBUjRSemE4dmd6bW_SAfoBQVVfeXFMTkpmN1FpbDZSU2ozVGtBb0NtV2puM0FIaktucUVQMTFQZ3F2em9sNmJaQXJUTXBEbk1HcV91cDhVNDZBZkJyWjNPTUN4RThUaGhmYUlIaUtad3Q2WXF2azd4WEFDQnZiWlYwb3IzcDl5SFlKRTkxTVRBUGl6a18zLW9OQ0xGNHFWeERqLUxyTDRfYkhxRDVrVVRsLWZyNTFBbXlBNzhzd05HOVltb2I3b1JXUmRDb2tCV01oeERBSDNPUTM5cUZFMG9za1NpZzVyZlZOcEN1LXhXNjVYanJfYV9mQkQ0WGt2ZXdrRmtYMENIUVpxcnVqMXV0UQ?oc=5",
+     "domain": "thehindu.com"
+    }
+   ],
    "error": false
   },
   {
@@ -96,7 +191,7 @@
   }
  ],
  "framing": {
-  "text": "Coverage of the Somalia food crisis is very thin. The only UK headline that touches on Somalia presents Sudan as at risk of becoming a failed state \"worse than Som",
-  "model": "claude-haiku-5-5"
+  "text": "UK coverage emphasises diplomatic tensions, particularly Rubio's criticism of Zelenskyy, alongside civilian casualties. US outlets focus on military advances and broader geopolitical concerns including potential escalation. European reporting highlights regional defence responses and military strikes. Russia emphasises territorial gains and peace proposals. China has minimal coverage. India stresses US-Ukraine disagreements and potential aid withdrawal. Middle Eastern outlets report military casualties and economic strain from the conflict. Africa and Latin America have no detected coverage, suggesting significantly lower regional news attention to this story.",
+  "model": "claude-haiku-4-5"
  }
 }
