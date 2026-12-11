@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:54:04Z",
+ "generated": "2026-12-11T15:14:30Z",
  "source": "Google News",
  "quakes": {
   "us6000ufsm": {
@@ -42,16 +42,16 @@
      "title": "Fiji Earthquake Update: Agencies Confirm Magnitude 6.4, No Damage Reported So Far",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjU3Wi1iOEJNUGkzSTFoUS13YWVLUHhaYUo1UFl3YUJnc2ZQWUtmZ0ZFLXMydktVS0pZTi1ZMF95Vl94QUhyVHhRZTdVcFZWMlk2VHFNZWljUE9WOE9hNVk3ZnYxbndvSGdHUTB3cExDY001bHR4Y19JUkszWktxb2hzWmVWMkhKdG5IQ2xKQURyQnlIRGRQNVR1WDRhd2h2WGIyYzFibld4RVNYZVE3TDFETy1BaUtF?oc=5",
      "source": "Around Prague"
+    },
+    {
+     "title": "World Earthquake Report for Saturday, 5 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1lqMnpxeW1QZ1BOczBsdmlMd21UelM2S2NWeTZsOFVUczF6RU8wNWFNTjNWaVFtamZTMTVsQTlCcWltaEtNeDNjSzJBdXNpc1VGNUFCMG9SR1JDTTNlbGJVUW9OcW9EOE1FT2lUeDdpYlBZY19DUHlDM3RzVmZRbTNOOU0yN045eTRvWTB0RWhlemZ5ckNsMG1wYmx3eG81c1E?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us6000uh7x": {
    "headlines": [
-    {
-     "title": "Strong mag. 5.9 earthquake - Western Indian-Antarctic Ridge on Wednesday, Dec 9, 2026, at 10:49 pm (GMT +8)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnFqcGtZQW1vZ1doSHhmX1ZIVldOUENkeDdaTWRxMXh2Y0JLLXJMWVpJOE1sRU9rWTFUZzBaZFJCQW14VEo1VDdtWmE2RDA1NUlxX1d6TERiOXFDVEdQUG1TQTRIUjdXYUlxbkJsZHhoRUN4YXBkbjVEanlVWm5yTVJObW02TjAwWW9rVkxZUFZ4Ym5lazZFMkI0TWtLbkJvalN6cWJrMFNvam5PYXBZa0ZOcDE0SmRPVmdxS0Vn?oc=5",
-     "source": "Volcano Discovery"
-    },
     {
      "title": "M5.9 Earthquake Recorded Near western Indian-Antarctic Ridge",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1hrYUhndGU0OHZJemJzS3k3T19zRTJnNENsa1RUZmJ3SzBfeG1WVDhnblpMMWl0b0pKaFRWaGc1THJVd29MRVpFd3ZhVkxXSklKWTR4eTJydG9GNDVSaE1wWU5aUVM5TmpBdUFvZWxCZFE3QXFwZEdZNF9QdjRLUWIzRTM0bHFYMWtwSzUyOGdDcnZQTFA1TVBXV3FvdjlpNVE?oc=5",
@@ -63,8 +63,13 @@
      "source": "cedarnews.net"
     },
     {
+     "title": "World Earthquake Report for Thursday, 10 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ244cnJrQW5GbVd0MThtbDBGcGNsM3F4QzAwU1A2MkJmVmtJdFFSaG5oR25DWjdjbERuQXlNaE50RW5WVEpkSDg1YXhaaHAySXhGTzJldXlPN0RnTG5USDdwRGt2X3hMcm41VHBoZjA3U0wzcVlYdDE0MDNwV2N1d0J3ZUh1clg0bVZUZmpFXzJCeWV2NTBwV3Q4RlU3UTNleFE?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
      "title": "Magnitude 5.9 earthquake strikes Western Indian-Antarctic Ridge, USGS reports",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXRacGxtZ1hwTEJybGo3cWJuZ011UDdUb2pYbzdaLTRGVHJNX0RWSFg5dkhocjgtN2hZaXdLN1RkeTVvOXU3d0N2RGZRUXRmUXpEUlFIYzg3N1czNzJEVWxLcUJVVnI1SXJDR3F6ZHNCQlU1dGN1T1hDNlhqQm1VM1E3Y1AwT2ZsUlRuc3Zwclk0R1Rrcl8zY2trR2J1OWdyTFN1dnZXcmlWWUgtTjl4OFhLMGk?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxQYmZHbUhUUDQ1UE5weExWLTFOX0t2VUN5QllLNmdrY3NvZW1ZbjVZT2JOTGJvX2JLd1BQWGFXYUhGVnlNVUszSHNoLV9RdWVnLThJLS1SdmFaZ2NTVzh3Z3pEY25Qdy11MzRFak5CZlBSWVhsOU9meHBMWVc0Q2dNYWtZeWJ5ekpJZl9jZWtuNkl6S1dGZ0FTeVBaN2R4NUtYMldXWldaajJ4RWttdGNSSWNqU0pfVFE?oc=5",
      "source": "Business Upturn"
     }
    ]
@@ -102,50 +107,41 @@
     }
    ]
   },
-  "us6000ufjc": {
-   "headlines": [
-    {
-     "title": "Why Unalaska phones got a tsunami alert that wasn’t meant for the island",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFdkNWlmeEtSWWI4UXRPaDM1cnRSQkxmRS1IZUVOTk5LSWNaQ2ItVGg0Zm9fNExDZlQ4eEpnWG4xcUNGMkFmSXFYVlFjenJVYUNrMVRjbWFuUWNlNmI4cVNKR1pSS1d5X3Zyd0JnY0tleFIwazE2YlI5dDdHNFRWRXo1RlNndGg0Vm1lYmlubzd5YXpaTVBpVzlnMm5DZWJSNTIteUMya2dydkRVbTV6LTJB?oc=5",
-     "source": "KUCB"
-    }
-   ]
-  },
   "us6000uh77": {
    "headlines": [
-    {
-     "title": "Strong mag. 5.3 earthquake - 268 km SSE of Tabiauan, Philippines, on Wednesday, Dec 9, 2026, at 11:07 am (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0RIRGJvdzVyVW5INmFjdTZvSnBRUW0tdkRzVzdfZDVCYXQ0QkUtRnp1LVNmNUFXYlZFeG9yaDFiUUplLTVmQzV5Nmx3U3lKMFVpLTN5ZVNvZDFGcWwzM3BTbWpZSEtaRldIemVRV0VBZVRSdS13TF9HSnFjNFlCd2VOUnhKczRwb1BrTmFUbXdHX2FSX2czX3p4MWloOGRGQnpjRkJyOVprSXVpQnFjZVo4SEI?oc=5",
-     "source": "Volcano Discovery"
-    },
     {
      "title": "M5.3 earthquake strikes near Tabiauan, Philippines",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjNZYzBrVFlPbjIyeXgwTUY5dHk4UkRHd253eHFYWC0zemFOcV9wcVhSRmVkTXhjcG5CMFRZZG1wTk5PZlBYUWxWTlMwdUVnVzZiTlRWdWhvbmVFekNmbTdJVnVjWnhEajlKT0RRTnhSM3J4MEhXSFpzM00tamhTOFFnRlE1YUVNZU1FNHVjWmVJbnNf?oc=5",
      "source": "cedarnews.net"
+    },
+    {
+     "title": "Strong mag. 5.3 earthquake - Philippines: Celebes Sea on Wednesday, Dec 9, 2026, at 11:07 am (GMT +0)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0RIRGJvdzVyVW5INmFjdTZvSnBRUW0tdkRzVzdfZDVCYXQ0QkUtRnp1LVNmNUFXYlZFeG9yaDFiUUplLTVmQzV5Nmx3U3lKMFVpLTN5ZVNvZDFGcWwzM3BTbWpZSEtaRldIemVRV0VBZVRSdS13TF9HSnFjNFlCd2VOUnhKczRwb1BrTmFUbXdHX2FSX2czX3p4MWloOGRGQnpjRkJyOVprSXVpQnFjZVo4SEI?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
-  "us6000uflx": {
+  "aka2026yltogv": {
    "headlines": [
     {
-     "title": "Strong mag. 5.3 earthquake - Coral Sea, 144 km west of New Jersey Island, Solomon Islands, on Friday, Dec 4, 2026, at 11:47 pm (GMT +11)",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVUxMZ2J0LVN3NTlLXzdWdS1pWWkxbmhCb1BmZnV3QS1Jb2I4a0lscThSaFd5aG0yZk5WbEtoN0VVOElXQ3VEcEVPOHFUbU8wbW9rWkJzdDdUelRTcTJhbjNlTHVIRG1mbElwLXdXT0JKcjl2RmQ5QzNHTTdzQ0M2eGppZWZEVHBCNU12TWxlSm5QVWtGODQwamF0bmMzWGFXQ1ppMnVHOXhxby1yMmFYbkctQTF5UU55YmRBdXlFRi15c3NZNXJxSXE2NzE?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Earthquake Today: Magnitude 5.2 Quake Shakes Interior Alaska Near Minto, Felt Around Fairbanks",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFNCWmE0TkF0UVpEa25PbDl2a01WejBmMFpzOE1hTl9TN1FhdjByc1ZVV3dSUk5vMDF4bWlwT0E4c2xrcXk3T21UX3VPZWRJeHJhekVBdUp5NjV6NDA0NkJvTlh0Nm5DMmE4LWJKU1pqdllRaUFzOFh0SkU5YVpCeHlQSHFtbUNWckNUbnQ4S0tPSElqZ08ybTRBNjNEUkVsazlEaXY5alZZS05iV1cw?oc=5",
+     "source": "Around Prague"
     },
     {
-     "title": "Moderate mag. 4.8 earthquake - 108 km SSE of Lata, Solomon Islands, on Monday, Dec 7, 2026, at 03:09 pm (GMT +11)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdkZtQXNnb1J3ZUNSRTFDYkZ0aTJPZ2szcEFSSk5PUjFKc3dydDktOFdyWmdWVWhYdXFkS0ZxV0ZpTXZ0MzE4NGY1SVJBNnQ0a2g1QmE4cElVWDFYWVhwMllGTWpJVll2LUQ0bTR1YzRIc1N6TWNaUzQ2UjRWSEg2WkxzdjZaUVJnTjlUSy0wUEdVaUhOcElDV1JENFFUcDJiOFFtYmN4aWJBNlNqRnItOWljS1p3RllMcXQ3enFNTTB6QXM?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Was that an earthquake in Fairbanks? Yes, a magnitude 5.2 struck near Minto on Thursday night",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckdsVE5XQkdRUXFra3l0eUxfZHhSS01tSXI5eVBjdGZHVFhBX3ZvWUlTQVdYMDBIODlVOFFjTzNPTnhyUWJIYnhXSGxSQWtLb1hBS1JwNzhqX19FQVNGTFRPN2I2QnRVRG1mMGhJUWhxME9VSUZTTEFKc3htdnJBQWRFSDJQQ3gzV29RT3pteVEzbS1yM044THZyM3Rqa2s5?oc=5",
+     "source": "Nacionale"
     },
     {
-     "title": "World Earthquake Report for Friday, 4 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUJHaGEwc1hod3BucGVwM2d6T3JFMEtvUGNCZUE3d0ZzOXBFVnRvU2g3d2w5aVZRSmhYSF9nRm1EQjVNYjBzRmI5aEJ4RVlMdWxCTk54MDB6Q0JybTdhYjA1SFd4LXhXdUEyRlp5Sm9Na3U2OTRpNkZuWnVvTWRaMzk4SG9YMWdpMmM5VjBRQlJwRjc3dnlSMFNLbXdxSkFDa0E?oc=5",
-     "source": "Volcano Discovery"
+     "title": "M5.2 earthquake near Minto shakes Interior Alaska",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbk02TlRpb05wMGdRa0JKLXJFdXdyNnVUVmZnV1lMU1pJUFBhTzZyVGRFMk1NX3VERkducXpOVDJ4UXhKR0dndFJSVFVIYTBXYUV3amhJclE4RlpuTW1MQnVxTGJrTzM5ZzF0UDhvdHh1al9WZjNRNFZOQ21wRnIxM29nWS05dDBIMFRmdzZwUUhWeEtCajlKMy03VVBhMC1BVHFUR1RqdGZ5bDVnZHkxdUF0cW9pS3BHbGFXNHRzMUFSQXpWc2ZxLWtCdE5LalptSm12SnJMNHI?oc=5",
+     "source": "Fairbanks Daily News-Miner"
     },
     {
-     "title": "Moderate mag. 4.9 earthquake - Coral Sea, 121 km southwest of Tegua Island, Torba Province, Vanuatu, on Monday, Dec 7, 2026, at 10:08 pm (GMT +11)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3kxc3RRai14c1YxUjNKT1JmQjdSSEZiMUxEel9TNjZXNFRQUHQwOC1RUnZ6WEVXcUdLYXc4UjlETmk3S0ZGc285VlhkUmFYenhrOHpEVm9oTTUwLV9DYWd1Mi1uN0RUX2Vnbm1mR2RmZmtidnh5Z1lYTk0xWS1kTzRqaTloVUg3Zi00ZzVnN05KSDE2QXJWS0c4eVFMRnhGX3VwVDZqLWpDdXRtenF4dUN4OXBYRWdHTnVQWl9n?oc=5",
-     "source": "Volcano Discovery"
+     "title": "Earthquake today in interior Alaska measured magnitude 5.2 near Minto, and most reports of shaking came from the Fairbanks area",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzBnbHdnRVVNODlhMmRNUFVqcDg4eldWcnVwYzBDNVQwS1MyVUl6bG4zMWctS1pTLWJ2X2o2UjNqMW00MzJzU3JVZFNpaU1PRUhJMllPdkdJZUx1M2F1QVI3LUVEMnVPR0VFLXYzYVBzeTdWVjBxTUtYeWxJR0Qta1lOeldVNC1LeHRROC1RZ2lBQjBON3JWNFhR?oc=5",
+     "source": "ECOticias.com"
     }
    ]
   },
@@ -174,7 +170,27 @@
    ]
   },
   "us6000ug3n": {
-   "headlines": []
+   "headlines": [
+    {
+     "title": "New Caledonia Earthquakes: Latest Quakes",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OS1BzVUZRTXpQWXg5TGJSQktWVTY5THNRbDZPaEVpeUx6b01GTUxKRUpRakRqUzRsbUtHUVJjMWdlaVppeGNBbHd4djBnSmZ6X1VxQzlRY2F3OXZtbnRIQVdHLWJmTXhJQ3FRaFJGTQ?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us7000u5lg": {
+   "headlines": [
+    {
+     "title": "M5.2 earthquake strikes near Adak, Alaska",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEdxSkVlSG5VN2l6WGJ1UnphU1pTWF9zZGR1MzFlT19DdEh2dmVPaTBJTlJYUGVQbW5CMEg4ekp2bldabWNpYUd5clpIUWtqWWR5ck1tRHZTTnRua3BqZ0xHb3p2WlZicGt1WEdDU0NyZW9PX3pKVlgtMkF1Q2ZBZVM5cjNaRndB?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "Strong mag. 5.2 earthquake - Bering Sea, 40 mi northwest of Amatignak Island, Aleutians West Census Area, Alaska, United States, on Friday, Dec 11, 2026, at 03:20 am (GMT -10)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2tEX0ZJVk1jZDZMREJfN0p4dGtqRkpIR0diNW42NVAxUmFHd2E3SWRUb1ZVUXh5c3BfMkxTamZfNjVrSmpka3A3SXdvQ1k4YWdVdzg3RHdaeWwwazNESWJwd0NVN09iT1BUOUFqekFRMkI1WlJWamxidXpjNnFDd1NwOGZSbDg3cG4wOFQ5ZlozbU96N2lxcGs4bG1palpOeV9KZWJ4d3VmSFBsUDdpd0xaM3B2eF94?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
   },
   "us6000uhhj": {
    "headlines": [
@@ -187,6 +203,11 @@
      "title": "M5.1 earthquake strikes near Pulau Pulau Tanimbar, Indonesia",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnVOSTkwMmNpSnh6ZEVpeDlTZG5zTEhLN2hzQk9xUTRjYWw5RWdDWjRyaW9vT3hSYXV4TTN5VXpoY25lckNyRjJHU3dMNXpIcmd5TkZBQnVtM1V2NW9JWkxUTmk5VjlwNGhDaS16NXVfRzE1cTZZUnNaM25ISkRIZkl4RzV3aWhSbXdsNU5BbEhmRTdMNlFkdXkwTU5QVlZ3MHhUdg?oc=5",
      "source": "cedarnews.net"
+    },
+    {
+     "title": "World Earthquake Report for Thursday, 10 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2g0eEE2b0VxR1JhQlRlTTk5Yzhjcm8zY2ZPVGxVejdNTFU2X0piUUVwN2tYZ1BIOVhJeEdiUTBqTmV1TklEYnRlUmJUVWNvMWwxUlN4X1YydnAyenUzZ2tfa25pT1FyOWliUFJJUUwyejkwMXo0bkNzSnhyN3JiUWhiWW9xYkhiVk1iSmdjc184eE1sVlJKa3VvR015WWpRTFgw?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
@@ -200,6 +221,11 @@
     {
      "title": "Moderate mag. 4.9 earthquake - Tonga Islands on Thursday, Dec 10, 2026, at 03:07 pm (GMT +13)",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWtKNDAxcGQ2S05iYUF2V3RQMUZVdW83eHdLV011UnB3dVlMaDluR082dVR4NE5MOFRmVjRoWFQyTFhLYlpqNWs0WE9HUl93TlltY3JZek9ZeGstVm1jRmFocU1JOVF5YkxDMUpUaElBT2R0TVlQbTZsNHJiWnp4a1VZLUtYM3FLSFRNSE45Z1NnakVCYnNTcDluNUM3bFZsc3Y4UXp6Z0o?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "World Earthquake Report for Thursday, 10 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2g0eEE2b0VxR1JhQlRlTTk5Yzhjcm8zY2ZPVGxVejdNTFU2X0piUUVwN2tYZ1BIOVhJeEdiUTBqTmV1TklEYnRlUmJUVWNvMWwxUlN4X1YydnAyenUzZ2tfa25pT1FyOWliUFJJUUwyejkwMXo0bkNzSnhyN3JiUWhiWW9xYkhiVk1iSmdjc184eE1sVlJKa3VvR015WWpRTFgw?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -220,6 +246,11 @@
      "title": "World Earthquake Report for Thursday, 10 December 2026",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ244cnJrQW5GbVd0MThtbDBGcGNsM3F4QzAwU1A2MkJmVmtJdFFSaG5oR25DWjdjbERuQXlNaE50RW5WVEpkSDg1YXhaaHAySXhGTzJldXlPN0RnTG5USDdwRGt2X3hMcm41VHBoZjA3U0wzcVlYdDE0MDNwV2N1d0J3ZUh1clg0bVZUZmpFXzJCeWV2NTBwV3Q4RlU3UTNleFE?oc=5",
      "source": "Volcano Discovery"
+    },
+    {
+     "title": "Papua New Guinea Earthquakes: Latest Quakes",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vTURmRTZNUmlzRzNOZU9tay16VVNoOEZ5RS1pWVlvcVNoQlB6Sm0zcHFROWE1amRHZFZMVGp2THZfeWk3ODNsaTJWaUJGNmNnS0tMUm9PWUx3Z0ItQUNMLU5OZjBSZw?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
@@ -231,13 +262,13 @@
      "source": "Volcano Discovery"
     },
     {
-     "title": "World Earthquake Report for Thursday, 10 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ244cnJrQW5GbVd0MThtbDBGcGNsM3F4QzAwU1A2MkJmVmtJdFFSaG5oR25DWjdjbERuQXlNaE50RW5WVEpkSDg1YXhaaHAySXhGTzJldXlPN0RnTG5USDdwRGt2X3hMcm41VHBoZjA3U0wzcVlYdDE0MDNwV2N1d0J3ZUh1clg0bVZUZmpFXzJCeWV2NTBwV3Q4RlU3UTNleFE?oc=5",
+     "title": "Papua New Guinea Earthquakes: Latest Quakes",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vTURmRTZNUmlzRzNOZU9tay16VVNoOEZ5RS1pWVlvcVNoQlB6Sm0zcHFROWE1amRHZFZMVGp2THZfeWk3ODNsaTJWaUJGNmNnS0tMUm9PWUx3Z0ItQUNMLU5OZjBSZw?oc=5",
      "source": "Volcano Discovery"
     },
     {
-     "title": "World Earthquake Report for Wednesday, 9 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYllzLVI4MDhPMk1YUTd0QUw2X3FkZS1tYWxaR3h0cU8tLUpvX05XUVVFY2prTjZLb1Mxd2NPWEhHTG9GS3RPMlBhdURkU3R1cWZHRnJBSFpWU2Z3c245TEd0LUxtdFZEaWcyaWY4OTIxN1RkVjFsRHdzUXAyenRSS29ISVNpVmlZOWd4WGhaZzB5SGN0Ty1fd0lQb3FTaElxUUE?oc=5",
+     "title": "World Earthquake Report for Thursday, 10 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ244cnJrQW5GbVd0MThtbDBGcGNsM3F4QzAwU1A2MkJmVmtJdFFSaG5oR25DWjdjbERuQXlNaE50RW5WVEpkSDg1YXhaaHAySXhGTzJldXlPN0RnTG5USDdwRGt2X3hMcm41VHBoZjA3U0wzcVlYdDE0MDNwV2N1d0J3ZUh1clg0bVZUZmpFXzJCeWV2NTBwV3Q4RlU3UTNleFE?oc=5",
      "source": "Volcano Discovery"
     },
     {
@@ -250,9 +281,14 @@
   "us6000uh2w": {
    "headlines": [
     {
-     "title": "M4.9 earthquake strikes near Attu Station, Alaska",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXhKcFM1UkpZUkl2Y3Y5UGtxZ0dlUzdPZ0xERmdfeFJXWUcyc3VzR3JFQ3FqaWJqdC0xOE85Nk1wVmItVmtQYTl4dlE5RGJFcDBCSXJ6d29HVHhlWEkzLTJaUTNLVFZFLVlzamE4NTVHRXFrenJhMGZ6dVYtNFFoYnZvazQtVmUxR21Oay1Wb2lJdTQ?oc=5",
-     "source": "cedarnews.net"
+     "title": "Moderate mag. 4.9 earthquake - Bering Sea, 60 mi southeast of Buldir Island, Aleutians West Census Area, Alaska, United States, on Wednesday, Dec 9, 2026, at 09:39 pm (GMT -10)",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDVHQ3NvMHg4M19ySlU2YjFZdWlsQ0s2VHQtM29nWGY4UkNISTBKUTVSdFZFbmd1M0t4WHVzQVRzNlRCcDc5S21aSU50bl95Yk0xTVVQZUFEM01QMTRqa3N0QTN2U295WFFZN3kzdXZ5cEh3MFdqdEs1b1U1UVVWdTRSbTJjN1lGeW5rX1NGMHN0T0FwVmpYOHF3RWppUXBIeHJsZ0RzbW1vcnRVNXFkUVFON2tRaC02NFRKTg?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "Strong mag. 5.1 earthquake - 298 mi east of Attu Station, Aleutians West Census Area, Alaska, United States, on Friday, Dec 11, 2026, at 01:20 pm (Universal Time)",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYU5pMHhKU0FPb2NEN1lnRFpLRXJTUVhQSWdCTUtFQ3d2ZVMxWV9SeUlhUVVDeUVxTWxQT3llT21Vd0IzcWdGYzQyckVyS3RJYkRxWW5BUVNncWRKRUFTN2F6TmxnTFhOc1dsclF2UkQ0aWpKaFRDelFEV2xCSk9VOTVPX3paVktNelZnd2NEaHBidXFYRzlDZGM5ZXdlV2JIZ1hzODJJeU9BemktcW5hSk1FNENVdw?oc=5",
+     "source": "Volcano Discovery"
     },
     {
      "title": "M5.4 earthquake strikes near Attu Station, Alaska",
@@ -260,14 +296,9 @@
      "source": "cedarnews.net"
     },
     {
-     "title": "Strong mag. 5.4 earthquake - 270 km SE of Attu Station, Alaska, on Tuesday, Dec 8, 2026, at 12:13 pm (GMT -10)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1NfRmd2LVdGeUtOUElaUGNIS1RRMHV4TjRBRE5WR3RZQWVfNVVWNkFDUU5kV21FN1VBV3c1MmRRQ2tfcFBUOXFGRzhNNFZjOF9qd1F2alRHTW5wVkJ5TjZaOWNoU0h6dWpIODQxdTlsNzhtTDU4bnN5eFh3VEJRcS1pV2RhYWNEZmRSMG9paGFRUjZRa2hyeEpCRVdRbzFsTnR0M2NObUk3bjZLTUhURGNJcHlnWFZsVGJqSXl3?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "Moderate mag. 4.9 earthquake - Bering Sea, 60 mi southeast of Buldir Island, Aleutians West Census Area, Alaska, United States, on Wednesday, Dec 9, 2026, at 09:39 pm (GMT -10)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDVHQ3NvMHg4M19ySlU2YjFZdWlsQ0s2VHQtM29nWGY4UkNISTBKUTVSdFZFbmd1M0t4WHVzQVRzNlRCcDc5S21aSU50bl95Yk0xTVVQZUFEM01QMTRqa3N0QTN2U295WFFZN3kzdXZ5cEh3MFdqdEs1b1U1UVVWdTRSbTJjN1lGeW5rX1NGMHN0T0FwVmpYOHF3RWppUXBIeHJsZ0RzbW1vcnRVNXFkUVFON2tRaC02NFRKTg?oc=5",
-     "source": "Volcano Discovery"
+     "title": "M4.9 earthquake strikes near Attu Station, Alaska",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbXhKcFM1UkpZUkl2Y3Y5UGtxZ0dlUzdPZ0xERmdfeFJXWUcyc3VzR3JFQ3FqaWJqdC0xOE85Nk1wVmItVmtQYTl4dlE5RGJFcDBCSXJ6d29HVHhlWEkzLTJaUTNLVFZFLVlzamE4NTVHRXFrenJhMGZ6dVYtNFFoYnZvazQtVmUxR21Oay1Wb2lJdTQ?oc=5",
+     "source": "cedarnews.net"
     }
    ]
   }
