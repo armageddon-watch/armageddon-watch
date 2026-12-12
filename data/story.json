@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:13:50Z",
+ "generated": "2026-12-12T09:40:05Z",
  "window": "last 24 hours",
  "source": "Google News",
  "topic": "War and conflict",
@@ -7,23 +7,23 @@
  "regions": [
   {
    "name": "UK",
-   "count": 100,
-   "capped": true,
+   "count": 66,
+   "capped": false,
    "tone": null,
    "headlines": [
+    {
+     "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0dhSUQzRUhXNDlfcFROd2E4Q2hWOEJtQ25ON3dWODBWOXVjMnAwX0dlR0dWQlJqWkxpWkF4MTdUWFpTUzBVc2R0QUNEbGxhVlZXMHItTFZWSHJTMGZHUWNnel92ZjNPMUZ5SkxNcy1IZ2tNeUJhVUl1XzQtMndQMS1wSTNGaTFMenFrTGdyNEhHOUdGQmdQQTdJOXVxNGxHLUMtTkhRcGhmM0RDUU5GMW42SVVuUk1adnpfVWh6RHUzMG5wYjRsT2ZoOXlsSkFuZmc?oc=5",
+     "domain": "theguardian.com"
+    },
     {
      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONnd4TTZnbktDWlp3Q2dwX2VodkNMQlRuNndVbzNlQXR3Y3BaVVRWM0pVek9PX0c3UTNwU011cjRkdFhrdXRZWVBjcWhET21qblJaeUt4Y2s5MjM0d0E?oc=5",
      "domain": "bbc.co.uk"
     },
     {
-     "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-     "domain": "theguardian.com"
-    },
-    {
-     "title": "Fuel price postcode lottery creating 'competition blackspots'",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE9xRDBudnc0cDZMOTFPRFZCQUl6Z0U0ZE5wcG0wVTBNQUFsQ0hyQkZOcmpncXBEb19fLXI2VGtpRnhFSnpkb0xHT2c3ZjZUY3kyVjNLZFA0TWxBSHlZVHF4QWVwRHh4akVFWm9wMGJnRXpQRFRCdnozNFo4eE1PamwxUVBmYmYxRnhHMDNlbjA5M29pbHlWZ3JqSQ?oc=5",
+     "title": "UK economy unexpectedly flatlines with no growth recorded in October",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOU8xa3VRcWR5VHdBNm1vazBfc2YxSVFMMjc4TTlvd3IwMG0xWkd1MVAzaU9EaDdiMGE2RllIa3o3cWtDaTdjMVhYdS1WZ3YzWFA0Y3RKbDlVMDlnNWo0a01CYkxsVGRaUEkzdUU2TUlJRTlHcUN0dVZxYWRmTUY2YVh0aVZkVXdSOVZkcHFDeWZlOWU5SVE?oc=5",
      "domain": "news.sky.com"
     }
    ],
@@ -41,14 +41,14 @@
      "domain": "nytimes.com"
     },
     {
-     "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5",
-     "domain": "apnews.com"
+     "title": "Iran assassination threats over Soleimani killing could land Bolton in high-security prison",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1d0NW1udkpFalgtODc1MTJjWlF6Um14VmNsZFotcGxtOWJzdzIxakVieW9vWkNzRE1zZjdhNjU0b3E5czVLRGZLTmpfWG0tTFJhUGVUeXBIN0xRRFY3UmRVOTg5MDZkcThlNHhNVm5URmczLWhZcjQzaG1KVG1ZN1c0cUcxMl9ZbVFzQXk5ZWZrSGRNbnJoaVQyTnJNd2U0aFNRRlZod9IBrAFBVV95cUxQLVFLRXFsUS1QQzBqaFFnWmxGZVZ5VkRhWUlldEZrSjFKZW5GUFpTVm50V0gyR1dnMjZ0Q29iWWNoeUFWV1UzZmhfczM4MkhiU2oxT25NR1N2TC1QSFl5TDF1djhreGxsVDdBUFV5TWVVOWgtZWVYbkdvRHgtMlB0Z19US0tTQ1ZSYVU3VTN2YWZBRF9NelVCbEtZRUw3cTdxR2FpYjVUa1d2Q0k2?oc=5",
+     "domain": "foxnews.com"
     },
     {
-     "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUNORmhhWm9odUl5d2w2eGhRYXpqNV9KSDBhUDJuRll3dGdiSzY4Uk00TXhJeE9YUDhsSmxrcDdKb1RhZjdmZmY5V29jak1lakFPUXRYbERRakxMQ0cwaUpjWmN3VHJsa2JpYnBzMS1jOXh1WnpMWUJGbm1mM0xkcUxFOWhaNDVWVlpvZGJ4R2ltbVpxZDZHNmd6VmRvQ29XUnd0cjFkaXVTN01VTlHSAbMBQVVfeXFMT1Jqc2I3V3d3OUprUzlJQ0tVeDBXRWRhQWJPQ3BPMlFCV1FKS0RnOVFBMzAyVmY4M3B6NE9WSkVjamlUYnBpZ3BsdHdGTGFDZnpvYk84dzFhRzE1MVZ1MGRYUllQNjVFS0wtS25neVpSMnhwczNjX2lsRmN6b3VXeUV3VFlPN0FLOFE1STE2X3VuVXVEMFA4b3RneFVnZkJSazl1dXF4dWljaXFuS3FLeWU5Mjg?oc=5",
-     "domain": "foxnews.com"
+     "title": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5",
+     "domain": "apnews.com"
     }
    ],
    "error": false
@@ -60,18 +60,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals - Truth or Fake",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOODgzYWNqQXk3V1Q2dzFGVnY1VTJGN2g1Sjlna01kNTA3YW9Bb2s2TmRRekl4RmxmenNuMGtkZEVMekNOSXhNa25jbE9JRlk0M1o2Y0pzelJSOXlTUk9nSlk4Y19yaWJhbk5UYUt6WTIwcllOWFg4eVgyN28zTEc1TG5kc2FGUG0zcmdqRzhJdGRNR3ZrU0pieDdvUWVWbk9tOXhxdHZnclUwdDVXSnIwVzc5alFjOGhyZ0w1RFFYZjFGelk0Tl9XcjcweTFyWnRrQ05taHBB?oc=5",
+     "title": "Iran declares another public holiday as authorities fight energy shortages",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXUxNGxJN09Sd2RxT1Z5cno0a1l3c0o0bU1xam56Um1LSUc2cDFURzJ1dUduR2JUT19rVUZ4eDlNR1IyZTNkY2t6MDM0Wks2b1FLVTFqY1JRSmZQUVFiZ1hkclVXSjgtZUlhNEE3VmVkX2RmZjVQUWN4Z1JqelY2ZndWWEQ3YTRTNmlmS1JYRlNoYVhpX09XQmlGTzJmWEJUT0NmRk80Y0w3YXM0cF9xWUFHZEQ4QjJJMF9US0RxWjBoNmc?oc=5",
      "domain": "france24.com"
     },
     {
-     "title": "Estonian FM says Russian, Iran wars are connected, red lines needed",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWZHY25PeE9ENy1JRFlOV0ZGOHpXUGZwT2xIOGVTRkltSHJab2wzMHJ4b25WX2ZwVzhNYUpkMHFvOTg0dE03LVhweUw0d2dBNW45MjNTVWQ2R2pmNlFGRlpkbWJDVl9qM3BhdVA5VmliQ0xXb0Y4VHVYZVpFZTFkbUdhUlNYazJBOThjNGpfcWpoaHdRYURjbHA5WFc3V0xxdmxSbWFhTy0zRnR0blZlc1lvQ1pqVURVdG1SNjh5LUpuUTg0?oc=5",
+     "title": "Europe Tonight: Trump’s Miami G20 gamble as Israel’s new PM eyes an EU reset",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnFtcS1sTldjZHQ1WFR5WkxZQlY0SVlxNE5aVjVNV2FBWHdVWnB6RzVIZV95NVBjY0VqcEZzUWtQeGFzRkNMTkhkYkJXN1RYVGdBai1XVXpCVXJaR05Cc3RLZHdiakY0SXRQNWdTd21SYm1hZTB4WDJ3TDRrZnQ1aUtnUnFUSkhwaWhvY2ptRmlPNDN6enRnMU56UlV5YVdWVVJJb3Z0WmRMYVlJcUE?oc=5",
      "domain": "euronews.com"
     },
     {
-     "title": "Germany news: Far-right state premier makes Berlin debut",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWldpYzM1dExtbzBIMGd4RkZYQV9NaVBtdzBwVjhZRzZ2RDAxR19uODRYTnZRU2F0TzJudVIwazhzZFRzc0h0ZU1nQ243WXQ0MFhvOExrcXI2SFVieXpkSDBheXhRQVdKSzBSWWxNYzk0MHQtd19SUFFCSTRTeDlLcXBTcnhjanprTXFtdkp6RUg1YXRXWkE?oc=5",
+     "title": "Hamas in Gaza: How strong is the group after years of war?",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGVMcVJNcE94TEg0T2tZOUh0bmEzVnphbFhJUnFQekV1NHRQNnlCMG5tTTI5WG5sUkRuSF8yV1EyczY5eXY3RUtyLUtrOUxLYnFFOG9HM3F2UjJJNTdMSTdRS3BwWDEySHlWMWdJWjMzYVhFcXRoS05hbWxsUjZiNVFRYVRKZ9IBhgFBVV95cUxNNVBTeVZ3ODlxSl82VzMzTTZBaFBuR3p2aWVGR1ZyTzFJLWttUmwxVE1sWUhWMUVnR3hxNVEzUTFfZnhTS0YtcEhLa1NXWDQtaURTMzVpOFFsWjlmOVVjeHItVTQ1U0VBcHVPZjRpSjVyN3RhWDRUZkRPOWM4MVdITVYybTd1dw?oc=5",
      "domain": "dw.com"
     }
    ],
@@ -79,24 +79,24 @@
   },
   {
    "name": "Russia",
-   "count": 9,
+   "count": 11,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "IRGC reports seizure of another US underwater drone",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1BWHJRQmhUTVh1aHJ0dHF4MTc1Q1BRRHhVa3d6UEtkRWFBNFlRbHZiQnVQcGxNam5kMkVyREkyMU5Wd3Q40gFKQVVfeXFMTVYydFFLT3hPSWF5VUEwdjJjb2hZa0ZTVGlMWmNUWkNsUXpNNUgyZlFkMFVwdlZRcENMbGo3X2w5TmVFSFZ6dHJISEE?oc=5",
-     "domain": "tass.com"
-    },
-    {
-     "title": "Netanyahu ousted as Israeli parliament approves Eisenkot government",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VMXJzNVhPVTlERFZnWjFXeVZqb1FZMThvTDZnbmgxNkl5UG5KVUg0NjN1QTdmbXVNVzlUXzJ2Ym8xbHo2bHAwRGRPeDBGWjV1cm9tX3VUdWxkV0NaVmZfR0ItUUdWbGhXYkdSaHFB0gF-QVVfeXFMTjNzdEU0RzBjakh1M05lcFBJbkxsb2pDN1dFNFJNaWs5RlN4bG9qUWExSDU5OXFFSnJLZlUxOEE0YWFDUEttYTRJMUZBVzBhN0lEdmhRaTJfYzZnQkxmdC1kQXUyLThDM3pVamtXSzhFTzl3cFl0T1Y0ZS1iQ2VB?oc=5",
+     "title": "US Senate moves to avert shutdown after dispute over Iran war funding",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56eFRNazZxWmVuQ1VGd2V1WG05VE43MXhfd2M4ekZ1UUlLbjg2NXdwRXNzYU9ycEMxSUhvTkEtUnQyS0lFOU0wVmlDd01iZm9odkhRaHVCNU52ODhiMU1F0gFvQVVfeXFMTXhEVG9aMi1BZ3ctQmNxeEFZQi1tOE9jZTc0eVBBRjFXZ0F1Z3F3dTJxazBBTVBVTmljSlQya0FMT2ZuM2R6dnZTSmhiOHh4b1Z0TVMtSUI1QzliUURUejh0SVV1c3J3bnNIOFlIa3Nz?oc=5",
      "domain": "rt.com"
     },
     {
      "title": "Press review: Russia eyes full Donbass control as Israel forms hodgepodge cabinet",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWSGpUNmFlM3BrS2xIZjVYZnd4U25ZZ1F2dmdDcjVwRTJKR193dnRWTE9OdXBFNk9JMDkzdEVrRWRHOUNGZ2JLMnJ6VF_SAVJBVV95cUxOX1F2amtNVlotQlFWQXQ3MjVtdVFFMGVPZ2liNTktX0V6RWIyeXc1U0R1UTY1ZGxmLWJ0Rkw5UjRBMnZZWTl5Z1RKZmZIMXVBdlZB?oc=5",
      "domain": "tass.com"
+    },
+    {
+     "title": "Iran bans vessels calling at Israeli ports from Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSNDM5SUY3WVpqVHR0aktuNUZOeFlicFl5TWpvRTFFQzdRTng3YnJUejZ2dlhDV1RFR3AycFVlMHBSeGhZc1pYN0huX2FoSzVBbGItYjFvTHJvTDM5WTNfWkxjVl9Ud9IBdkFVX3lxTE1EX1JrS05mNXIxUFJ6eDZva0VDaGtQcXNuWnF1aU5OUFJiQlpGSjhDanc1X1R4eXN0UWdUSEtsaUJHQXZBNGFZRVpvbGdvc0F3NVctTkhmLXpNMXVUZWx1WXNMV1BHRWVrejNwUTBMX2pCaVpEd2c?oc=5",
+     "domain": "rt.com"
     }
    ],
    "error": false
@@ -108,19 +108,19 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Iran's Army spokesman says possibility of new U.S. attack cannot be ruled out",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11MXF2OEV5R3JiSkdybWo3bnpfenFRQXBUd2Z1d1ZTZEhROHplNnh5T3VjbVkydEV3UUU2UTdlSzZEaVE2VzZwNnRpUFpVbHBHSUZUSFFNemlUZWdtSjdUekoxN3pLVDUxck9UNWlkZGVDbnh3Y09iZHBZTkY?oc=5",
-     "domain": "english.news.cn"
-    },
-    {
-     "title": "Zhuhai air show: CASIC offers full coastal defence package – from space to missiles",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU44b1cyWnQxTDNtemJpQ1VaZkI5TmNBaUtneC1jQjNza0cyTWs4dGI1Y1J0ZER0ell3c05UUE9rS01EV19iS2hOdG9UemMxSnA5bnRidFlGQnBJQXVGUFFMWmNFTC1UMW9NZF9NeF9FVWpyQmlKaC1jbUxSamJMd0xxR3UyT0laVk9PcTFkRzhOSi1wb2x2VlE2ekl0ZmhtNEFmWHhnSUs2dll6N05COXhqUS00dmRJTVVsX3gxZU1XVGxpZjhiZNIByAFBVV95cUxOQ0JZQWVQVDZrVEE1eS1hU3QzZWFIQlRCU3RQeEpCNjFaeTVvUEduZVRCRFF0UEhfVThLbGhZVV93eFlkOHotMm1OMzBfbnN3MTkzd2poa2NrSUo5WHFEV2JMUzIwcXRtQWNlckY0amdMQjF4MUhoZkpuWUs3anAxVEdTSlM4eHZ6Z2IzTXc1eVBNOG0tellPTXIyWG9zQUJ1cWZnMkl0VGRMWGtSRTQ5dkZraWFaTEc1SEF3VmhJQWdpZ3c2WExueQ?oc=5",
+     "title": "As I See It | What if Jack the Ripper lectured China on women’s rights?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHNkZlFGeHpSZmFRbGtQZjlBTGY1UHBWWmg5MWh4SE1QcjRmSTFrWW92bnR3UUpJcjFfcnBIT29zN1FINkpaT2xUWVhTeklzbFB6MU9oZjU1NGkxZUdveU5idTZoNDhZOVo2NGV0WkFxV2ZOc01fVkU2bkwyWDczdU05dHliSW01TmFtZjdCRlcxWGZMZ3BfZzRJMUVIa2ZJTVdhcktoYTRteDTSAasBQVVfeXFMTVhCM1VrZExNUzI2NHVYQTZJbWZ2NGdhUzNjSE9iRjUyRU5MbF9EMHB6cFROVWZBTlVpMGxkMmN6eGlOcVI3Tnc3eERvaGZwSFVTZEZNcjdyaHhNNlJXaG5ERXppc1NRNFBWWW1HUzFJeXVhOE1Qc2k1S0Q1TnQ3bzFCY1dEdGk1U3F3TDJWU0lzUlFnVU5ldkdyaEhtaFFZelpfdkxWbTRuOC1F?oc=5",
      "domain": "scmp.com"
     },
     {
-     "title": "China reveals hardened military jet shelters that can withstand US bunker bombs",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHFGYWJoOFhLaDFvR1RuWHdIcEVsVGVxbC1VSURoOGpUZnhaUHI0R053WDd6dlJuMzFLejZNVHBuWU1DTTZOWnZrWUNNNkQzQmYyZTVfYVdPbTlMSzFkMkYyWGdyak1LUGZLeFpGTlhZLWwwX2luN21jcDBFSDJDNzNWcDdfS21WYUlIakhXV21JM29GOWVnRENYR2VrY0tzN0tlanFHdEIwWkNHa1l3VWN1OUhhYmdpbm5ERzF5VUVpN1Bmb1BRQWtJTdIBywFBVV95cUxOTHFGYWJoOFhLaDFvR1RuWHdIcEVsVGVxbC1VSURoOGpUZnhaUHI0R053WDd6dlJuMzFLejZNVHBuWU1DTTZOWnZrWUNNNkQzQmYyZTVfYVdPbTlMSzFkMkYyWGdyak1LUGZLeFpGTlhZLWwwX2luN21jcDBFSDJDNzNWcDdfS21WYUlIakhXV21JM29GOWVnRENYR2VrY0tzN0tlanFHdEIwWkNHa1l3VWN1OUhhYmdpbm5ERzF5VUVpN1Bmb1BRQWtJTQ?oc=5",
-     "domain": "amp.scmp.com"
+     "title": "U.S. stocks close mixed as tech shares rebound",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96S3FvOGEySlpDUmo2YUJPNzlvVlRtQWtFSHhETzNXTTdxU1ZnSkN4NF9OV3Q0ZkhoWVpKU3JySzBVZTA2S2UydWhKcXhYRGFUSnVxLUFkc0g4dnpRZXdZdE1VX1IyMkhXSmFGbjRBYWI4UnRUbkhnVkN6Ui0?oc=5",
+     "domain": "english.news.cn"
+    },
+    {
+     "title": "Profile: Gadi Eisenkot becomes Israel's new prime minister – what to expect",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWk0bnRrMWdGVW9MRlVldUlzdGEzaElrUHQ3YVRIN2JuNlNIR1dxVzJrc2E1NmNUSkk4TDl1UllNX2IwTkl2VUd6Sy05U2VXdHp0eXgwbFJlTVRsVXlrN3NTSGJodEJRTzY0RXc0RDJDZ2NqUXFsU0x2dG83c2xVMWYxNHg1QURTUTRsZXBEb3c5cExiZVZpYVVmbG5ZYUItbXR5Mzg1TTlpdTVQa0M1cGpENlNRdjRVTTlaUVQ2WHB0dklucDZCXw?oc=5",
+     "domain": "news.cgtn.com"
     }
    ],
    "error": false
@@ -132,8 +132,8 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
+     "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5",
      "domain": "aljazeera.com"
     },
     {
@@ -142,9 +142,9 @@
      "domain": "timesofisrael.com"
     },
     {
-     "title": "IMF says war taking ‘heavy toll’ on Iran economy, seaborne oil exports ‘at zero’",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaVUwRGRnSHlZdHJHdnJjRHg3WUN5dEdNSTVCa0VOWjVUMVV1Q1NfMjU0UGtYWkZyZTE0VUdReDRsbks2dS1XbVNHM3VDX1dXOVZfSXdyVDJ0ak9RTTFNQlNsbEUxb0hobFB2bEFqVXhRWkMwQ2VVSkhvRWdZSGVrbmhoNlY1NzZXVk9wZjdfRlJUTy1sTlhJRmR0c2F6RkRBSW5LaE1BdWJLNEVaZnFLWUlfQTI5RkI3M3kySUhzeXowdkhEQnVXWkd4VDRZNTDSAdQBQVVfeXFMTlctVXRLYjhReEE0MG4yd2k2eGdPTXh1VUlRMF9QXzJTY2J1Q2JUYlpqeUVBQVk4dk5zYThaWTQzelh3Y085ZmRMamtIaXJLWVd6R3FsVHlKZ1FOeVBoRU9OaFdrMDNDWU9vZEhwNTRIX0xZSW9Cc0pVTVZ2clpJOHBTZ3NtZVJra1FQZUlUU1BwRUJKeWVmNERxS1p6dzNSU2tzSHZQUUJzVkFhTFloR21KenZOYkJadklvUlZJY1o4X3Nqb2N0Z21Od19nejg3MEZOTk0?oc=5",
-     "domain": "english.alarabiya.net"
+     "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWF6cmtXZHVxWW93bkVPSTNtekF3Z0hCMF9TTlJoQ2drNjNlY0tEUi1DRmQ4ZWc4dExHTndFV2xEdE1CMm80Q0JOOGVpd2lPV3NnT1VzbDVIYXRDeTN5YW9aQ3V6RlJ0cmxTQkdQM0hIR2xPZ0xQYmFhZmY0SFZVU1lhSlprQ1pmWHo2SE1sWGRWenVxdjQ0QmhFR0x1QlRWVDNpLVVha0pzRFBlN1RmX09B0gG3AUFVX3lxTFBseTFwN2l3Q0hIbFJaLWM4SmZwWFpmQmdiZUJERG82Wm9jU3dpMl9oX1hWV2VwMzF6eWIyMEU2U3FMeWEzMnhVU3VXT2ZvNVJIN0VORFpUa0xlNHdaRGxqZ1R0ZkpuTUhBRUh5a1NxbFJ4Yy1oeGZSa0VwU1BRcXBPVlVyUXNTM1R0QWhrR2QxSUhOVE9RcVRlMmNSOFRuZGxkWnBNT2RKcURGTF9xX1hoSW15NVBtQQ?oc=5",
+     "domain": "aljazeera.com"
     }
    ],
    "error": false
@@ -156,14 +156,14 @@
    "tone": null,
    "headlines": [
     {
-     "title": "US House Blocks $1.15 Trillion Defence Bill Amid Iran War Dispute",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUVUMmY0SnJyaTNucUEtUjJEQmhvOGh2cEdjTXpRV1R5cHJSNEdXeVp6VXp6aUFRUXZkaDJfSG1CZmVVb0R6VGVfQ3RhQ2FkdHFIUmdSWHRMVVJFWXptYnBGVElUSE1hNHJnUUV0d3dHaXQ2WXJqOW9heXA4Z3dQOVlWUTdjRkdlRjl5eGFzR3hUU3VySUFTMjFMTFBUWUxHcDNwQzJWcFrSAbABQVVfeXFMTkRtTXlyUUU1VlZ6QnlzZU9ocWFYeU1qZFdnOFkyNGxjZVB4YVZCc1BPWHlaZFFFTXd3Z0tlWXFsUVc5MXFtdXV6Sk5zSVVkNjVWSmExVzhYS2hodGpsZzVtZXM0Q1l2V2NDQ2JNRDN2eFVncWtBRTZOYjBCQzBsa2lKM21mbHhZWVZUVXBxZDdrVHJPb3BkaVRrQ3NsamNSaTRkeFdBZUpENzlGT2V0Y18?oc=5",
-     "domain": "ndtv.com"
+     "title": "The war nobody talks about: How foreign powers are fuelling Sudan's bloodbath",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc3JMRGQteHloRVRBQkJqamNGQmVqVnF1NHF3SkFsN0p3VTUyVk5TeHptZmFKdER6RDhxTkZpNmdiRWNaT25zcWFJTWlESlFGY0EyNnNqWEJ1UVd5OG05NjBxR3hta1lNSlZKTFhJa2RZWnpFN09VTFU4MWJ1VkppWUZnQUVHcjRSRVp5WFV6RG5QVXVnVHRmWV9MQml1dDdMcHFhdEVMUUVHZUNfM2ljQ1psOWlBYm9ZZ3U0NlF2bkduQTI5b1ZrNy05Zl84UjF5ajQ4SG93d196ZUF2em1jQjlOd0V3U0VPTUwwLWln0gHzAUFVX3lxTFBaNlF0QmU2OUJFc3BvQUhJVENoNE5WVEc1MU1kdUE0a3JncjFpZUNyYU1DeWhOXzFQUzI4THBCVE9HMzFkOUJzb1dWT3pabXlZT0pra0duWmkzMkREdHZGNHVfUTVBVXFWOUJuSU5tS1VzY1VaOUwyMDROSWw5RHN1REo0S2I1bGpLNzJ4bXpBcFQ4cjdHN19fZGVKcnpIN3FRaHdZU3ZLSzI0cEFQZzQ2Z2h5VzNKY1F3UkdxZGJPN1l6STFxQlpoWW42b0Z2ZE9NdGt3cUE0cUNQMWEwQTF1bl82WG4yUWllcV95NDVmWk1FNA?oc=5",
+     "domain": "timesofindia.indiatimes.com"
     },
     {
-     "title": "The fall of 'King Bibi': How war, political divisions and October 7 cost Netanyahu power",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNemFvdHlFLW5oZ0s0Q2MxTEU5SWlxRWlNOVNrM1JCQWRNS05mXzd3cE0waGZTT0hjQzJvcmpzNXhxcWFCMkJiMk1zand1RlFUWWhKNl9LS2s0NXgteXdzMVRQMFlMcWlObmlucUtEcExpYjFaUnpUc2U1MDJFdEZfZzJZSHduMDVwYTlBcmo5aW5NZ0gtSG9RZExjcGM2S0QydldZY1RLS1BfMUIwVGI3VUgzOUZJNm1pNFNHWTJFbXJtaDBMdW41X01JTFQ4SzM3NTNFWExtMWxSWnhoRUZCaXlFYnFwZjd2TmIzQWJOc0NBclFoN01n0gH8AUFVX3lxTFBmYzRiSzJaaW13NTFTUnhSbmhLN05HLUhoZjNVS3poY05aYS13SkVETU91WVdKWXVIREpwOHVmUElyQlE5UklzYWVzVzlubjEzaHNWdHNqcmU0Y3JCWmJsWUNBMUM5bDRBVHd3dFJwOXpsZzlmaEgyUGd1TzVsay05T1oyRjBkVDY3c1VqWW9Yc0d2eEZmX2ZlQkRFUS1keE5DamxDY3B5czF0aU9FYmdKVjdBYnFFYXhRXzNCMWNRU1JSenVDc2hzNGVrTlo1OUVkWHV1VC1LNE9ZOTgyTEYyRnhZZUxhNnI1NEhTWXB6QzNTcE9FaG9IVXUzdg?oc=5",
-     "domain": "timesofindia.indiatimes.com"
+     "title": "Students Protest Across Iran Over University Closures Amid Energy Crisis",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFBNYjd4VXp1YjRUZGZVWE1XaURUdTVVWjVXNEV4QmNkcEdYRHJPbkxLUEp6Mm55Z082UUdFc1FIX0hIdGlfOFQyYU1SSTlidlF0U1JZMElPYWxoR2gyOWVsTFRDMy1KMlF5di1tR3NsSGVnakZwNmZVWlpmMFRTZDlFaWM5WWNsNjdMdTJmMVp1a3V3amwzRkRDQnJRYUVzN0hDYjlPcnZJSHl5dGZoaFdoTdIBuwFBVV95cUxPQ2hYd242dUN6NWpzYno1Y2lNOXRJOUdlUmVzVXVIOGtGenJILW1KOFRTT2R3SnJ5em1zZmo2NlZYZHllZVVWNjdEaV90dElGQTA0UkdMb1RGa25GaGVTWEd5RHltNk11NjBVcExhdEI4RzVKcTJlMG05LVFJTEhfbWhwQVV5Z05ERG1aVkRtUExwaVgyUUxCT3lOTldjRl9ZMmN6bVNKMVo2Q2VkaldTRmFyNW9xZjZHTWNZ?oc=5",
+     "domain": "ndtv.com"
     },
     {
      "title": "The Hindu: Latest News today from India and the World, Breaking news, Top Headlines and Trending News Videos.",
@@ -175,13 +175,13 @@
   },
   {
    "name": "Africa",
-   "count": 3,
+   "count": 7,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Explainer: The challenges awaiting Israel's Eisenkot",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTcyM2MxNDZMSXhTd3pvSV9RVjZqdTZaYUlVSnROQXM1dlFCU0V3S2pHVW56Sl9waDc1aTNLZDA3dlNILTc3ZjFYdVA1eVA3WFFUem12bFNmdElOOEVvdW9DVlBlMl91S0w5WVRaMjduNGZTYWRKLXdsVlp5MFBMTFRNb2NnN0JCcjhWWFgzS01xUTg?oc=5",
+     "title": "Finance and Markets",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50ZVBaWUNJbFRQLVVUUE5fTERFNFUwUU11RWVSRWcxNDRMX1UxbXJINmxCOVZfblVlcU4xSDdUZEVoekMzOUdWTk5acHBDRVNxaF96VFZ5SlBJT19NYnBZdG1ZcVVVaU0?oc=5",
      "domain": "nation.africa"
     },
     {
@@ -190,9 +190,9 @@
      "domain": "news24.com"
     },
     {
-     "title": "Israel’s Eisenkot ousts Netanyahu, takes power with fragile new government",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWVQUm9UcEFHcmVuOVY4Z3YzcWJuejI0eG9GQlIyWHVtVW9DRm9WeFRxa1hwaUFTVzdHeTBRUS0xZ09VM2lub2dFU0lDUUZpMEF2NGdZMXg1NEs1MzFmOTlsUkJWRVFKTmRLTVlZWXVibkFVQmtJZ1pKTUIyQTZITEJkOXA1eEsxWl9sWHZNb1ZKckcwWVpRcHNMb1JOMDZJano2dWpFNmNKaHNaYk56Ug?oc=5",
-     "domain": "news24.com"
+     "title": "Israel’s Eisenkot vows to boost military, meets Netanyahu on 1st day in power",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZzIyN3JUUlhZV0p2Q3pHbFU0bzJvV1dIeWQ3bXlGd0FyLUQ4eUt6QVRxSkhWVVU2RlVibzJBdExTTlpFVmNzUzhtcUtQVnJDLU5vM2w3OWxfMUwwNkZZUm1TVnNKY1lZVVZ3SUJBQzRzQVNsTGhFdzRsOHRYazc0a05jN190bmYzV01vT2E4YkZ1M241NExjMlZ0M3FaWXZCcXRkWC1ubXROVExOQ25Ca2h4MTdmYk9KNGpVRVdhejd6anVUX0NwMHpaeWQ?oc=5",
+     "domain": "premiumtimesng.com"
     }
    ],
    "error": false
@@ -207,7 +207,7 @@
   }
  ],
  "framing": {
-  "text": "UK and US coverage emphasises oil prices and war powers legislation respectively, with the UK focusing on economic impacts and the US on congressional efforts to constrain presidential authority. Middle East reporting stresses economic damage to Iran and shipping disruptions in the Hormuz Strait. Europe highlights geopolitical connections between conflicts, whilst Russia and China cover military developments tangentially. Africa and Latin America show minimal coverage, with Africa primarily reporting Israeli political changes rather than Iran-focused content. Latin America has no detected coverage.",
+  "text": "The UK emphasises economic impacts, particularly oil prices and domestic inflation. The US focuses on political and legal consequences, including nuclear concerns and criminal liability. Europe and the Middle East stress diplomatic repositioning and maritime tensions, particularly regarding the Hormuz Strait. Russia, China, and India provide minimal coverage, while Africa and Latin America have almost none. Regional outlets diverge significantly on whether to frame this primarily as an energy crisis, geopolitical confrontation, or domestic political issue.",
   "model": "claude-haiku-4-5"
  }
 }
