@@ -1,19 +1,14 @@
 {
- "generated": "2026-12-12T09:42:18Z",
+ "generated": "2026-12-13T04:34:46Z",
  "window": "last 48 hours",
  "source": "Google News",
  "countries": {
   "Afghanistan": {
    "headlines": [
     {
-     "title": "Pakistan Claims 25 Terror Groups Operate in Afghanistan",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tUUhublZ4c3J3S295dnpySVFhSWd4cmJjSjJEcmttUXlJTmwteERQMFY4U2pqb2puZ1NJRnR3OWx4TVZITE96aVM5eHE5VEE?oc=5",
-     "source": "thekabultribune.com"
-    },
-    {
-     "title": "Satellite study reveals growth in tree cover in Afghanistan despite decades of conflict",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tYmVKNVF4U0hnLUlEZXNOWkFNLW5hWEk1WE5CRkVwbzBOdXN1ZkZhRGQ2REFKdDlIQUh4ZG9zYS1iQTZCQ0NJQ0hR?oc=5",
-     "source": "The University of Aberdeen"
+     "title": "The World Left Afghanistan. Pakistan Inherited the War.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkwxeWJCbWQwQ2FSTUI3VW40NWYzLXZIUnp4TnVkZlRzdzhMZTQ2eWQ1cGxhWTF5Mzl5N2x2ZnpJOUVzOHQxejFOWURYZWtRVGZvcW5YblZPZVVOak5uajNzZFpBblE1Y1RRcUhkaHN1MlJMdVNzcmlqTDYxTzVIMWk1TkdRNFlfVlNsSHlpZjctWFgzYW9aWmVQTnNuR0V1Y285ckczWGE3SmZFTUxkR1c4VTN4d3pv?oc=5",
+     "source": "RealClearWorld"
     },
     {
      "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
@@ -21,9 +16,14 @@
      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Part II and Final: Security as a Concept Beyond War: Legal and Social Dimensions of Human Security in Afghanistan",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbEdKcmp5dkZEV2tHSXdkTzNZQ21SaHhNb0N6cGp1R3lub1BJaUhrcDh5TGxzQUhOR212NEVtaW03YkVzNklBNVBpcHh5YVgwOUVTT0M0ek5lX3hENm4zX0hLemdPX2lNeTBWN0FRMzJYVS1JQ29meDBXbUhPeGpncmtCc2EyN2EzNzMwV1VyUVYwME9Oc0xNRUtCZDQ4Ulo5S0JDeS1uSFNTenMxVm5YMnBkbGRiZW9McGNpb2dpSGxfUXZ4R0g3SjdnYW9wWG8?oc=5",
-     "source": "8AM Media"
+     "title": "Satellite study reveals growth in tree cover in Afghanistan despite decades of conflict",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckg0dWdTdE1TYkxrYld5YnVEaHREazNLdndYQWRmb0d0d3JBcDNuU1ZsTFhDR2hQaGxWRXllXzdnRThLR18tSEpiUUd0V1l0TE5DWlI2bkpGTy10M1NJdWFjNG44TFdOU1R2b2hGTzdBdzRTckNPazd3MHN3RnVUc3BqblR4VTBPR1dFZnZtdE9RZFpfZkllTzJBNFFnNUEtdzlXdGdtM2VPZV9wSWNhSy1OMU9leVNJc0hFZkd4T3g?oc=5",
+     "source": "Aberdeen & Grampian Chamber of Commerce"
+    },
+    {
+     "title": "How the US Weaponized Feminism for War in Afghanistan",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUFQWllqTzExeS0yMjJGUnF0cFp5YWwxdlJiTWswdlN2VTM0YjdwMlRKbTEyclctMldmSWtGRkI3cmpyZE5uWlRtVmt0WTFwVDN3ZzNXX2tRY0ZoNDF4ZURtSkM1QVJUZmZWMkl2TVVWb1JJeFA3dHBDcjFiWUlPWktjM18?oc=5",
+     "source": "CODEPINK - Women for Peace"
     }
    ]
   },
@@ -31,7 +31,13 @@
    "headlines": []
   },
   "Benin": {
-   "headlines": []
+   "headlines": [
+    {
+     "title": "Benin – 10 criminals neutralized, war materials seized by the police",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWJqNlU4ZnlzbEU1SWUxWEp3WFFQRmxvMml1cG5kdFQtdDRMUnB6X0JqVjJhR1JfTVlPS0E3ZXFaWUNUT2R5dzBBbWNPaUNwTllHR2o5c29ReHhrYzI5RENUeHVpX1BQS1BMRkR6ektNU0p0QlNQQlBQWVNrcTNjNWF3OFhRUUVTM1dVVUxIeDdkWkdmOEsw?oc=5",
+     "source": "beninwebtv.com"
+    }
+   ]
   },
   "Burkina Faso": {
    "headlines": [
@@ -41,43 +47,33 @@
      "source": "Defense Express"
     },
     {
-     "title": "Ghana will not abandon Burkina Faso despite terrorist attack on tomato traders – Mahama",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BODdJeV9DM2VGWnZDaGdZVVZZTXZWLVZ1X01CYlJsSmtqWi1UUWhOMERFVkJmTW9aM2JNSU5IbXFUaGRVVXBIVko3ZTFlZWhLcUVxOWUwSWFfMTh3a2lvRW1Ed0djcUFQTEx3?oc=5",
-     "source": "GBC Ghana Online"
-    },
-    {
-     "title": "Mahama urges Ghana-Burkina Faso cooperation against terrorism after eight Ghanaian traders killed in Titao",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMjFHQ2dTYVJFZV9pYnVHX2RCNWp4SlUtbVZBLTQzcVU4Q3AxaVI2SjNSVkRUOC1UbTgzTTFKZldhMnpDbTJEdDVqOHV0a1prYmx6bXI3bDhNMmhTanRUX3gyWnpUNWpWZG91NzhLOWp5WGNXMHlmTDEzdDU0bXY1QnZFUTBWa3ZFTlRNSDNfbXhvN0lpTGQ2NWhCU1hHR2pYc3hreVZ1Y2N1Y0FvU2FkRF9qWjkwNHlqc0lhLTFlQlBzVjExUnBpWDY3WXBMMVVK?oc=5",
-     "source": "MyJoyOnline"
+     "title": "'Missiles aimed, guns loaded': Burkina Faso leader Traore warns neighbors hosting foreign bases | Videos",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQnhMbHE0ZnhkQjFOaEUyNVZRYVNZenpnalRDbldTREVhWTY4TzRkNGhZNU5UaGdIQVBKZGxLTVdCLXJPamw0UFdseDRqMzJHRlN0d1RMdGdBUFE1RUdUaG1NeW91OS1ORjBRekdNSHZmVEdpYVRKY0c3Q1B0clRlX3p4MWp1bjlfWEZzc3JlTG9vYzdjb1RWYi1MX0g4VjI4VGxRbldPN2xfWGZtMk9tZlI0TUFKbDkycGYxYkw0WHJSdThTZHVfdWJWNTUwWFZHUE41X2FTOUVQWjYydU15YzYxZWHSAeoBQVVfeXFMT2RHSVhUSnllZjNOeV9OZkxQUjVPRVluZHMxcjhzQ044S2RQanIxQ2V2Yndod1QxX2pBUmF1N214d1RmdjZ6YjJDSWNZenE4dWVjMkpxQldmOFRUVWxkb3IyZ3puYnRMSkhXVERoY0hBSHJubFFaUDBIV2c5c29OeVhualFOUjNpOXAyaVVoU25uTGJnZTc3c2s4Yzlzb294cmJEVHhVdFZHWGJidzJzNnI3V2FmejE1YVc0UVVkX1FVYjlERzI2a1VjbS1yYzAtVmk4U3B6djJnSTNpaFVJTXhxT2JoUzMybDhn?oc=5",
+     "source": "Hindustan Times"
     },
     {
      "title": "President Mahama pledges Ghana's unwavering solidarity with Burkina Faso against terrorism",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFAyMjg0LTRjZjBMUDRoVncyemhkSDlLWUhKSndCMUlJOXR0aDJsTm80UWozTmF4TENPVHBvMkpBNzJfQjBSZjJ4cGdGdjl6dTBPelM2YldhdkRYM3BlOENWY3E3LUhvNjlLRHBKdzJxcVNIaWZicE02RjBLUk1ZcHBwZVhWQWVYRnFqbTBzYldZenRPQXVFbkhseExuUDliSnZFMkNkblBKdllpSEVLb3dfUERQSnBi?oc=5",
      "source": "Ghana News Agency"
+    },
+    {
+     "title": "Prez Mahama says Ghana will not abandon Burkina Faso in the fight against terrorism",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96QnJxTGdnellDY19GWW41OUw3Z190OTR1RXBweS02clJNWjl6QTgtdlJ3cVVLWEoyMGR0by1iMzQ2WEh1RlVaajVnRl9paGJJUWZ2YUp5N0xDamdaamdYZjR5b09MSHQyRU1HZTFwOVdGWEI3ZVJGcnUtcUtIbkk?oc=5",
+     "source": "3News"
     }
    ]
   },
   "Cambodia": {
    "headlines": [
     {
-     "title": "From Cambodia’s War to a Future Hope",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlhemlfX1FYNGl1MUxkX1E0aWtRYmdWUUlLaTF0RWtZalhXZzMwWklLWTZGd0UxbDRKV1BSOHR5SS1WczF1OFJ1T0NLMTJISlEzbnV3TXg0NzFOUzRybVZFMTIxUWFQRWplb1NSR1RZZW04R1NidHN0UEl6Uk96ZEVB?oc=5",
-     "source": "Samaritan's Purse"
+     "title": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aRDBsQWlfbElTa0s5MlhtbmN5eVdPU0xJYTYwTEhxNGk0bVF2b2txWXZTTkhPWHNFTGEyelBkR1paWXpQZEsyOTg1UmJ5R0tiUVJZdVkyT09UM3pJZ010UnB0OA?oc=5",
+     "source": "Nation Thailand"
     },
     {
      "title": "PM Hun Manet: Cambodia supports UNCLOS talks, rejects suspending maritime conciliation",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlIwdDdad2J4cWNheC1tdTdhcl9WSnZzZFdTb1ROMDg0YjFNTjRHUl9oV1k0OENEa3pnX1dBa0dWWlIzMXh3ZmktcFU0NU1BNmE1cUFfQUJWb0lGZzVqR01DUWdISnNwVVNOem9yWk1kamhFZ01Rbnd5aGM0cE5qVlZkaC10UlE4SERzUWNRS3F4ZkFlSTJjTDhNd3VkTWxUUklMSEMtbnhkRlNOYWNZQTE0c05iWFNrOTd6aWJGUDRhZw?oc=5",
      "source": "Khmer Times"
-    },
-    {
-     "title": "Cambodia seeks Russia’s help to repatriate men trafficked into war",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlFBbE9HZ1RfS1licGlPa0FwMGEteGotSUp6YzBNZ1BDeHdRTmpueFZnYmxfRi02NUlUd0RsbHdpdUNMQ2FrcEQxeEJ2dXk2R1JURkhpZnZrdlFzVk9FMk5vYzZrQ084dS1XbzNBT0VKZ0ZycUJPb3VZbUx6RldHUjNtakFpYl9PelpqMmI2MHdqd1pqOV9fTFJNMFV3emFTRXlQSDZwTDA?oc=5",
-     "source": "Khmer Times"
-    },
-    {
-     "title": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aRDBsQWlfbElTa0s5MlhtbmN5eVdPU0xJYTYwTEhxNGk0bVF2b2txWXZTTkhPWHNFTGEyelBkR1paWXpQZEsyOTg1UmJ5R0tiUVJZdVkyT09UM3pJZ010UnB0OA?oc=5",
-     "source": "Nation Thailand"
     }
    ]
   },
@@ -108,9 +104,33 @@
      "source": "Arab News"
     },
     {
-     "title": "Car bomb kills Ukrainian general in centre of Kyiv",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LQW0wMzMxVnpYeGNycjlZblJBOEZoNnA0V2NIem5FTldrRHVQcFlxdGhQNDRhSUo3eGRZc2tHWTJxYnFZUm92UVhPNkNJcFE?oc=5",
-     "source": "The New Nation"
+     "title": "Lt Gen Nyone Says Goodbye By Buffalo Reporter Birao , Central African Republic After three and a half years of leading from the front in one of the world's most difficult missions, MINUSCA Force Comma",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcll5czB2UUcwTG1SVU1QNEh2dzJqU3RqbXBEUmZzWDJIR3AzdFdNSW1Sb3N0RXBBa3llTy1ZSGN0Mlp6eFNobUc3cjc5X01TUmFEbzYyUUxCUnJYSVZJSW9EVmxEZjJDUWZ2R2JLem1nUTRXT2dqeg?oc=5",
+     "source": "Facebook"
+    }
+   ]
+  },
+  "Chad": {
+   "headlines": [
+    {
+     "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0YydHpZMFZJT2N2Rm1LZ0NLMW5uWkhmNTMwOEEyVHBrNVN4VUx0UXpjcUJjZURGNHk1OExnRWkydHRKa1dNdmlhY2NMR1QwNlg4RlNKd2Uxa2lkbGZvTDl1c1dmZTJ5dlc2emUyVDBETHBKVFRPR3FoUlQ1bTVHNmZMblVVTG53RVJKQm9YTVFsV0FLV0dhWlZVTWxYR2F3Vlg3bDdieHlSVnfSAbABQVVfeXFMUEFLZEFxWEpMd0JJOGtFTVprdTE1SXRSNU1pMXRfdmppcXF6aTZUa09KeDI3RWJLbWxnME05cHBSeVBlVjBhdVRabG91bzNUamNadVhFNkQ1amxvbk9aWHZHSi1JeGdUYWw1dWJIQU5QcUI4MlRNZjk0cUZxdk0zeWFpYjBhZmlhdXlnRDRVMW41RXdEY0hWUVItOHNOU0JidHM3cENMdXl5V1hGZVlSUEg?oc=5",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Sudan War Strains Chad as Armed Groups Step Up Attacks",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVZOZU1LWk5pNDZzUWRFU2ZBRDR0bG5VWGVJZnU1VnFWdjhtUUo5MUFrSGE3aC05X0tVd0pvSmRvcUhkQzM4UXBaQ2pKcUpabnpRV0VxcnlNanl4Q3EtWEpjeUlib185dWM2eGdqOS1xUlBXdE8tYWdXSXRqVTBCdVA2ZU4yOWRiSGc?oc=5",
+     "source": "Mirage News"
+    },
+    {
+     "title": "Attack kills at least 10 traders in Chad",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNXpON3o1MVpWdVhDYTJkSjRVeGs3Szdkc2c4bWI5Vl9WZndDcHhLczA4elFpbU5hQVRvSGFKbVk4NEVGMWRvVUVyT0kzQWlsQnQ5dnp6TDNremtXWkhIZW9ibnpWa3F4V1hjRENoYlJ4WE1EWFE?oc=5",
+     "source": "Macau Business"
+    },
+    {
+     "title": "Billions in public money, secret talks and Gáspár Orbán: new details emerge of Hungary’s mysterious Chad mission",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Gc2xBbTJlbVJQaVVmRWtTdjlCMUtoOFp2TXZrNUVYZkIwc09SczJmaW5jcnhyRC1BU1ZVTEVsMmZ1NVU3RHVZbjFFMWZKWEpzTWpSRFI5ZThyVFN0ZWRaUGcxeDFTaXdEMXM5X1pLQ0FoclhHdllTSjFnNUtNMDA?oc=5",
+     "source": "Daily News Hungary"
     }
    ]
   },
@@ -122,9 +142,9 @@
      "source": "The Guardian"
     },
     {
-     "title": "Colombia president offers bounty for FARC dissident after attack",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlWdFdiTHNJam11NTRvU3hnbm40ZTlEaE1RZktPM0xGWnBKY3N6MTVVZk1zY0N3WmgyTmRGWU5sU2RwYmloZlpfTHFrOFItVDd4WWp5OF9hTmpVdFJ6TGdKOU9FbTNDUUFDaWY3c1J0VnBiX2paOXZUdHh2Z19nV0lIUUJ6ZWJWMmhuUlZILU9HTW1RWVJ5cQ?oc=5",
-     "source": "IntelliNews"
+     "title": "Colombia president says he escaped attempted drone attack",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUa19rTEZja283VFpKSWtCSWJPcnlGWUMwWGZ5dWhENmRGc085b0NVMXhYUzdBZjVLSjRianRPY25ia0I1a0xXUW9UMGxLV21GemZ0eDBZR0Y?oc=5",
+     "source": "TRT World"
     },
     {
      "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
@@ -132,9 +152,9 @@
      "source": "Al Jazeera"
     },
     {
-     "title": "Colombia Hunts for Suspects in Drone Attack on President",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXdHQTlORGhaVVU1eHhiM3FTRjZpb0JYbFp2WWFOR0dVX0Fmelo3U0I5NV9aNUlJQjZXZG1Wd0Q0WVNNeWh1U3pNNWdYby14OGxyUWlOaktmSGpaclBnbG8yXzdPX0NJTjZNVm4zS3lkbmpCM3JzSG5iV1VoMXhwdnlabERtVkxMTjdScXpyZmZESk1qSFNma1RWbThCOUlmd0E?oc=5",
-     "source": "WSJ"
+     "title": "Colombia president offers bounty for FARC dissident after attack",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnlWdFdiTHNJam11NTRvU3hnbm40ZTlEaE1RZktPM0xGWnBKY3N6MTVVZk1zY0N3WmgyTmRGWU5sU2RwYmloZlpfTHFrOFItVDd4WWp5OF9hTmpVdFJ6TGdKOU9FbTNDUUFDaWY3c1J0VnBiX2paOXZUdHh2Z19nV0lIUUJ6ZWJWMmhuUlZILU9HTW1RWVJ5cQ?oc=5",
+     "source": "IntelliNews"
     }
    ]
   },
@@ -144,24 +164,24 @@
   "DR Congo": {
    "headlines": [
     {
-     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FMm04SkdfTFVjU1M4NUNhaDRfWHZqb0VLZjQwU3l6ZVJrYW9VQkZacS0zeGxJWnVWU0pIS1NkTU56UHA3SE1FQk42YkpaQmFSbnZmMlBzMA?oc=5",
-     "source": "UN News"
-    },
-    {
      "title": "New Fighting in DR Congo Renews Concerns for Protection of Civilians",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd200d09RVDhTUG9nQW9aZkFWVDdWeWJGZVc0RUN0V2FQaFhMT29rYVY4eFRDaDFzVXYyLXVOakZfanZaQ3Z0QWpwTzdzaW9sLTFqS2d6YUhJdzg2Z0ZoNWdkSldsUUVxeGVsSHlDLVNuZmFsbDB3WlNLZVNOZXJ5ZzhVRVJFZ2hiR0RFdHIwdVR0SXotMXZibGZIa1lVaGU0WWRpLTd4cw?oc=5",
      "source": "Human Rights Watch"
     },
     {
-     "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcnRDZmhNeTNETVc4aWROMDNwTkdNcTV5akN5eFJjUFRuaV83Z3puWHhYMmRlSHhCLTFtM3BhV0luSEZqbFl1X3dlcWVyVXVXTlBnZVRZS01HUG8?oc=5",
-     "source": "BBC"
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FMm04SkdfTFVjU1M4NUNhaDRfWHZqb0VLZjQwU3l6ZVJrYW9VQkZacS0zeGxJWnVWU0pIS1NkTU56UHA3SE1FQk42YkpaQmFSbnZmMlBzMA?oc=5",
+     "source": "UN News"
     },
     {
      "title": "Feature: In eastern DR Congo, shelling brings war to civilians' doorsteps",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZbGRGU01PTFFFWmNZc1R5U0tXOFdMdk9yV0xKMGQzUFVHMnFPZUJzaWtvaXlOM0pDQ3FaZTVrUmdtLTd3dzFDSjIzaEw2MV9Na3I3MlotNlRNMGlEVmtJZUE1WmhhcGNKNjhEZWxUOXFmR3BvZktTVkdWelY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RVHRGT3JrS01EM3VZOWZjbkJicVpIRWNDcTAtS0Zral92Y0VuVU9BWTAzci1vZDVFRU85SHBlRGFXVUhPdWhDMEJTRW1zSFZTbUxRYXNSSXltSzNSd3ZPMkVrb2MwRFNfM0JSVkZaNWJLOWhjSTJtaFgyYkM?oc=5",
      "source": "Xinhua"
+    },
+    {
+     "title": "Fresh fighting in DR Congo raises fears of civilian attacks after M23 launches new offensive",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmlxNl8wMURMUTlmRk9pemFYa3ZFbHd2OTdrWW1QZHVOMXFNTnZyS2M4aW84QVpKeDBKbWtKNG5GTjhSdmwzSjdnS0k3RnNRdFFwQ3NfOVdpRUJlZ19PWm5QZFBQU29WMThMZDBGdFEzSkpvTzk3NThycU02OW1MNHRQRnhuVC1QTTNJUWhKZWwxUGFCckJrQjRGaDhZbzJGMnctaUdVaEdfQlU3MFhfM0ZFSVRVOG8?oc=5",
+     "source": "Peoples Gazette Nigeria"
     }
    ]
   },
@@ -178,23 +198,23 @@
      "source": "Human Rights Watch"
     },
     {
-     "title": "Sudan’s War Is Bringing Egypt and Ethiopia’s Rivalry Into Dangerous Proximity",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFR4NjVVNEFrb3pGUjZaQzMyRDAteEk1Z0hMLXNmS3REeTh1VkVpUjR3Z0hoUVFxTlh3Rkt6WUtXZlZkOFVXeHo5NjRoVE4yNWN6alI3bjZsUGpSZ1pROHl1ZmVpRHN3TkNSakM2UXlxZ2lMS0N1Ym5laGk4cUN1Ull6UTNTTTMweFNvVW16QXJ6M0JjSkFJc29YeUtmTnFQRGdscDFmSWE4dkht?oc=5",
-     "source": "The Times of Israel"
+     "title": "Ethiopian army shelling of Tigray towns should be investigated as a war crime, HRW says",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDI3OGxoUnZyVlFwZ01lbWUyQk00dzQ5U2VZckhtaFk1a0h6M2thaHVnS0l0Tk1uWTdvaHlXb0VfYlBWa2ZvLWJEV2NIaldRVzBUd3hqeFdCTkNCYTNqa29HdHdSVkc0WkI1NmFmTFYtWkF4N1hPcnRhRk1oeWZkYkNnM2hSMmpDYmlRTEVYaGNnZlpqWVVwN3N5ZVBQdE5SYWpCamF0SzNKMTZDYTRNVk00aWxKVlVBLVF0ZS1ULXVwUE56T2c?oc=5",
+     "source": "Reuters"
     },
     {
-     "title": "Sudan Deploys Troops to Ethiopia Border Amid RSF Build-Up Claims",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLS0zQy1YT1R2WWpTUGJkeXQ4TE5kQTc5OXl0eVRyY3dyMzVYVTRTTjRoUE5RTEFTZTB1NEpqMW10RlF5TXpfUjQ4U2ZtbEZZN0lvWmxBLUdFaHpCbWVfRl9WWS1zY28yQnZ0dmhpWS0zdnZNUmdsSHFQam5YZXRjXzRVTkVCNVZXbl9VcU5IdzloMUtqbFVzTDJmX3pIWkFq?oc=5",
-     "source": "DNE Africa"
+     "title": "#Video_News:- :#Fitch warns renewed #Ethiopia conflict threatens regional stability, creditor relations as it rates proposed $880 million bond watch",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNemVMd2ZpYkFTQkRnQmNJVzlmcmlUWUxINnVzQXFjX2VaTzRIWXVHR19zQnZhSkgzYmRycmt0dVhQQ2tkSnp2TUtqYU53b05iZVdNcXZHYmJlWGs4NGJtWVg0Szh0QXdWWVRfSklMeHktRWVkUVBpQUx1cW5SUjV0dDcyNUxIak9HZWJUOUdpRFhTVGViRXpya09Ha0RTRkZsMkdPaEVOUHNvbHRLTW1qTjNTNHh4ZUtyM3A3alFNaGtnMTdMNWNmQXplVm5KUWlDbkhpZldVRGFvSWY0T2s1Tg?oc=5",
+     "source": "Facebook"
     }
    ]
   },
   "Haiti": {
    "headlines": [
     {
-     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONTBTem1yaXBsQ1FNX3l1bkJFQVZQNXk3XzJCMS1jYzQzdkdieHRNa3B3OHI2MzRZTUtaT0hCZnB2TkU5azF3MnRyanpwa2lXVk5xbzRSZWhFVi0zUUJjN1Y2SzVQVnpvNjU2YURSNDFQUEpSQzNmVmlFT1dCNTdUVnEtcjZoUjNHZ3RITnNER2JjYVlYLVFJ?oc=5",
-     "source": "The Guardian"
+     "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2Z0OXZmazFNWVFyTFNhcEhKVjA5T1JpM09jYzNqbzFBV0pVb1l0ck56bEduNVNScXpJc292REpQSVRQXzBaWU5WMXVzZkhJTGRDTHVUUW03d3RtRmVLQTdmQ0ZrX0tRdWJNUzBxSFBwOEdWSktCcmVzZkRUZm1OMUhLRVh3emUxMHBvV2xZejh3Sm9HaTRuX1FBNNIBmwFBVV95cUxPelV6SjZjT0ZTOGF1V05xVG5BQWZfdWQyM0RkdkRJWGluTG8xMGNNVnc5ZXlqMGlnYmpUR1oxQ3RVR0FkMkJLcnNralRVWlVfajd3Y2w5NjdtNVZ0NDdYdy1hMy1Jcmoydm5qTkc2d19SYjJfT2pFaGFOdThJVDZ1T1hlbHNSTlZJNVJHbmhIYnZneEVTYkVnWUl5Yw?oc=5",
+     "source": "DW.com"
     },
     {
      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
@@ -202,38 +222,38 @@
      "source": "UN News"
     },
     {
-     "title": "SL completes Haiti troop deployment",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kU1VBeHVkYXVkbEtNNDhpVXRGR1lWQ3Zla1EzU3ZwcGhGQ18tYVN2VzM5MXJNU3VHN21fN3JSVjJoUFkwajFnMkQ0amlQZUh4N0pIVHJWSDU5TU42dXA0eXJ1WEc?oc=5",
-     "source": "Island.lk"
+     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVpN0dSM21FdjZQMXVzYU92elYxLXh1S3UzSlN1R0J0VnRSMFBDYzhnZGw4RXZyRW9oMGtJb0tFVk5xSWVDM0NBS09oUGpZQ3lNeUFMYWZteGpZWW0waW04ODlvam5wRWhRUm5hS1NrejhxMWFrSU5CLU9VeTdWOVVfVHd5eFdZYVltR0FRNnZLcV83THBpSF85NzA?oc=5",
+     "source": "Texarkana Gazette"
     },
     {
-     "title": "Trapped by the anti-gang offensive in Haiti, hundreds of residents flee the fighting",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRW5FSWRTMXRBbmcxLUxVQWxzb085SEZMWUlkZVlfLUtySWhtTWZEMlFxQVRPOFotZXpLWGZMZWFNbTJ3RGpBWFdCYVRXZ3FBN1lLMW5xa3RMOVZBVC1fZGVCLUxiNWNxcVdCbEV6eWlNTm1aaEd5TGY4WnZDaXlyazJWYTQ2OUhxa2QwVTBkemJaTTE1OGk5cnNPOXpNSGlVaC1vMEVVaGU2RFRVUkhHZUI2anZ1QQ?oc=5",
-     "source": "Le Temps"
+     "title": "Haiti: UN chief condemns Haiti attack that killed 47",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzIxVUpqcEhHREh5a1ZpcU5Hb2N3QU1sS1M0NVl4eC1tdXRtdDNlckRlN0ExSFJCRDcwUGNrS1NSdEExWlFGQ3g2WkRtd1U1X1VZa05POEZiY3IyaGFpZ0UxeUFCaS1rZy0tMFp5QUxyRW9GTG9aLWhKWVA0aS1RNWgteEhWMTRKYnNvb9IBjAFBVV95cUxPZjFwRThxb0hBQWlzVjVpYmp2a3BWckRvcklLd0k3WnJJYk1lVmowN3dESXhqRjlrUEp2aHN5UHJGUjNyLWZ1c2ZjeUZIZ25zdmloMHVIVE9FWnFzWWVrSnZMenJ0TGxiTDRFZHZMVzJTS1dXY0kzMlNaRldjeENNbjUxTTdUMlM3Sml6dQ?oc=5",
+     "source": "DW.com"
     }
    ]
   },
   "India": {
    "headlines": [
     {
-     "title": "What the Global South can learn from India’s war on poverty",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ294UTlyajA1TGR4eG9mdGl2bG03eUpSWWZldU0tN1AyS2hfNHpkMzBFRkl2Si1JNS1kSmZkbkx2emFPS1l4elRwQ1pPc0FzZ3RXMldfcUZMNDFseWx6aGk0YThnU3o4Z2hvbEJnaWtNSzFPYmRyamxocHM5YzJocUlpSnBGd2JqcnlVbQ?oc=5",
-     "source": "The National"
+     "title": "Iran War Raised India's LNG Risk. Can Canada Fill The Energy Gap?",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHpFeFhkZkhWTTNlTFBEdEhIZzV0cnVibndlTVUwTGxKcGNyNjBmTW1MSjktNDhkcjUxcXgzNGllYmZuWTVwbjk1emhOckM3d1g4Z1IxdFFuQXp2dnJTei03alI0b1ptQnJ1dHFXWVFkWER3NmNqeVN2Y2Fnb3htNGdtYVdnYTQtSDRUd21zYUFJZkR0eGE4S3puTHFmdVlUSlZkUlFoVDhUdldQSmhlWEY0SEhiTDJRNTRIcXpuV01XenZ3cGpyb0pYTWZQd9IB1gFBVV95cUxOOHZkelRzcDBTcVhCUW9pZXNtZHUtUzFNSkNicjhHdE9xSWJGbVB3OFFvdHk1Q1BOZTUtNTZ3S01KeU5yVjYxNUJhdVdaVkJHMlVPWTE4X2pkX0xzR2ZUSV9nbF8zdDQtOHB5SnZSbkFQY3ZtQzQ4UmhmaWlwd2hMSnM4UjJlSnRpTlBDelk3c3JqWmY5enV2M2l2aldTWjdPS3A4a1N6SDVPZFV3UnBEYkR3aFlHVTItc2FibnhhT201cHAwSk8zdFhwMUpibURtTFJOS09B?oc=5",
+     "source": "NDTV"
     },
     {
-     "title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXpxWVV2dUhVM0V1elJLYndseWY4QlhLQVpaS1g3djYtU3JnWXlFMVMzclRYcVVza3NIanMxV096WDRhRXY3YlBaOU5PeGF5LWZvbTZzSmhLNURpUkFjcFRLT2ROSmVJWFBBQWVhVzN6UkduT2ppZmQ4LVdQUXhJdlRpbzE3NWtjYzN2ZUx1dmpPZUZYQU5QOEVqTWJlMUU2WV9TbG1xUHo4WTN5bjM00gG0AUFVX3lxTFBhNFdUcDFoZUxDM1JGWUVOOTViZnJIYXdTSEwxczdtWWtETTFsRHMtX3dNeUp0TVE0MHhGY2h3MFJfcFJXcVNZYW5BbEVWdnVyS3FOcjRqMFp3cmo1TllhRjhlQ2RjS1ZGV2lNbm41MENUTExHWkZiR0dXMTlhWUh0NTh5c3k1WlI2ejJUckRlSEpDblM0V3BhWVVWc1B3TGs5Y0lMX2ZoeUpDaE5IX2Q0TWZUZQ?oc=5",
-     "source": "Al Jazeera"
+     "title": "Trump's tariff war fuels Canada’s reset with India",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemw1TW9uaUd5alp2eHdFdXJ1U2J4REMwd1hSbFdCVDBIQXhpOWg1N1hLZ3E2N0ZDTnJwNGpGVHhRek0wYmFkWk1RTnhWM2xKakEzZXJLal9CVzRzR04zT3VqUnJnTmJyRks5NlpfQlZ4T2pSZUVLWFNodkFrMGVCaXl3ZXJIbFI2N2QtSFNpM3BYZw?oc=5",
+     "source": "Politico"
     },
     {
-     "title": "India rejects Pakistan’s baseless allegations regarding attack in Balochistan: MEA",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFFqd2hidmtZOGVCTnFybTY1WkdBeGxHcW9SSHgxS0xZUXVseGJLZHJGaktFd2RTeHFMZGtYcmFjM290blpFVjQwd0JwQ011QnBSZFg5LS1RV0h5OGZHMFBRYnhfU0lLWDhibkd2c1lDWGkyVUZiVTlYVmx2NkRuZlotV01vQ2dzZ1BFR3JiczZ0aTV4NTZYdmszRXNmeDFUZHZhU1RzYzhSUQ?oc=5",
-     "source": "News On AIR"
+     "title": "Escaped tiger evades recapture by drones, elephants and troops in India – video",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeFp3OERLTEV1ZUFjTGhwT0sxcU81bWVzVlBubG5QcDU3QUNHQVl2V0lIaDNLdUFmWHlFLTBSSXl6QjhJbHNvUUhrZ1l4Q0U0YWtoaTR2QW5fQW44WVJwT1RJYi1NQV84YmpQMUZ3UjJGM0xnVWtSNlEwYndrSXN5NUtIQVVSaS12YkhnaU52eWUybFljdDV0ZFJ4UnhJUkd4TnNZSHlNdXlpVUtnREpJZkUwczl2Y1VHVGRvbmRLTQ?oc=5",
+     "source": "The Guardian"
     },
     {
-     "title": "Bricks, sticks and eggs hurled at Abhishek Banerjee’s convoy in Kolkata; TMC alleges ‘life threatening' attack | India News",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU09uN0U2dmJJcDQzLTAtY1l1Wnl1VmlrMUhucDE3eTZycV9uVC0xRjVQZnJna1ltamhtNXoydG91YlpIV1VMSDJHdVMtYktnUXJEUUZMVHRYRlg2ZFY5OTJUempWX0pKZ0wwZ3VFUnFrb3dTSjlXTlVuOFBkX0txUi1qaFRBS0d6TGFHV2pLSW5fS2ItWlVIUi0tQWFEeXhlSkVNYzJ6QmF1ZnNtZEtwam9USGpySGVja1dMMXVZZkRaZmEtM0lIeDFVU3FyR3NXUFkwQjFkbjhETEhmMmFpaDVPQdIB6AFBVV95cUxQQlY5M3dzSTdEUTQxeWVrbHlCOWZuREdCMFV4cTZzZmQybHlqM1ZsNUlUUzY0VV9VTDctYU5VdHV0VXU3dWtPZVpiNU1zcnV0OTRTQjMwM0hhVm5fQU96UV9oQmtTY3IyY3JjMldkQ0NXRElPYTZsS0RVUmR4SDZzQVNkUHlSOFhGZGhQY3gxT2kyX3ExdktwYWFmcTh4ZTRDSXkzaFlkMWtyaDF4WXlpZ0F5dEdNdzdkX0pyOVZELVFlVndxU0FGNzdVNDEyeTRxUHJ3WFNfZEotYnFrTEFJaV9RTV9VeVIz?oc=5",
-     "source": "Hindustan Times"
+     "title": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHR2MlpPaXNHdUZuaGMwZm1SUERjZEdoWUI2WTByT3RFelpZdEh4cXBJNDdSZ2tQSG9RaXk4MEdEbnI4OVNBdkxST2psb2gtZFQzS3A4a1pmNGVaZmNaMWR3UUpOOFZhdkZXSnRGY1RjbUlTNk12RGtOTUx5TGlKd3hKSk5Cdmo5T0MzbTFPVm1qQzRwdkZjSDRhWnM1YUhELTM3QmtoMVE4QVVxNHZLTkdsUQ?oc=5",
+     "source": "Boston Herald"
     }
    ]
   },
@@ -250,43 +270,43 @@
      "source": "DW.com"
     },
     {
-     "title": "West Papuans search for missing as Indonesia floods territory with troops after deadly unrest",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjY0VW1Wcl92RmJCMExPczA1YWJzX1J2X3dmVHNOZE44R2NtRmFJYUIxb2lFdDd2TXVJSU5YZHQxRzRqX3dobjhuUWxSd3hSTjJlTXBSajU1aVBVdUpUbEZ1VkF4S1JMTzlsZGtvbVVGMmxZekJJV1drVDJfYW5jTzVVMDlBdnM4Sk5sajBnTmMzbW1lMXlmdFVsMUFwVzhGZnBPTTNST1BzLXVXUTNCM0kxeHJSSWRPUEYw?oc=5",
-     "source": "Tamil Guardian"
-    },
-    {
-     "title": "Why did Indonesia and Vietnam fight armed struggles for independence?",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZVBzZV9YZFVjRHZManMyMEVzVnkzZU42MWh3c1UtR2pUa0pVSmQ3TlN4VW5XM3lfUzUxR192YnpfZm9rVEpCa0NtRHB6V2FoNklqb2g3NThYb01MZUt4bXE5dDNmdHNOVW1wT3dDZUQ2WHBrei12WlhhdXZ4UW9lWWFDcVh4SjgyNkdqcU1JWG9LckxqS3R0UmNXWWdoNVFjazdJ?oc=5",
-     "source": "Britannica"
+     "title": "Papuan Protesters Call For Indonesian Troop Withdrawal After Deadly Riots",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUdyYzloaFZfNE8zc0FTU01WZUlaLTY2RnpsUjFWNFk1TjM2cXp2NFpUNUdOYlJNcUJXMWJCd0dUQmwzem9CSHNaZ2pudnhDQVR4N0twdGc1OFJzc1pXelEyR3RQWm5PbmZFQkIzOWVBZEg0YkNuQ1NZbWtBb1NWSXdtRmxrV040WEd5UjRUZ29fS0QyOWxZd1BTbHdFRVNFUTktVmg4aVh5QQ?oc=5",
+     "source": "The Diplomat – Asia-Pacific Current Affairs Magazine"
     }
    ]
   },
   "Iran": {
    "headlines": [
     {
+     "title": "War and US blockade batter Iran's trade with major partners",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sMHl6eGFQb1ViSVAzQUhfUUo4SWhveVpUZlR1SGFmTVNvVnBERUVZZDlLQi1GanRNT1otUlY3THdHQ0R4ZWNuelE1Mlg1NUJzTFE?oc=5",
+     "source": "Iran International"
+    },
+    {
      "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc0dhSUQzRUhXNDlfcFROd2E4Q2hWOEJtQ25ON3dWODBWOXVjMnAwX0dlR0dWQlJqWkxpWkF4MTdUWFpTUzBVc2R0QUNEbGxhVlZXMHItTFZWSHJTMGZHUWNnel92ZjNPMUZ5SkxNcy1IZ2tNeUJhVUl1XzQtMndQMS1wSTNGaTFMenFrTGdyNEhHOUdGQmdQQTdJOXVxNGxHLUMtTkhRcGhmM0RDUU5GMW42SVVuUk1adnpfVWh6RHUzMG5wYjRsT2ZoOXlsSkFuZmc?oc=5",
      "source": "The Guardian"
     },
     {
-     "title": "Iran War Strategy Woes",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NRmluOTV4ekp4bktlVUMxMFNxX0FQSDdTa3AyZ2NKYVktaWdNSm1Eb2lHTkpTSWdaU1VuYm5iVW9hdWdnM0xBZ0k1TVR2bVJMdFZBYWFqa2xDMnljSTdmVUdIRWM5c2dU?oc=5",
-     "source": "Progressive Policy Institute"
+     "title": "The New York Times. . Since Benjamin Netanyahu started his first term as Israel’s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5",
+     "source": "Facebook"
     },
     {
      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
      "source": "BBC"
-    },
-    {
-     "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-     "source": "Reuters"
     }
    ]
   },
   "Iraq": {
    "headlines": [
+    {
+     "title": "Why did sectarian violence increase in Baghdad after the Iraq War began?",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWJTWXZxMGUtM0tsX2FROEt5WkNBSVEtemxxRk9CeHNnb3RsaFNGeG1pbG1XbnRXVVpEX1ZQSU9oTVYyUGFUX3ZwZldQbC1TMWpKSjVmOC1lX1FoUzFiOWJaUU4tenN0NFczX016YUVCdWdjbEx6SHpuRFVmRTh6WXhjRS1nSHBWTmRfdlBiYVhVeml6Ul9vNnowaHBiR2I4V19Wa0F5Zw?oc=5",
+     "source": "Britannica"
+    },
     {
      "title": "Baghdad-Erbil conflict in Iraq in the shadow of the war against Iran",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BbS1raUJZX0FkemJiTkUwSjBFWXlSNkFOSHFqQlR5WDZyQy13MW1jYXJTX3JKVTJMRjRFRXRsU0hUQzhHYzFWZVpSYmFhbl9sbWd4QVJQTlJ3d255YWk0RC1fOVkyV09m?oc=5",
@@ -298,105 +318,90 @@
      "source": "FDD's Long War Journal"
     },
     {
-     "title": "Iraq War Veteran Sen. Tammy Duckworth Climbs Capitol Steps to Protest Iran War",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUQzemJoTDdSam5DLWljcG9qOVJDdmJsRnkyb1I2X1NRYXhDV3pmUGRpeC1Db3dOR1RwTkdpTXN3Y29Ba28wS0hPeEU2UjlIMHNobXFHbFh0Nld5QndZc2FvTU9OM2tTenI4d0ZHVW5xSjRaRFFIN2JocVNIZWtfcWZMZEtJcUxFN0tmaUFLMDZ2MXliUjNWdHRoY2tFMU1WMG5UZ0RPMDM0bnJ6YW9OYm5wUVg2RTBrVmg1bVhEQk15WDVfWXQ0X2dnNnY3QUU?oc=5",
-     "source": "C-SPAN"
-    },
-    {
-     "title": "Andy Burnham in talks with Iraq over bringing Islamic State militants BACK to Britain | GB News coverage analysed",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4dkpleFl1Sl9SVzMtS21RSGUwZlk0OFBZNEVKazdBeWJXVkR6WGp6RkZXM3FUUWk1bjlEX3dWbXJFQlY1YzFKZDVBYmNnbXJZdzJoVE9KUEVBdTB0aTRxanhoRS1sRUQ1ai1vd05qMFhLeDRoZVNhSVBtVHNPNFU?oc=5",
-     "source": "NewsCord"
+     "title": "How did the Iraq War affect Baghdad’s museums and archaeological collections?",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGFwWTBka0NyOEVDUzhkVFZhTXFnU0c0RzU4NGdHSG13clR3YWFBaHBOcWxmQWxyWkpLc0pLaERsZC0yclpIVzR5T2wyaHVKMGllbk1YRUJhVHNOeV91OGk4X1M3RG1wX1NoODVWaS1YNkE0cnhickh0OGYtNERyZkpYMzVYZ1Z0QmJhT2labk1zQkpuYXpKQ080N2VrVWtxZUVTQnJCZU9qbG1y?oc=5",
+     "source": "Britannica"
     }
    ]
   },
   "Israel": {
    "headlines": [
     {
-     "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDhIb0g2SjFrY1hSbUxvYVVKMW5mSl9aMXNKLTVLTmRHVGlSSlN0X1Nkc3JzbzRmUXpoak1hMjFFM2lfa0RPQjVZUkhfY0YzWWRrNHpkSjN4X3drQ1UwTHVLOUNhbmtWZEJRVVFQTWNYbll6VFlOcXEzRmJQUWZHT2ZaTksyQVk2bTRFcjh3QkhjTHFRV2VhdzNfRUZnNHcwS1RPMWExeWVSZw?oc=5",
-     "source": "The Guardian"
+     "title": "The New York Times. . Since Benjamin Netanyahu started his first term as Israel’s prime minister in 1996, he has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTV5RmktdG9MWU5FaXoxdUo5QzdoZW9OX3RYTl9BU3pURHBTTVlSY09iejFwcVpSU3d3aDdMaUM4bThtUUUtTDZzTDVXQjY2OFYyM0RQeFR0MF9VZ1hCM01tVmdxUXU5azIyREd4VHhHZ2ZBaWwyM0RfaHBXSXd6Wm43Y01yNE5FazN5cDhtTXgzajd0UG5mMC1STUN5MXlONlFzV0hFa0F2WGxEakNWMTZ3dHV6ZVB5MHlpT1hRUWxBdXNu?oc=5",
+     "source": "Facebook"
     },
     {
-     "title": "Video: How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnAtSEdSNWt2UlZpZUFSWUd2YVFOSkp0TURCUms3Y2djTFlYN3ZJbjFGZTM4cWc4YldfYzFVS0Z5aURDM29lVDlHeUR0anJKZUFYQ0tSc19CRlZyeDVNVy1CVWdkLUR1T1RqMjFSLWp3NkJyYXVMRmJBSGR0LXVIa1IyR2pFUVRWV0hiWkw4Y00wNUV0SzNnMmliLWkweklTVUstQlktR2h0d3FrbjBVN3BhZVVFYUh3MC1fR3Frbw?oc=5",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Eisenkot’s election could shift US-Israel alliance, Iran war",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnNCSTg2VTRuYXdOVDlaLVdWeVNtS1dES1Y0WmtGbmxWWk5NYkdjMG9tWThtdjV1NDBLWEJydmpuWTBmaVBsUUZ4ZDh6Ri01aE5tTU5EZEhPdDlwU3F3OFBIcy1WbHBTc093QlBpS2xFQ2t5cFVIZ21PdHE0VmlZdXQtOUFoUFZsYUtBNTE0VVZCeFBXNXfSAZsBQVVfeXFMTnJkQjFTbHFHWVR6S1I1SFh4bEVLMmZ0anR4X1MzUFUxdWVVMFVyMlJnWVFGZ3hYblU1YS1nNjZMa1Z6SEJqNGZyOGF4WWFIUXAyZWRmcUVsclVhOTctOGJ4ZS1LR2RDeDljTGN6NnJrR3BLU0RIVnNqQlVsSUJIVWhtSk1nRV9DR2VvWVdPUmhhUHZrWUU5cEpxVGs?oc=5",
-     "source": "NewsNation"
-    },
-    {
-     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSEFCdjRyNGVUQ0UyQ2EtZTBPTVNvWThiYXRaYWxadVN5STAtem1pT1M5MV81VmU5SnlLMVpNUVZ6S19LcEYybVZvWElHZDkwREZrVGJmSm9Qdnc?oc=5",
+     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CRTBIZnBTQ2ZmNzFFTHlDZlJIMF9ZS3E3bmZDLUUyelRieklETXFLaWkwS3FJTHIxdW92cER1aE1zTlIxWUY0QzI4aEZZVGJjY3R1WUNLM0JCZDQ?oc=5",
      "source": "BBC"
+    },
+    {
+     "title": "Israel’s war renders Gaza’s childcare 'impossible', study finds",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjc4VzlUcXd6N2NCMzMybWp5Mm5sV3E1ZUdjYVZFa0E0V2FhUG9JWExaNGxCejRGQXRYajVwZHlsVlByZGxGejJacExzTEw2dGtORG1JdmVfNzhIMTJoR0ZRVHl3TjQtdlUtMU9JZFFYSHNOd0JCMVF1QkhvWExJWmt6Vk1tVEtvWEVYdVhxWXXSAZYBQVVfeXFMUEtTWVVWVl83UkNudkNwXzZBZHpUVWN3bWdzWVF3STZOaFR4QnVYY1EwZ1FvcmMzU0U1VnBnczJFODJaZm9aOW1fZ25UcGo3VDQwd0FUMldaOW10aTNxbkJla2IzSmc4T3F3UmlHeHo3S2toYUFwSjVXRVJ5a3BmTUZWc2YzYXFWLS1CVk12a3g1VmkzWElB?oc=5",
+     "source": "The New Arab"
+    },
+    {
+     "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPejFfdks3b0JDWEFnNUp0RHl6ZFdhdVNSdmtCaExleUpKZ1VuREVmWVB1M3RGNFNFbjQ1alRJdnhIVlFsaGs4UG0wZGVqb0V5bjNRV3dwUk1JWmY2TVZqT3Bna0ZCZzdqSHYzbXY3VFlCTkNleU1GcGw5WDA0RjI0VS1aNUJVc29VbC1wQWJ6LTZYM0xOXzZOYXZwUGs1TkxIelB4RUdTNjJmOFhPaHc?oc=5",
+     "source": "The Independent"
     }
    ]
   },
   "Kenya": {
    "headlines": [
     {
-     "title": "𝐖𝐚𝐯𝐢𝐧𝐲𝐚 𝐮𝐫𝐠𝐞𝐬 𝐊𝐖𝐒 𝐭𝐨 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐡𝐮𝐦𝐚𝐧-𝐰𝐢𝐥𝐝𝐥𝐢𝐟𝐞 𝐜𝐨𝐧𝐟𝐥𝐢𝐜𝐭 𝐢𝐧 𝐀𝐭𝐡𝐢 𝐑𝐢𝐯𝐞𝐫 𝐍𝐨𝐫𝐭𝐡 Machakos Governor Wavinya Ndeti has urged the Kenya Wildlife Service (KWS) to urgently address persistent human-wildlife confli",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNUZPWi1yRzdqSEZkYnh6SmlFOVVpQUg2VDZKajdudEpSSHd0QjdwTE8tTFlXekRVdkt4ZV9nUGk5YWFhUE1mUFp5TW1aa21XbnlyekFmYmhyd1JBM09EQjJ0cUdsbk9ydHNILUFoZ2VIRi1rV2JWQ1VaY2F2QVRCZGp5MjE0QnVXYkRBNlJidl9kbU9Cc2JUczJoUE5xbjlBakk4d3l4bmJZU25kR1RfdWRjX2JRbk4tanNzblBFMmlKbEItMmttNU1qcl9tbDhOUVJVZHI0ZGJxRjFRZmc?oc=5",
-     "source": "Facebook"
+     "title": "Revealed: the Russian campaign to drive UK troops from Kenya",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWFTMFh1X2VYYmw4Z2tKeHF1d0szU0tfTVg1dmlGbTdGZFdNakpVQUQ1STVDUHB4OEdIRVV1OEtpdTR3eWNwNTAzR3ZCM25MMWFKbXkzX3JVQ0dJdUw1bnRoWUZnU1NCaWMyY1Q0a0V0Q2gxYW0wZlRaSWNJMk91aWEtN0hLR2k4YVJGUzEweEpncmty?oc=5",
+     "source": "The Times"
     },
     {
-     "title": "Al-Shabaab Ambush Kills Five Kenyan Security Officers in Mandera Border Attack",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3dFQXB6XzEtdkhZV0hmbVIyOXNYYk5qNTd2UG5Mb3IzYkhZLUZQNWl4YU1vX1FEWlpJMEl3dlJ6NThjaUpOSURMX3dhM1EtdVhGOUtqcmtTUXZtbEZ3dEZGemFPTW5SZlhGdlFwdG5pNy1oNVhBMGxqYlM2eUhjdGwzVUl4Zy03amVNdjdIcTl2ckpxZm0wcXZCT3F4MjJEcnFJbw?oc=5",
-     "source": "FTL Somalia"
-    },
-    {
-     "title": "Kenya set to benefit from fund fighting eye disease",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1l5NWN4Z3VxR0p5YkdCRmU3WkJwd3NFQ2ZGa3ZHOG5fbUNMR18yOEhDZ2ZBd1RoVUlfSTZETVgwYVpKR0txanlHcUZfeTdxYkx5d1B6azdfSkFySDBvOURfWFJaaU9aV3ZmNlZqb1BWUG9vSDBuV29tRUNyZW5LZXpqNHFiMF80am1YY2dKbXNNTGFTUTdnUUJuNU4zdFJhRUl2VW01b2xqMDhx?oc=5",
-     "source": "The Star, Kenya"
-    },
-    {
-     "title": "Gachagua escalates Ruto war, vows to unite Mt Kenya with other regions",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVERfZm00NlhmWHBLX0hteGpDVHpiUHU5Z3hUR3JlUXZDem1kMW1OV2liZjJmNGVuZng2Mm5jRENmTzhfbTBBR3JvdmxoajdWZ05yc25Ec0pzYzdnMGxlZmFoRXk1WFhILUtkZ29YZUxNS1AzV1l6QVlOQjZGMnNMN3NIb0Vuci1Xb1o3eGZpR05RdWFGZW1LYWZFNEdjSW5aQjYwbWc5ekE1NVZyeXgwdURFQVhCNU81M19FYTdlVk1xTF9WR1FTOA?oc=5",
+     "title": "Ruto's Mt Kenya tour degenerates into war of words with Gachagua",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWstMi1PZ2t0SnVuVGh3YWMyTXlEU1p1SjlkZ21uWGs2OHZMbjY5Y1pycFV6bjltNlZkVGY5cnFwY05zajRxTzdZd25QRXdHUk9BU2ZuNk4tZHpVdTZ1LUJWcGpTSUlHRXhDRVBOdEZZTjltbU96Rm11WTFpbnd3MndocnhOcklHUzNDdmxNSEoyYW95VjR1d2xkTEVIcDZkMC1PYXd5QTZ4b05sWUcyNHdTZjd4b3l3aGpTdk1yekk?oc=5",
      "source": "The Standard"
+    },
+    {
+     "title": "Ruto's Mt Kenya tour degenerates into war of words with Gachagua | Chagua | Know | Choose | Vote",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUhjRGhJZ2VHek4ycDdtLVY0M0lKcGJNM3ZxcjVzLW9DYTJPcXpoNmJGS0xNdU5NQmpDSHpES0J1N1VNVUNDRGN1d1F3Q09NTTRodU9tcTBCYW1tVXVDYThQUUtha24yUlhQbmxONHdLOG9lVlRpbXkzU1M4VWwzNklUY1hHLXU4T29ka0JIbTJTaDNv?oc=5",
+     "source": "chagua.co.ke"
+    },
+    {
+     "title": "Kenya Airways cyberattack: Inside the hackers’ 244GB data theft claims",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3FIUWZqVjN1eUJoTWNXRWlnUEUtVGVKQUEyQXg5RW1vTDczWmFyTTVpdFRKckhjcUlkblZCZ1pkV25lOE1ITTZUbHJPZVNBcTBzU01yX3hpb2FJZXFjaGxqaVlnU1VXSEZTR0ZRTWQySC1wTDF1Vml0TjBhMkZIWDdjdHhGSkp1WnJXbnozTlJ0YXJHQW8yUFJRMzliNDF6bGc4?oc=5",
+     "source": "People Daily"
     }
    ]
   },
   "Lebanon": {
    "headlines": [
     {
+     "title": "Israeli army launches renewed strikes, demolition operations in southern Lebanon",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU5qeTIyUE5KM0tld1JTdmhweF9DTGh2eVpGUUh1ajVCNmIyeWhlR0FJaV83QkUzY0hyaWVvNU90cjNfZWpHcnJDUS1fOTRWNFhYR3dQYU5Bck9HcjFiUkFPaWViX1pualNpeDl1Zk5CcVhIVWNlbGk1c3VIZzJ2TlRwalJYWV80QWZRdlVndHZGN0MwVnFRR2xiY2RHWUVqdThDeGRBeHV5MnFfeldzYlg0V0UxNWhyRnIzMw?oc=5",
+     "source": "Anadolu Ajansı"
+    },
+    {
+     "title": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5",
+     "source": "EnergyNow.com"
+    },
+    {
      "title": "Lebanon: Türk calls on all concerned to refrain from violence and inflammatory",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3RzWEpZUTY4Y0lqR2JIY2J5TDN4Tk1WdTVRZDJ5LV9kdlp0ZUhUNWluNHV5TTRnRFk4YXZmMlhVdnh5WHQxY3BLMEc3QlJFbVZjME9XT3l1WjlrNWtxQnNGT0pGNW5kdkJzcjhnVWcwME9icl9rSnpXSkgxWDlwNm5oSUhkNVMzVk9SbXVLMldrQm9zTXpkYmY3ZDZJcmp1di0yUC02WFdnakd2c2VEUmRSM1E?oc=5",
      "source": "ohchr"
     },
     {
-     "title": "From War to Domestic Unrest: Lebanon’s Economy Faces Another Blow",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVpodzM3bUdxd1JrZGlCdXhvaUc3S1ZMdGJQc0l1cDJVNHFnNUJPTGNmTnkwTldkNzdNNW5LbU81c3Axa0RCVVdOazhaM3FCUml0T3hDMVBVQnFWakhvS0V6WmpqMW9xMU9VbXZDREIzWFh3VEVBZ1BRZFowNHV1RjlaTzlsTFRyMEo5VTJuUGQ?oc=5",
-     "source": "Daraj"
-    },
-    {
-     "title": "Trump Admin Ends TPS for Lebanon, Opening Up Thousands for Deportation Into Turmoil, Israeli Attacks",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkJaRHFqS1lreTY1NFVkb2szU0NqUjlfWnBlSFoyOHZ4aXFyeURTc3kxTHBWYVBacktBaUkwU1RVZkpiRE1vUjQ1d3M5VWhvU3lzeHdrQTdqLUhTYWZhQWFqTEtWNmlBalpYOE54a1p4YUVaS2FBeXlMSjFIQUNrQW51cDFWR0w3SEVsd3I0OWpBZGNFWVpUeElaWGJKVmVxaFRVNFlqS3EwUQ?oc=5",
-     "source": "Truthout"
-    },
-    {
-     "title": "Lebanon Is Still Occupied. Why Is Its Government Fighting the Resistance?",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORktsR0pMYXZHTXZlQUlDY2ZaZk1IYzlNeU5mS0pzdFhkVnFtbXdVeVo3R1YtUUc0M2VycXNkOUtKX3lFZlRxZW1aTWxVaUotTEluVEdqVjEzOF9XWkJIeGQ4ODBmUnViOXlyZUszOWVwNFk0MURDWmJzcXphVExtbUxnS3pWN05FNWRfTFRrUGpERVNXMVB2NVoyTkhITWpoX2tHQnlEOUdiSndNaHVoQU5lSF8?oc=5",
-     "source": "اسلام تايمز"
+     "title": "Israel bombs Gaza and Lebanon, kidnaps 47 Palestinians in West Bank during Eisenkot’s first days",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeGptYmF4MElnVExCbXpvekZDMjJFbEJqSkRLTURtbGRLVDJkN2FnSDhuYmxWcEFjVEhuamdsR0N2QVFlTFVUam51akphQnphWFpZUVdyY1dFbEpKa0U2UEdyNi0zZGJFQnBrcEVGNVREbUF1bmVJdWJpc1Z2LWJlLXVHZGFoNXVoZS1peU40QVZlY1cySnZwSjk5YnlJeEZsNEVj?oc=5",
+     "source": "Tehran Times"
     }
    ]
   },
   "Mali": {
    "headlines": [
     {
-     "title": "God Of War 3 Android Port MALI | FIX HEATING ISSUE 30FPS LOCK ( Apk Fix Update)",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVSHVZaEIzcEp4ejVjcDRZeHl6MGpfQW80MWRIcmtWYVBvdG9DLU5WZm0xbVBmLXVnRDBmOWVTdWhGQQ?oc=5",
-     "source": "YouTube"
-    },
-    {
-     "title": "Nine EU states call for talks with the Sahel. What can Brussels do in Mali?",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0U1aE92N2Z2Ym5lWFdSdV9HbGVnZHdFUDNyYTRJSDRCd3B0SnZHcXpVUUhUTUk4ZlF0OG5GUU5Fd0l3dUlfRkpPcnZOQUtfd2tBM0hjTmRCSzI2d3NJYUo4YVJfS05RRlZMTlBvMlVHV3Y2NUItLVMxbkJJc19iRlExNnh5RklMMVBDSGtuaGlDa1RoT0tLZmlFUldudWRyS21pazdtaUxhY3M?oc=5",
-     "source": "Defence24.com"
-    },
-    {
-     "title": "India condemns Mali terror attacks, expresses condolences over Defence Minister’s death",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjlQNzF6MURVMFl2Q0FSZ09oR1owODZOdTdaX0JpZWlCeVZLclExMDQ0dUdfRnVxTE1YN0tQYnZ2VDBZQW1TampTSVZURHlWUzNfRVY5eTMzUDltd3lER0FySkk5Sm5Nc21jWmctc3BuTzY2SVlXR0JBT24zdGtPZ1hvVHJ6ZTBCU01Uc2pIX0dFVDk0enZfT1ZGMHZiOGlBVTEyRnBiX1dYQkdmc0N1cA?oc=5",
-     "source": "DD News"
+     "title": "India's KABIL Resumes Talks With Russia's Rosatom Over Mali's Bugula Lithium Project",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1FHbmpaejU4R2RKMVp2bDVKT1Y0YkFWOV8tRF8wbmdjUWlsa3ViclJERGdmdWw0SzlheW5rYmhzdVFycFdJRHVERXFSS2FvZ0trbk1iQTZDNnNHYzFfTWd6MzZrOU83X3IwcWl6ZEY4NXdVeXVTLWs3bHUzMk9majZCRnE?oc=5",
+     "source": "Wisevoter"
     },
     {
      "title": "Malian Armed Forces and Russian Africa Corps Eliminate at Least 10 Terrorists in Three Regions",
@@ -408,19 +413,14 @@
   "Mozambique": {
    "headlines": [
     {
-     "title": "Attacks by militants in northern Mozambique displace more than 54,000 people, U.N. says",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ1VwQnBQUjNYck9fY2QzeUdKMHVVelRaNXN2azZlRnVIVk5nLXo4VW1zY3NDeFBuSjg4ODRnRzlCSUV4emVoNUhlTFNmLURoaGZwZ3pMY2tUNTFjSEROczhsa3ZiMEh2WFVmaTl6c2ptZGpqM0pfRTRDRWRhYWRBUHlvNHpoTXYzenZxYVV3NS0weFNCeHdlaC1POW52WHZFRUxDQm00SVdwTUVobWZQTkIwenZJTmlmcVgtbmV1YXNlaXMzYm5ybmFPRDN5cjA3SmhOR1p3?oc=5",
-     "source": "Los Angeles Times"
-    },
-    {
-     "title": "Rwanda prepares to rotate troops and police serving in Mozambique",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGVLOTUzWDBfOWpRUVp3dG1rV1d5LTVtbXN2Sy1jdFEyTzg5RGxtVlZQMTYzNmtXNmp0NjdITXdKVEZVWVVYaWVhdTF4bkN1SUVBeVJjRFhWY1hneHczQjZxcnBBQkhFZzdwSWtZdk9CSWJ0WkY3Ym5jdzZJSEQwdHRqX1p6bHJVblFvQ3Bjc0x1Tzg?oc=5",
-     "source": "Umunota.com"
-    },
-    {
      "title": "Attacks by militants in northern Mozambique displace more than 54,000 people, UN says",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRzlZRDkzemI3UXNYX19PS3lnOEhGZW1LZW4yLUVwNVZiUEUwdGJzOHI1X1lVSkZWOWNEVUlhMlotZTM0bEV2RVFWTm8zNlZwUGlFUVp3bTFOWDY0MmxwVmpIUHF4bGt0eDBkN0FkejJxbzJsS0I0N2QyVUh0RzFaRWJxMjlpWXN0am1zcFJfcXFvYVJYUjZpazRxTkdwb1pIaUFyU0pTV011ZnNIVWlHSFdTTXR5RFVRYkVFVUxzRVlkUE42Ti1MamhTUURabWNSSTd3Zzd2TW4tNzBFb1VfbENqMHh4RGNOYzhQZzFEMnJfMVp4TjgwcUtLWmlCMmdiSDNvYUxxcEhwN2hf?oc=5",
-     "source": "Goshen News"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUU8yR0F0V0tsUU5NZE5UbDUzRFd5SWVtQkJ2ellyNG96cmRSLTlmaS1yOEw2ZTNMczM1UEpMR19PRklRNEZrSmMxR1kxSjdIcDBVS3VVMFZaQ2NLVkxmUjQ3d1p2a0pEN09aNkxwLVFwV0FNSHJGMWdaOEZzTW9wWlFUQm42aWpGb1I3dWl5eXlOVzFienZQU3NmanVhT2lZeVZNTHdvUEhiS1UzVzFWcGxDeDNGTFEwSHpQYw?oc=5",
+     "source": "WRAL"
+    },
+    {
+     "title": "Border Talks With Mozambique Ease Passenger Queues at Lebombo, but Trucks Remain Stuck on the N4",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNktFc0J5aGNxNlVZNkF6eXJuWEswT2YySGtPaW5LZGZoTnJ5ZEZnb1ZaUXVJV3VuWXlERS1aRUJaNzRCT21QYzlKUFZtRmZVRWpJUXE5NFVobFhyd205WW5tdjhhTWlmaXpoSUNWYmdYOGNONnV5a0JkX25aSW5kbW9ObWVLNDhWRm5ZdWR3?oc=5",
+     "source": "Wisevoter"
     }
    ]
   },
@@ -432,9 +432,9 @@
      "source": "Mongabay"
     },
     {
-     "title": "Myanmar's opium poppy cultivation hits a 21-year high during civil war, UN finds",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlF5bHNDUGd3QmNNZ0hYNUNaSVNvUXQ3X2VqaWNqSFdHMTdtcE8wRlU2SkNDY2J5ZWZMbW93dDRGbnRteHRVWEZJY0VDMEVQRU80QXRmclJsVVotaXdHVFFHUUJHZmR5WDNrN2FFWnJWOWxRU1czZWxMUHpUQVVFcXc4cWdEdkFwdFFpZVQtUEk3TFR4YThJSFNCcVREeHI4Z0ZLZw?oc=5",
-     "source": "The Independent"
+     "title": "Business | Myanmar Regime Grants Oil Licenses in War-Torn Anyar Belt",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGIwM3gwVWJySGZneEdOT2NRWHBBb2txREQ3TXp6MHNURWh5SjZnX1JSMDNMRGhhYUFwNWFkM2NJSkF3YnpQTU9rZURCem9Sb3Z6TUVGYlV0Rl9UTFFtY3M5OFlWLW1BMUtGYzM1d2M4bTVPSmtaaWVLYnp6eS04cjk3X1ZVRlFlREhaTmZWOE5ia2w1Q0pKdWxIdk80UQ?oc=5",
+     "source": "The Irrawaddy"
     },
     {
      "title": "Myanmar opium cultivation hits 21-year high amid civil war",
@@ -442,95 +442,105 @@
      "source": "Nation Thailand"
     },
     {
-     "title": "Opium Fields Expand in Myanmar as Civil War Rages, UN Says",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEJPOVNBRUZYVURZQUVJVGlKUXpnX1BueVZuVFhXdlNkWjdLZC1jYmpYbEUzMEVtd1pvWjB1VnI5MUFlZXpGRWdicnBpRnR0aU82UE15VUoyTXNabzJSblVFbXUyM2FqbEE5Ykl2ekpWMnlISEN0bUpJRlJ2aHlVQ2xFY0RvNG9jMmp2TzFqQ3haWkpacFpHV1RCallaR1ZOT0dZWDlpWXYzdXVT?oc=5",
-     "source": "Bloomberg"
+     "title": "Opium poppy cultivation in Myanmar hits 21-year high amid civil war",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBOXYwVHJqT2tCTmlfWDZvTkswRFBNc0VIQm5qZDdCS3pjVll3anpTcnRTek1UN0tZUE1uRUtLWWxET0hmZ2w3blF5VEp6SHBvNTFQVnlLTWJ6ek5uSzZzNmZCZzJPSTZRTVE?oc=5",
+     "source": "UkrMedia News"
     }
    ]
   },
   "Nigeria": {
    "headlines": [
     {
-     "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VQVdBNi1XUmFQQkctaHc4bXM1YjlPYWZXSVVTY3FmeGFrSHFoejdsYzI5YVR5N3JuREJISlJRWjV1b3NqbnJ4VFVkZE1UNHlPR0o4SDNKVkpibFk?oc=5",
-     "source": "BBC"
+     "title": "Atiku Abubakar- Your Miami AD trucks attack is an attack on the State and Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzhpVDVOZVF5c0JDMmFfS0F2RU1saWNyTk02LTZROFYzU0JjeDNXY1pIbmJOb0dKckd5TldSOElnOEtKU3RwQmstVFFhX1AyV3ZZTjUxQmtNVVlfdEt0elozUkdsdmxMUExXdnZmZktJczlJeGxSYkdVa2ZLZk14TXUxeEhXemgtUEhDc2dYaWxaNVVJUFRyMEpnSzJmN0ZmM0tNbGdIZDBBUXp0TTl3?oc=5",
+     "source": "Realnews Magazine"
     },
     {
-     "title": "Tinubu welcomes U.S. backing for Nigeria’s war against terrorism",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3FMbkFsTGxuY3EySWhVX2pzVmtjR2t5bW90R2V5TUkxdVI0U2JSX3NOakVtUTdZTWRMNjRFVXpBaHFRYlQ1NXc2Mzc3Z3ZxTXJmMG9sX1oycUJvSVF5RjJ5WmNmZWRDTTB2ek9jWGdqUHpZZnJHTmZRUGxnTTVDY3RJQ1RkN25CRWlmRlpGZGNKUQ?oc=5",
-     "source": "The Guardian Nigeria News"
+     "title": "‎A borrowed face: the fake first lady and Nigeria’s 2027 information war ‎",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0FRVlI0anI3QXZPZXZoMDQ4UmVvcXI1UkxmVEcyTl9pRktjR2RuWDRZcmx0azhTS3F3WlNrT24ycGR3WkppMTlxTk9yTEVmZ25LMVFOcHNKVnBSMWJVTUhpMHc5YlprdE02eWpWd3FnTDJTSmR6NzRoUG5mLTZRSHhJYWRxeGlGczd2VlJVazhDYkgwMTQ5ctIBlwFBVV95cUxPc0o5QnFqRmtOc00zWnRMZ1dUbFFiaG1lWThFTnliNXRLaC1fenNtY3Y3Ml9nMmNiTFpNMm1yTWp6UVFnZkpGT0NfaHNjQjFKcG4xamdWQzBoVlNHbUI2RGR0bEZRSFVHNVRpWUZZNUU5cG9ZMXE5Yk9lbVFGZmlRMFF6R2VkUEc1SHZxNjZQbVdrdVkzejZZ?oc=5",
+     "source": "Modern Ghana"
     },
     {
-     "title": "APC Alleges ‘Atiku’s Miami Ad Truck’ Is ‘Attack On Nigeria, Nigerians’",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGxKTFM2b0pRUEJZYmx5bnZla3hDejVzVVNLNUdKMC1kd05lZURZZFZycF94UGpGV3U2bzVUMFpXU0ExZHZzMDBONjRwMGluenloMEYtRUFYN3NSNVNfYmItVnhnZXdSS3BYdDdkTDBUQTVlV0NNeXF2MlBUUG9kR0xPR1dHVFQ0S0h3Y2JEWmpYb21RRlFBMmZLSHBwaGtpU3czeVdB?oc=5",
-     "source": "Channels Television"
+     "title": "Marco Rubio says Nigeria asked for US help to combat groups attacking Christians",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjJBdXk1SHMta1RzTGtkQXpkUUNqWnVPX1BtM1hmRjg2X0FBT0RSN0xKd053Q1F5REpVaHQwdVRQRDRtQ3lmalFsTGFNLWVYN2ZQOE9NYnJneXZIWWxKN25oZGJ1WDRac1VMQkcwQ0tLelVxOXY5MksyajJwV0pNSk83S0xFVi1ETUlaSFZ0ZVFnT25TUnlGcDFTVXJIZnFINXc?oc=5",
+     "source": "Christian Post"
     },
     {
-     "title": "The war Nigeria cannot afford not to fight",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUaUxHZmhPWGZTMTdSY0xpMTJ6RWc5dVVTYUNDUVlSamswUVlTVXZCcmQ1ZHpDVHgxRFQySkc1aWcwMXlERU9EbUFUaHU5cUplalozcVhjWXFWV1ExWTRDNmZyY3ZyMDlBN0dxdjFEanRjOGxVdnc?oc=5",
-     "source": "TheCable"
+     "title": "Criticising Tinubu not attack on Nigeria, says ADC PCC",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTYlRSNTFmRjhJMFNIcUtwa1k0N0hvbHZJa0hzZ21CdllNcU5TSEVfb0ZDTkRURWU2VFFtWGFfQVhkQUt0UWdNWXpjNUN4dGgxTVRHOVdwdVJaOXNvM2taM2xXcXRoenRHMWpvM2cxM01MWHNKU1BuNmFiZkc?oc=5",
+     "source": "The Sun Nigeria"
     }
    ]
   },
   "Niger": {
    "headlines": [
     {
-     "title": "Niger: Residents Lament Absence Of Security In Villages Hit By Killings",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSG1IYTNpSmZsT2VvQk04cExxcXZXTVM4dXpJWDlkOHIxMmN3bE9IeVhJVFh6c3NiVmJWOWJCNWNLVmxtZWMwZFZvcEVwZTJ3NjJjSFphd1Byd3dab1A2OXBscXpwVVo1Tks0ZWo1LXNXZzlzYURla2NCNkFTZUU4WDE4MTJtMTl5anJkdy1OWWVTU2oyZ0dDWQ?oc=5",
-     "source": "LEADERSHIP Newspapers"
+     "title": "Russia helps foil Niger coup",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3dUs5YnQzQUFqQUkyM1NCN0g5c1VvMURlS1h3cXVxd0xTdlNDeDRHQk5CSE5ITXR5aUFDX3lOQVA1bEplY1NiNjRCTFRTSEFrc3FyNjR5VDc3QkxjUndhY2t1ZmQ?oc=5",
+     "source": "DD News"
     },
     {
-     "title": "Borgu Under Siege: A tale of attacks, communal bloodletting and deepening fear in Niger State’s border local government area",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVFQ0aEZxcUFSQkFfZUl4dkNIWVluZl95Zk4xdnVzaGpDSnJKbU5TeXgtWlIwc0xTSWp5SDBkRl9VandZaF9MOUhSTXlwYkhUVjh6WmwtNXh4dzBwTFpUaUQ5Um0xRFQxVFRDQXdBRGpTY25USjA0X0Z5NTJ1YmNTYWNVS3plR3ZoZlpvdXBKeTFPdjhtRl9UWDhuVFg0ckRUUlZQSjhPckRJdjZ4dk1wYmJPXzJQc0J6QVF1WndwTHdNZ2IydFdTbWp4TnpjbkFaSGd0ZkMyZzNjR0pPNUx6d09YOXNSbWvSAewBQVVfeXFMTlVpZXVTVUF2U25FbExtbzRDM2RUcnFIc2ZsQzRsV0U2dWJhR05aQzFlODJvd2ZySG9JamE1NW42aFl0X3VtNjJnZi1jNW9LSjAzS2xaOENrVi1yVGpCOExaZm9qLVptRlVlUFpsaURDeHNzeE1iSloxTWZQWF8wN1FONTl1TE5weTJMTXphQWhoRE9xV3cwR3lzbmt6QTlFdklKYlBfUGFTdXMwazdwdWFPYzMtcDBsUUtQQ0JzYTUtQVVhbHhZQkFoS1F0Q3dsTDAwT3BZNWdyMlUtUDJmV2dIc2phTl83b1JUMWI?oc=5",
-     "source": "The Nation Newspaper"
+     "title": "Possible Militia Attacks Across Borgu and Surrounding Areas of Niger State",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblRFY0cyMTJKM2t1QkxpbTF3Q1hMYTZNTVhqOTY5Q3VZa3V4dUxYOXY0bkx3YmFWdHF5NExwa0ZfbHc5V1lGaWF4X0VBZy1wLUZIeENZam5aSVFucldZNy16Yl9YZ3ZBUlY5ZnlteGFvYU5Bam03RWtDbEM0ZVBteHkzdERYVndaX0JsSlJabVdNc0QtbUVzckpnVVh1OGZCazZXb05DX09XRXFR?oc=5",
+     "source": "Truth Nigeria"
+    },
+    {
+     "title": "Türkiye strikes gold in Dargol: Ankara's first state-led mining venture abroad lands in Niger",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGZfSjZNOXlXYmdKMzg1YjdfQkRpeHdDUTBnRmdsLURPYVIxNl9QeHlFLS1MbWZKSVh1QWxWSlRDOHU2YXBQazU1SE54aVNHNVROYklaVlZQeUNFOHprVUUtaHk1emE1YjVldzZ0RHd3ODNadmtoQ2MxeFlLWThlV1dVWV9sS3JQdWNpMUVkSlJTV0XSAZIBQVVfeXFMTm9lNlY2TzBXcndWRk8tNm12MlRIQmdDZGlsdGZpemRxMm1jN2QtVVBEcE1rTGt5bVhEMDZ0WkFrd0NfM1FzM2xSakNsbndyQzhhQUU3QS1kRmo0djk4cWVpQWt3RUtZVzdyN0RybXhYUUJITDRnUlFPVXNtQmczVEhsWXF5ek9VVkpIc0JJdWdOMEE?oc=5",
+     "source": "Modern Ghana"
+    },
+    {
+     "title": "Iranian Foreign Minister to Visit Libya and Niger for Bilateral Talks and Sahel Alliance Meeting",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHQ5T0NaVVo3Ni04VFZtRDhycUUtc3BCY0dwaGtLUXBSUjNFb2kxUXNiM0U2Zks2ajZSd0h0U1QxZXcwbF9vU2JLTEJ6Zzh1dW1QNmNhSjNDcEhPbF80NURaWXRMMlVuSV9Cc3UtLWM0RVlGcnkyQ1RtcTc1cVE1OE1FRk81Yy1uLVc4cWs0TjhYSjBnS0x2RW1vZmxuVUNQTjkwTkhHQ05nZW9sZlpOZW1ubw?oc=5",
+     "source": "Sada Elbalad English"
     }
    ]
   },
   "Pakistan": {
    "headlines": [
     {
-     "title": "Senior Taliban Official Calls For Easing Conflict With Pakistan. Could This Overture Break The Deadlock?",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW9SbzUzcTBQbWYydk5mYXY3R2lPQUdxdjB6cTJsS3JFZzZUTU1nMGRTa0RLdzgwNnZFVUk1dENXa1BjREtJUzN6VnlBS3VpQkpxTHNLczBORnZ4Sk5qSFNWQkl4TkVmU0V6aG5jdE0zQ0UzSUFmcEpmQUxXeVNncTRZOGh2Ni1GMFlv0gGOAUFVX3lxTE1yZF84NGlyMnZ6YzZ2N2xlSjNKSnl3WjhtSHNrcUdmQ0l2Ri1WdFJNelVkekRZOUY3UHFlbWM0OHI1Nm4zOXJtRXdUdnQyZ1pCa1BKWWV2a3BZdHFXU0ZJNzBvS2lUSkJSNlFuYXlFSVViZEE2YlVfcVVWaXFfX25mRzJJdVdYa3BhV1lpZVE?oc=5",
-     "source": "Radio Free Europe/Radio Liberty"
-    },
-    {
-     "title": "Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVp4N3Y2N1FzOHY3T1FZWTcxMUJHYUJ0T2pvay1HYXktTllaNjVxXzhheUZiZGdLZlZFNWtYcktzMThnRzR4THd2LW94YmNTNENERWg2QlhhQjZITloxRm94Y2MzSG53V1Zfb195N2RaRDE4ZUtPM3NWNm1FWkZGUUExUk94cEZac0tiOUotVjBldW1Ncy1Oa0RyMmlFWTVfa2FHNDcyWlM0M0ZwbnpOcldKWU5VWVduM1JQbFFMQzhOMi0wUXU4b0paSVJGcWtJQ0JIRFBObw?oc=5",
-     "source": "FDD's Long War Journal"
-    },
-    {
      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5",
      "source": "Reuters"
     },
     {
-     "title": "Pakistan Claims 25 Terror Groups Operate in Afghanistan",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tUUhublZ4c3J3S295dnpySVFhSWd4cmJjSjJEcmttUXlJTmwteERQMFY4U2pqb2puZ1NJRnR3OWx4TVZITE96aVM5eHE5VEE?oc=5",
-     "source": "thekabultribune.com"
+     "title": "Senior Taliban Official Calls For Easing Conflict With Pakistan. Could This Overture Break The Deadlock?",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW9SbzUzcTBQbWYydk5mYXY3R2lPQUdxdjB6cTJsS3JFZzZUTU1nMGRTa0RLdzgwNnZFVUk1dENXa1BjREtJUzN6VnlBS3VpQkpxTHNLczBORnZ4Sk5qSFNWQkl4TkVmU0V6aG5jdE0zQ0UzSUFmcEpmQUxXeVNncTRZOGh2Ni1GMFlv0gGOAUFVX3lxTE1yZF84NGlyMnZ6YzZ2N2xlSjNKSnl3WjhtSHNrcUdmQ0l2Ri1WdFJNelVkekRZOUY3UHFlbWM0OHI1Nm4zOXJtRXdUdnQyZ1pCa1BKWWV2a3BZdHFXU0ZJNzBvS2lUSkJSNlFuYXlFSVViZEE2YlVfcVVWaXFfX25mRzJJdVdYa3BhV1lpZVE?oc=5",
+     "source": "Radio Free Europe/Radio Liberty"
+    },
+    {
+     "title": "8 soldiers killed as militants ambush military convoy in Pakistan's Balochistan",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXpHSVQ2TzY2R21zM3NtSG5ldGNubmltc1BOdlAxOHBYanJjTmxYZWU5amhkYm84NVU5dE1fLWp5Q05GcFV5dmFHaGE4MGdCa2JvWVEzMFlmaWJrdklwMTBCS2hxZU5qdDFtblJFS0YwbUJHeW56NzZGSDhhSm5yN2M2ZW52cWl3a0xETW1ueXNRRk81TGx6SFNnMTd1MnQwVXJEdU42S2ZVdjNUc21ucHFsekFJWHUtU2dKbEVLdVVCaWYybVYxRDE5cWJqei1oVWt6QUN1c3dRZVZ6WkpzZ3NEY3JaMTNQRjBV0gHwAUFVX3lxTE1jTXZ5U0NsNFhHZ3Iwb0QySnBmS2d0NEV2OWlleF9lUkdhbnVtSWJZaHB3NnhaVVZOLThRTDRNN01rcmNWRjZxN3lNd2hUNzdoOVlYckxzRFV6Q2FuYjVoOWFFaEhyTWxnTk1EZzRRMVd5ajduWUdiRE5IdFJGOFZqWmthZ1BJTWZmc1NXamRWQ19fclE5dUtmcC1HV2RWVFM5cW96N2NsUWtyeHc1ZGtOdlNRakxjWHVkdHQ3QUszakhOQ25iZXBNc1FkUVVoVlVOcVU5b1hwT1dXbjZjSFJkRS1vZElQLXVpQ2txbElacw?oc=5",
+     "source": "The Times of India"
+    },
+    {
+     "title": "The World Left Afghanistan. Pakistan Inherited the War.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkwxeWJCbWQwQ2FSTUI3VW40NWYzLXZIUnp4TnVkZlRzdzhMZTQ2eWQ1cGxhWTF5Mzl5N2x2ZnpJOUVzOHQxejFOWURYZWtRVGZvcW5YblZPZVVOak5uajNzZFpBblE1Y1RRcUhkaHN1MlJMdVNzcmlqTDYxTzVIMWk1TkdRNFlfVlNsSHlpZjctWFgzYW9aWmVQTnNuR0V1Y285ckczWGE3SmZFTUxkR1c4VTN4d3pv?oc=5",
+     "source": "RealClearWorld"
     }
    ]
   },
   "Palestine": {
    "headlines": [
     {
-     "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDhIb0g2SjFrY1hSbUxvYVVKMW5mSl9aMXNKLTVLTmRHVGlSSlN0X1Nkc3JzbzRmUXpoak1hMjFFM2lfa0RPQjVZUkhfY0YzWWRrNHpkSjN4X3drQ1UwTHVLOUNhbmtWZEJRVVFQTWNYbll6VFlOcXEzRmJQUWZHT2ZaTksyQVk2bTRFcjh3QkhjTHFRV2VhdzNfRUZnNHcwS1RPMWExeWVSZw?oc=5",
+     "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTQzLTIzUXF2NXR6bWxRN0h5WGN3TWZ5UlFBRlZnVVAzZUlKVkdYNEhBSVY0QUVSak9aSk5JMnVzT3dnZ1FXbWdhbVFHZmcxM0JyX2dKQ3ItS0VTTTc5VnFuR2MzSFZfR09tM3ZhekZpN0V3Uzh6SzVKX0hRQ0FuS2FrNWFVNFVfLVdRSXdPX1I3VERCUENZTGg1dVVfMnJMNnBsOWtkV1BMZXJoMXBQSA?oc=5",
      "source": "The Guardian"
     },
     {
-     "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUi0xaFRBdTMzYUFBRUVxS1VBNm1WaVJ1ci1JV2ZUa0pEbldGQjVOZVhQTl9IZ050Um5LLW1jZk5ZWlhOX3ZmVExEQ2RXeEZ6LWlhMDhObGtNd2Z5SFNWdDNxWXBtRjVMRERHUnU4cEdldXA1Q09mMGJRX1ZLSFl0WW5GOGptc2NIbkJ1Y0RseUlzV0Y5aXYxWjAtMVQ2cWVmRWFQR1J5UkRQYmdmRHNmSNIBtgFBVV95cUxQakdtUkgtTUoyY0FFcnJybUFHRldlT2pndGduWjBkTkY1NU00dTg1NzVfYWpCdDFGWXB6LV9SaGU2TnBjZHpQcndCN2E5b0x4X2dCa3FxZFp5UUNvVmxFdFliVktJMWt6Nk9pRTZIeW9SbHFJNV9kLVVoNXF4WmtGQXRnQlpsZnozR01sZ3p5Skd5OW1GM1VNSUZRcEE3Z2FtWlZndV9kdGJZSUhpR1FOZjE2MDJrZw?oc=5",
-     "source": "Al Jazeera"
+     "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWVvZTlwMXVWdGxDazl5YzFsaXRvSUw5QUJPRHhzVE52cjBkLXppU1BVNUhxR3Y3ajVmWERPVlJNb1dPRnR0aWNYdk1iTDlOVEtOaldYaGhjTEVQblMyWGJubkhsanI2MkZNNmtqUlZJNU5KSEgxOHBpQlRaajU1MXNlSWdUOVRDT2pSVGZtTGVfanFCMXFwVGRTaXE2cW04aDVmdjY1N2xuWWh2bkVaOHBjSEpOQQ?oc=5",
+     "source": "Sky News"
     },
     {
-     "title": "Hamas in Gaza: How strong is the group after years of war?",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGVMcVJNcE94TEg0T2tZOUh0bmEzVnphbFhJUnFQekV1NHRQNnlCMG5tTTI5WG5sUkRuSF8yV1EyczY5eXY3RUtyLUtrOUxLYnFFOG9HM3F2UjJJNTdMSTdRS3BwWDEySHlWMWdJWjMzYVhFcXRoS05hbWxsUjZiNVFRYVRKZ9IBhgFBVV95cUxNNVBTeVZ3ODlxSl82VzMzTTZBaFBuR3p2aWVGR1ZyTzFJLWttUmwxVE1sWUhWMUVnR3hxNVEzUTFfZnhTS0YtcEhLa1NXWDQtaURTMzVpOFFsWjlmOVVjeHItVTQ1U0VBcHVPZjRpSjVyN3RhWDRUZkRPOWM4MVdITVYybTd1dw?oc=5",
-     "source": "DW.com"
-    },
-    {
-     "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53YVFGVnc4T2ItaHk4LWpfaE9mNWIydHBsNG1CYi1hdlZ6M04wdDlvZWNseThCOFE4Ui12MG5zajJMSmkwemxFSElVM1lIZjY3aUhnTUpzbw?oc=5",
+     "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nTWZQLThyempTWW1HbG9xd2xpUGREWHVvYlk3WTI4NkhMcEhTQ1ZqTjE0RXVsM2RDVVNYQy1ZLVVIcVBxaTdqWkdMV09laEV3d05ON09HSQ?oc=5",
      "source": "UN News"
+    },
+    {
+     "title": "Pregnant woman and husband among nine killed in Israeli attacks on Gaza",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Ym1uandFb3RoVjdpZmZEeWh6TzhZYVpjR0pHcGRWb24xRnhMYUlWUXlTR3dWR1NwZVpkOEdLX1lGeG9hU0FEYjV4OVhucTA3eXFPVlk3NNIBuAFBVV95cUxQblJ0VEozc0hQRS10NGtoMjRvem5ieU8xSHhPMWl5YmgyN3JWX2wxQ1lWcEN3SmFNaUN3MGZ0RGM2ZHdDUlBZcXliYWNJalVJRGhlSThrWnhqaWk1UlJzaE1od2lPZ0VYZDNyZUU5ZkhTQU5YbU42SFZ5RTAtMzdNbFNOa1VfQmZXNEdwaFF1OUFUaDFVdm5qN2FOa2JHOUw0VFdwQnB6UnpXT3JKOVI2SWcyVkN3REph?oc=5",
+     "source": "Al Jazeera"
     }
    ]
   },
@@ -542,154 +552,124 @@
      "source": "Defence24.com"
     },
     {
-     "title": "Philippines targets recruiters tricking workers into fighting for Russia",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlRNWHFVbzBmWVZKREhOZE9DSkMycEg0X3kzYUZud0NBTG1iWGZveUdUNk1GaERJX2Rreld0WUVUWWZNbUJqZTNTaGx1VmVFZjJoWEVlUVNZeVNvX1J5YnNXN1ZoQzFWUlhhWW8wM3VwUnJCZEh2Mm02MzRqeHJuc3VBR3FFbldMQ3hvMEJ1N2xHSi1aTUx6dmFMcW9OeVVVT3ptRVMyc2RKMHM4YXphdnphMUw?oc=5",
-     "source": "Global Construction Review"
+     "title": "The Iran War’s Energy Aftershocks in the Philippines",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQRXUteWlFOXRuWGE4czNzUW9Lc2VwNHB6a0ZBWTZ4LWxwR2lCZGJZM1pXYmN2MTBNVkFETFV6dEZPQ0FINnBfVlgzSVd4VHJrWXJmWDJSZHV1X2hueVQ2Z0xZR21BNHo1NWV4MXpJYVlVeXFpN0UxcE5IUjNpNWkxV25pNk5YM2VsVFM2cDNLVFF4d0JJQjhRTUlwTDEtUjY1cjM5SzZmM2FTTGsyUGI4R2dnUkdnWWQ1MVVwU1l5NmdUYjF3V0hNSXJCUW9TaDdGNlhuVWx1YkdWdFZiWE9SQmdCc1l0WUk3RE56ZE1YVndBUGRyc1lRN3JzTGhnc2JHN0EwMEg5Z2lkTGRBNFR5Y21nVzl6NHR6UVJVUloxM2JDT3lSTUoycG96UDVCT1pGOGo5YmpUZXdsdmhrLUE?oc=5",
+     "source": "Baker Institute"
     },
     {
-     "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos"
+     "title": "Another Filipino has reportedly been killed while fighting for the Russian Armed Forces in Ukraine, bringing the alleged death toll to four. http://tiny.cc/bm1f101",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDdjU3VOX29qdlJzOFRHWlZENXRpbzZqR0ljQzlDUWlreUlVSkh0QjVibDFNcW9fOTdIaUFWU3g0SnJZUHZGc3ZtVjVHTDBuLVRVb1lzeDdDTEVZWHY3ODJmR2toMlBwUG8yTWJlMXZsLUVkN292RjV2d25wMVVuNFRFblI5MFlWNS14TDFQMUtkcnJYaThPMVJ0WnBxT2NLbjBDQnZ1REItTi1rX0htR3U4NDFJSm9CcEUzbEVaZk1wd2pvcnZLcjFzYm1BOUM3RGZOWE9Pcy0xdUlxNFE?oc=5",
+     "source": "Facebook"
     },
     {
-     "title": "Gunmen attack Philippines army base in southern Mindanao, injure four in ambulance",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRTh1QUoxWlEyWGhsZ0kzVWlxazY3Uy1zRk5fX2FWdWkzazBfeFRtMGxzdzJFVFc2UElTaE9zSUNjNng0QWRxb2dEV29KQ3Z1NXlGdFJvTXJpTlNELUt0bmt1TXlhQTd5NEFORmQwRUdJLWplcWdGdXFOaDVuaExYYUswSEFWQjYxQWRxYzZlVzhaRWRzYWl5ZnlyU1lodi1xUXFSZ1VLRk5CbXR5b3VOelJEV2Y3SnlDaE96VE9JeWJPVjFjOW90cFJyU0pES3FkR1HSAdcBQVVfeXFMTXhBZkpZeldpX3RIN2xGeWpJQ2lHRFhwU3VUZ01YVWJiZFlHUHFIM1ZTbDNrYTI2UmVpblhHTzE0LUtUR1JNczRGR1RUYzNUdUdYYXFGeDBvdVQ0Y0ttcWd6cTNOVnlsN21URGs1ZGN0MDRPMGRaRUhpcVNWU3BrQnhtNUlBMWVPd3I5QmxwWkdLM1pOdFpsVnQyUnRhRXA5dWJGWEtSU2IzemVxNjNrVTZvNS1vSUtuRC1wNDA3N2hqWDNtRVVGSENhMWgwWmRuRmxKcHRfUlU?oc=5",
-     "source": "Malay Mail"
+     "title": "Putin’s Pinoy pawns: Filipinos in Russia’s war of aggression against Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbEh5ZmwxR1VxYlljS05pdEU1d0R2ektfNTRkQkU1VUVZa1Bod0NzT0ozOGI1MkVTR2Z3TWIzaklVcGlvX2Zvd2JqQURzclU2cG11THVhdnFSVkJ0YWwwaV8zWE1aaVVJZ2p1dTNrbl9pNDJEenlzTGI1cVN5UHZJWUNtUS1TV0hqeEdTTVdLVjhLNWlWZzRfM3BCeTBlMmlQWHhhMkhZWQ?oc=5",
+     "source": "VERA Files"
     }
    ]
   },
   "Qatar": {
    "headlines": [
     {
-     "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1E3cHNpOVkyWjZ5NHdyQWpyUjhicy04TlNQQkwzcEd3TlNNMGoyV2hFazIwOVBaSGRDeDJUd0REcG5Eb3Bab3pPWG1sRnYzQU5McHVYUW1ENmlzT2hPcFIyZV9JNGZfdXFrRzJ0N091MnpzT1VRUTVzXzRQNDd6ZTI5OTMtVndGTDY5ek0tbjhCSzhDZEthaUFhRUhtNXgtZ0FQcVREZHBXNUI4ZzFrRmtR0gG3AUFVX3lxTE1VbXRfZGhrdHFURjN4RmZmQlZoa1dvZERPSGUwYWQ5ZFVKNnJHWHgtY1ZiRlp3Qlhubjk1QkRlZWxzak16UmxFdUhIT255ZE5md0paaXNhMUJSamZQT1NqQzhBYmhBMkxpZmVEMlo5czlhcXFxbU5iUnc1SWJkZVhhckc2LURUOGxvamU5ZWU5Rjhzd29FbjFNQlFtWExiVmRXa0ctdFF2MWFPaWljODk1YzNwcnk4dw?oc=5",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Edison Says Qatar Still Evaluating Impact of Iran Attack on LNG Supply",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjFfdmR2R3FrVEhhNE9lT2lqMXZVYnBkRFFkZ3E4OHI3aDlKaTRTcjQ3SzR1a05jVzRmTzVfaG9RMlI5TDIwSjFXU3VwclMxMUptNU5qaXJmX2pSZWJtV2NiekhibDdpX1NwU0Q3RXdPLWVKU0FWZnZaSXZvNnRPcUU2LXROc05LUUY4MFFQaDBNcTFHakh0MmZUZWliT1BkY09j?oc=5",
-     "source": "EnergyNow.com"
-    },
-    {
-     "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2ZVZkt2Mmp3SURxbEUzTll6N1Y5YjBGaTN6b2ZsbFpvWmo2Y1NGOEw5MlhoUUJxaFpqcU9wM2NkMzUtaVNIaXVLdWVUcGtlNDF0dVcybnRuLTVjRjJZOU5fVFZiUDFITWVLZF95bkVjNjU5dV8xcERJY1RCOWZMT0JEUmZwaGUxMXFWUkJPRjZQaFYwNEtCOWFaUk1VdXZLakR4T3d0cjh0Z09RMVJlYWVOONIBuAFBVV95cUxPTi02U2NKVlNnZTJZTWpyVWV4aC11am1ydk1kbzFoR252LWcyQmtMMFYyYVlScEltYm1RV0VWT28tV1l1YVRsS2xhZklTajFycXdDNk1RUWhfQlBxNkVqQlEzSUVNTmxUbUU3a0lEOE53Z0tQUmItZGtMRGxsQnVVelNXN3doZ3hGMHQxUTNVb2dTUE1ZS0ZWZEhzRWJrNENmVEdKZXdOQjBLbVQwQnJnLU5UekdnYjBO?oc=5",
-     "source": "Al Jazeera"
-    },
-    {
      "title": "Iran Attack Wipes Out 17% of Qatar’s LNG Capacity for Up to Five Years, QatarEnergy CEO Says",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYWxNbGs0bmxYTUl5R3NrZXljOHkyT09nYVFJRVBVUjdjVk9YOTlORWJFTzZZTmVOMnhXTzVzZW92Skx0VllWVXBJUGZza2UtMGhfdGVKSXRmSnBSZk44SzhQSC05Y0l4Sy1Nb0h3TUZIYkZxREhBaXZIS0hqTENvMlVpVUpvOWNmb0s0VUxLeTVxOUpRWG9MZXo4UGg5MjVLNWFlak1rWndXc05hZ0gwSVlEQkVaRHlVZFc2OA?oc=5",
      "source": "EnergyNow.com"
+    },
+    {
+     "title": "India Sees Qatar LNG Supply Cut After Iran Strike - Energy News, Top Headlines, Commentaries, Features & Events",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWtlUEpScEI3aXZTVk9wdVBPUDFKQ24ybU55X0R3WlVYR01kUTY0LVhUMjh5ZF9PUlpxbGZ0QUE0ZG9ieGlNbHNqQmxEclMxTzAwQ0FQRXJZbmdFSXNBaTlmVEVIcUJ6U1FQUlBzTUExVGlYaThsUTctLVlwaGxvNm9la3EtXzA?oc=5",
+     "source": "EnergyNow.com"
+    },
+    {
+     "title": "Qatar Charity and Hamad Bin Khalifa University Hold Roundtable on Health in Conflict and Displacement",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWJ0SDZiQzFhSXFXcnRRUlFGVjlRUE9hVVMzeXIwbnNoUVI5S3c4c0cyb0Z6azEtVTFDQXQtNGZ1MFZodF9sRHZWendJbFU1clBDc1l5VGZ3aHE1YWR5YVRwWWJ2S0dGM2F5bkdQNXdDX085NXltZFpQdW1ZT1h1ZEJWZklsSW5hUkc4RE5mbVMtZVQyUDI4?oc=5",
+     "source": "Wisevoter"
     }
    ]
   },
   "Rwanda": {
    "headlines": [
     {
-     "title": "Group urges Rwanda to withdraw troops from DRC",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDhfRUhkMlFuNnJmZF9GSlc1ZEJvRnVaLUw0WXBrWU5XVHJlaUN1UkRneWJPWFlNVzN2Y2hiRFMzNWV5Z1hWTFRHb3JkVFBmbXVtRGYwTWFQV2p1X1d6Um5ZVXllWjVUTUM4WlRPb0g5TmdEZURFdGFYUjhtWklza1poNFQ?oc=5",
-     "source": "The Guardian Nigeria News"
-    },
-    {
      "title": "Gen Nyakarundi briefs Rwandan troops ahead of deployment to Cabo Delgado — Photos",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFI3Y0VpOWctODU1T2ZvcHhBNWVyVDJBOG8ycER0TFphVUV6ZE1XbFJZaVVzZF9QSVczNGl4VE9ZT2FMcFZwVXlvVjVOQmpyUWRmX2VoZ1F0bm9LNHdVbnZDTkhiZGtodUMtTTVpaWlCU3kxdW5UZEpiYm5MbUp2XzU0TXZKYTdwMHVjM1JMUFVxelRnVzV5ZE1qNjdmSXpkRWN3THdGYUgwYUV4NzJ0bEV4M2U?oc=5",
      "source": "Club of Mozambique"
-    },
-    {
-     "title": "Rwanda prepares to rotate troops and police serving in Mozambique",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWGVLOTUzWDBfOWpRUVp3dG1rV1d5LTVtbXN2Sy1jdFEyTzg5RGxtVlZQMTYzNmtXNmp0NjdITXdKVEZVWVVYaWVhdTF4bkN1SUVBeVJjRFhWY1hneHczQjZxcnBBQkhFZzdwSWtZdk9CSWJ0WkY3Ym5jdzZJSEQwdHRqX1p6bHJVblFvQ3Bjc0x1Tzg?oc=5",
-     "source": "Umunota.com"
-    },
-    {
-     "title": "Harvard Staffer Accused of Promoting Rwanda-Backed M23 Rebels Amid Growing Controversy",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPemtzZXJJR1RmZFBFY2pKZ1lTT0Z4YWZmR25JU0QwZlhOdFkwZEQ1c3RrRmJGRVU4R3VqaVdQV0lzVGdyNk5abGoxV2RDUHFZdXVYZ1B6OExFLU5vTXRxWlRSOERCYXYwU1Nkc2JLWThUMEYxbnNrLUs0Tnprb3V2eTlSc2Ffd0g2Nnh2RzJQaVltQ2JqSVJXQ0FjdGUtVXRTbi1PemFkMmUtbGFQeUVVLThlU2JKcVJ6VndiSkNDS3FhdUI2dUo5NWQwQU5oemVkUEwxUzNfcEd6dVRx?oc=5",
-     "source": "University Herald"
     }
    ]
   },
   "Saudi Arabia": {
    "headlines": [
     {
-     "title": "Iran, Houthis issue fresh attack threats in Hormuz and Saudi Arabia",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW9ObzdwYmoyaDB0NjAta1pHZzM4NVZJOTJvNDRfUVJCX1FiM2JMOVQzX0k4TENadUNPQzgxNmpZcW5JTUJLQXFJM05kWWkwZXV3M0p3S3RZZnVnMGo1YXdxdGdDWGN3RXk0UWdTbEI2ZlBtWXFGNVgyemF3NGhsbW1NX0pKWXpwUlBtQVE4UGZiN2FOZG5GSHNzaGd2a09aUVJ2bDFxWW8wWGU3TFlNdHREdm1PUQ?oc=5",
-     "source": "Riviera Maritime Media"
+     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
+     "source": "France 24"
     },
     {
-     "title": "Fighting Continues in Yemen as Saudi Arabia Continues Its Attacks and Repels Houthi Strikes",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqY244WC1kSEQtRmsybDRhczFBTHRmT2Y5UUhFNVF0RHhCVXVGNTdwY2hLYTE1NDN6UHRuMkRDdVN2TzU4TEJSUVN4TjJGS1Vu?oc=5",
-     "source": "شبكة يافا الإخبارية"
+     "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
+     "source": "The National"
     },
     {
-     "title": "Escalating conflict between the Houthis and Saudi Arabia",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmhlZjJDaktsci0zazZpQUJlSjV3U2hzU2F4YXVwekFiR3UwYWg1UEJBOHg0S1NFOGRtTkhycndNSTVmYkx5YzZOcjJqV3RSV3J4RU4ycEFRLWVvOGZ3MFZIUkY2Z0RSa0FiS3p0aVBicC1mOTNxckZRWkJPYi1UUjNINkkzTXEwTVd1VHljMkNIb2pjb1FkTENtM2lXdw?oc=5",
-     "source": "The World from PRX"
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
+     "source": "Anadolu Ajansı"
     },
     {
-     "title": "Saudi-led coalition says intercepted two Houthi missiles, drones fired at Riyadh",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nZGE1OHduUHhhRVFsYmZkQ2MwUHFUZUJZTXMzOVRBNWhnTmc5T2RFcEJadzY0ZHgxMHNBVExuZmk0LVFDNUhVZnQtZw?oc=5",
-     "source": "The New Region"
+     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+     "source": "Reuters"
     }
    ]
   },
   "Somalia": {
    "headlines": [
     {
-     "title": "Somali military helicopter crash kills 13",
+     "title": "Somali army helicopter crash kills all 13 on board",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
      "source": "Al Jazeera"
     },
     {
-     "title": "Somalia: Intelligence sources allege UAE-linked drone attack on NISA helicopter",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0Z0QlBTVDIyNFoxQ0xxUHg2YmtmUTdxU0otVHRKQmFRSURucWFwZWprS1U3eUgzVlJhS3pPeEpBd2RKRDJQanM0MjNNMjJSbXYwYjIxdHBnbGdQOHRhaWFITm00TTR2RTVqT2VwMHBRMVh4cTRXQ2xhNG8wYXYxeHNSYnR5OXQtTTVDWHpvajFzdmpRLWUydmE1Qm5CUWJ2akRXUDZzd3pWUjRwUVVWdFlLMnY?oc=5",
-     "source": "Sunatimes.com"
+     "title": "Somalia Military Aircraft Crash Kills 13 Amid Escalating Conflict",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUxzMkRRcHY0emRobTVyWkZoNUsybmF4RER5eWNlOW42LUJhWVB3clduU01mYmZUUzQ5T3FxTXliQjdkVVBwZ1VobDVEV1FQNFM4Tm9oQ0RDOVFJU3FFZFBuWk5OTkhLTU5HZ1lXZER1LTFmWmJaN0dQUWhyOW9MQWUzUklYWFpQVkp6S1puR1I?oc=5",
+     "source": "Arise News"
     },
     {
-     "title": "Somalia military helicopter crash near Baidoa kills all 13 aboard",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2dBdER1VG5TRjF3eDI4azVISHFHcUdzb3dtdnEtU0NlT2gyNWk4T0E2Z2VwRlI5dmYyWVg3TV9ndDJJTVVOZm5RYWhhQmJRTUJYbzJNSWlRbTVPYm1DLWNJbWpUcHNjazBmSlFHaWJvVE9odjh0NER1NVJEdmM3eVZpQlVlZE9ZRHZyYWxtV05HRmNDUWhLc1FKVUI3enpkd3c?oc=5",
-     "source": "Somali Guardian"
+     "title": "Somalia's Intelligence Claims Al-Shabaab Commanders Are Inside Baidoa, Fighting Under Laftagareen's Banner",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDJvcUZqSU1mTTJEM25NTjQyRko4QWhxajR3RGdrTmRZd1RJN09lV0FKY0tIWFZPOW14WVJtMlpUb0VCc2xYQ3dkdHhCSzNQRWE4Y2lfSENGT2RsNWFwckg1V0pVVGlSQTdVMjlNcE1laGNoZkFDZnNQd0dBcVFBdlF1dWRGbldLTWc4dDhtdzIzUzRTM2Z3eE9NVWZxWTBOdXlhMUR6YlR6RlRwWExqdHBkcmFqVDF1enhVQzNGVDZtQWxsMEE?oc=5",
+     "source": "FTL Somalia"
     },
     {
-     "title": "IGAD calls for immediate ceasefire and political dialogue in Somalia’s Baidoa",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPby1ZZENGbWFFaG4yZHNrWEFwRUdhUWRZR0ZyNzV1akhEQnZOT0lNRWFueWlnZWtMVmNxd21oVGFFOVAtUUV0NU9lWHVxbWdqVkxDeHk0LS1aeGVqSVdtNENpUTFqUm1LbjNTNDMyYjZ2MWdQS1FlM2RZcFRzQlluc1ZNVkxENXd6YndwSWpEcEJsZm53a1lnRjBmbkJTVkRzRUJvb3FnMXdlSFg4WG9uN2dlR21DQmF0VUlLdUVCSXk2clRoYkE?oc=5",
-     "source": "Hiiraan Online"
+     "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRzYtRlhBUkxBTDR3QXF0d3E5X3FlYXRlb0ZJOWw3bTVzeTNlUFJxdmlGYk00ZXlZdmtLSXpMaWs5RjZtN2lsVE5BRmhLZGxnTG9PRVJJYUNheXJULVNfUVgwQmItWVI3OHdETGZ1TUpZMTdNZ0k3WXh6dW44dkR4M0FZbmlkNFVNb2R5TDZqeUctclFfbFFUeEdHQ1VuRlJ4MFdwTTBZdmpMUzhTZlBDNWxvYVVndmVMSXRmNzkyZEhaU1dBMjUyMFlVRUk0SE5PRkp0U25Vc0JSNGNtYlpVenFmaDE1Zw?oc=5",
+     "source": "ReliefWeb"
     }
    ]
   },
   "South Sudan": {
    "headlines": [
     {
-     "title": "What war and conflict mean for people with disabilities in South Sudan",
+     "title": "What war and conflict mean for people with disabilities in South Sudan | D+C - Development + Cooperation",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNW5WcGVFakpIZloyYW1jSFktbU5TSl9LUWZ3cTVFWk9hX2d2TzZ4dmJibEJjMkowOTYtMnNFelV2TGtTSEJmNktSMDNCWnJZazg0cTREZUtwc2NBdzF3bGpsUmNxaWFMQklmbURWLTRqTmZwZGQtdnVSS0RKWWtJLTh3RQ?oc=5",
      "source": "dandc.eu"
     },
     {
-     "title": "South Sudan: 80,000 people face catastrophic hunger as conflict and El Niño dry spells hit harvests amid declining aid funding",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUtoUk5GejFBTmlXY1NZUUR5NzA4aWpmek1wUTJBeWpkeEc0MGdfbjJ4akQwVjljYjdTVThPQkZaVnFOXzUwRWRMOXhQUXVwa2pndWNhWENNcG5NTjhhbDh3c2hZdXpaeVhsLTMzTzF5QUUzd1BKLW4zV3pwSlE2ZGNpSmtscVhIaE1hazYtSnZnSlpXdUNjcjRXNm93a1lUY0IzVTVqYWJlNGdDVU1TY19MamZPOW13cUVURnFKRQ?oc=5",
-     "source": "International Rescue Committee"
-    },
-    {
-     "title": "Across the Border: South Sudanese Perceptions of the War in Sudan",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFFTeVdfTUJwR0J1cFh4TWgtWFZnSHNDOVJ0djJLSktaOUs1dnRIemFkSTZfQmlTX2RfcXV4RU9EX29MblBxWEc2LUg5eE05Skk2OVNudmFOVDdTX1otZk82dkRwdHlSeUh6Z1FtYk5BSzBOTjM4X2dVQmxreDVDYndGZHd4TmJ0TDBmOENGZl9tdEZ4MFJBNXZYLUppa0k?oc=5",
-     "source": "PeaceRep"
-    },
-    {
      "title": "UN raises alarm over famine and violence in South Sudan ahead of elections",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByalBQTXVoZ1MyVEZnakFhdE5weV9vWm45MmYwNno0QTh2LXBiSU1yRzEtZE8wVXRVcUtrVGQ2R1lTWXplZlZrX19nd1hxb2dTS01POXpDX1NxVm1oUXdNbFJKdTg5M19GSmZDTG5STm5yMmhQNGIybEFQd00xQQ?oc=5",
-     "source": "AOL.co.uk"
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHZBMWd0eFdvNy1ZR09IZE9MRlhFUFBvbVZYcUZuN0dKNGFoc1JoTklrSlpDT3JHTjFfbnVyY1JOQ21uXzR2Zlg0NFRPR3VZZmhkNm1rZUFmcE1zTEd4ZnBwc1ZITGVKcmpUQUZ6NWpQQko0SGdUU0RMbjg1cmhneHd0Q1BlTkx0aXN5bEZOY2ZOcDdVMlE3bWxHMWlrcUVCMTR1aUtSSUhwcjNlZFc5M3RB?oc=5",
+     "source": "RFI"
+    },
+    {
+     "title": "Extremists attack pastors, congregants in South Sudan camp",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLTVLUVZWSjNyQWJqX3NwYWhJcUVROUswT0FyallOaWtnaE1RUzFhSVNRYVlCbzRoblJZZ2pyMmxteTZtR0ZZWFFIVzdrU3c3NWN6QzR4S2ZBQnNxNUFqaXU0YXhGcE9wa21zbHdSaktPQUpMYzVGbmQxeXJKa1JrVFNJQkhQd3RGNDc1SWsxaU5TUQ?oc=5",
+     "source": "The Alabama Baptist"
+    },
+    {
+     "title": "At Least 36 Killed, 25 Injured In Communal Violence In South Sudan",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlI5YjhTLS16cEo4R25BS01wMVFVX0ExNVNYZ2NzU0ptYUxFWnYwZUwxSzdhelpZeGJfa2hTR2hzcjFpMUVFclVCZnRrbnd6ZE05VHlET05CT3NxbHFabmtZVVB2dmhoNkstVXhEUXprSU0tNXJhWVhVVHRPVng5TzJjTEI2aUl4VHdmVHVqNUFmcWlSVjhFM0FSU0JQR0g1dnJ6WDE2bw?oc=5",
+     "source": "Channels Television"
     }
    ]
   },
   "Sudan": {
    "headlines": [
-    {
-     "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Central African Republic confronts Sudan war fallout",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeS1EQ0M2ZzRLdi1MUHo0aXZnSzR1VW1CU3NadnBaS1VkUlVYQ1kwT0lPbmx0SWR2RWxrN3kzZ0Y0SHJtVENYUDFrT1kxMDZKRF9MQ2dBa3l2ekN3ejlWeGZoNFVQOFJjZmZrdkd6UEllUEU4RnlDME54dWRjWHV6V0tVN19KQ29NYktOZGVjc0VfNDhQRUE?oc=5",
-     "source": "Arab News"
-    },
     {
      "title": "Drone attacks fuel displacement and famine in Sudan’s forgotten civil war",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMk9qNTBLdDdTVGp3TS1ETUFKRWthV0J6U3pDVVNXQ3pzbUpfb0Vvem9VeGZyalN0c2FkZXJQN2hqZVo3LVFtSEltclFoX0JncXRrcjJzd05YaUROUVB5NTlJQzBka1lZZkN1RFFxUEI4RjQ2VzRCeVEwd1ZYazBKdjNEVFYyQ0RjcTQ4MnJKRFZDLThHTWR5a0NqZURkMTVEM2x3dWlPUUwyWjhLLWhZcmFWMlhGZUU3SEE?oc=5",
@@ -699,25 +679,35 @@
      "title": "Fuel, Fertilizer, and Food Prices in Sudan amid the Iran War: Implications for Food Value Chains (Sudan Strategy Support Program Policy Note 14, December 2026)",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZUI0Y0tJV1FwTVppcDBhQ3NEdjk0VEdBOUp5ZXQ3T01PcXJMNVpYX3I1TmgydGJSNjA3SDVRNUJzRlhmQ3ZhVGx0eF9NQXBuOEU0SWZ0OXhvWkZXVWdZT0lZMmJrMHpDUU1lRFF2WWhocG1fdTZqaWRVT0FfdnhMdlNsNmxXejBaVTE3Vk1Kcm5oTndmY3ZEWm9NdnBYeU9VRzNzUncyanVWX2Q3N1hIV092TmVWNE0xaWxHbTZfVEk2NmZzQnVDN1p4X0FHbV9tNWRzQm1SZGdKU1VqNHFGN2NsT1BIWWdFZ1Y2UG9ZcWlkbnJoamRrdW9MN3FuakVIcHd6VFB6bFM?oc=5",
      "source": "ReliefWeb"
+    },
+    {
+     "title": "Football shirts redesigned to expose UAE links to Sudan's war",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQk41UkVzWl9ic04xVlBFM1NnT0pKcDZ0MmdEZFdKWVdaQU9JNWxuYUxScXBFT0FYNjhhZWNpNUYzeER6b05LSVdmT2Z2ZUlwbWZaZ1NrSUpqS3B6R2Fudl9fa0lIUUZuWnZ6MzNBLUJzbzVfVDIwM0VDYkh2bXFiZ1diV0ltdDAzdHhB0gGQAUFVX3lxTE5RTV9wc0NwRkI0bmE2M3BWSTNVQUxTbW5uYS1fOU5OSlo4UU94SG1Gb1c5WXo2bXRtcVdRT0hsaFlnNXBYZlBucnRTazF5Ym5tdVhqRTZycmgwMG1kbEJfMXlMd0dfOFlOYm94bUlUVUlybWVEWW44VkRzdkE0V1RZV3JDYnhDWUY0bzZTRWM2cA?oc=5",
+     "source": "The New Arab"
+    },
+    {
+     "title": "Sudan's largest medieval church emerges from the desert after years of war",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUFKMjRwWDRLTkw1OVJERUlTT1VrXzU4aTVvblV1SzVkNHFVSHg3dzhoNVNwdTRGMk44emtKUFo3c1pxM0tCdEI1bFgwMmlRczg3RC1OQnRRZDRUUXRuUndvTF9FUzQ4ak9KMFdhVXhJa3NNcW5ObGxpVnAtd3VzbDBac1l4dzYtOVVFVjRMRDdDVmlpVXBRT01iNGVrbUp3OWx2Yy1DVUxPc1FoR295cGxB0gG3AUFVX3lxTFBRYUJRZEZYdzBrLXEyeWRyazRsOV8xWWUxbUl3UW5QbWZBMkFoY1ZvYTJaaEhyTm5sbnFXMzhXUDNvVUtVZGh4WHVxRDNiYWNOVEs3b0FTM2xFNXhJTnFIVDJSRmZSTklJWWhXcFZhRVdMRlJoSkY3bG1mWTBMNWE5elhhYkpscEVOWWdhUG9UT3p3VzBzZU9GT2x4UHVnSVNhYjhldDJvdERGZlZfZmxQaGxXVko1NA?oc=5",
+     "source": "Africanews"
     }
    ]
   },
   "Syria": {
    "headlines": [
     {
-     "title": "Two years on from the fall of Assad, what does conflict and political violence data tell us about Syria today?",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN1dLRVZJbmpyYXBBamRsZzZYRWNjS0JZeVBLSXNyenB4dXBvOEl6QTdLYU1nd2pKUEFTZ244dzROcm12bFB0cFNHYWIwb1pPSkM2My1aSnB0SmlsNThHdkNUN3JseExSb1ZXN25ham5fRjlzLThud2hoaEZWTF9GSHRDWUgtd0hWY0c3ZDBnMW1sazE2X05rTmUyN3Rrd3RqWFZsWUdnUzlISDBmSXJ4a0lZb1JFdWo2Z2c?oc=5",
-     "source": "ACLED"
-    },
-    {
      "title": "UN warns Israel's actions in Syria could reignite conflict",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3NXOU1xblpRUkdnVExCMi1YYVRCWlQ2TUwxUXlJc1pKNi1hUkg3VUE3cU1vRWd3VGFZVnkyZUp5Q3dJMFJsRmhHUmVhQmJaWllQb09tcFBMMHBLZmo2Y0dVVEJ1a2tHNGh5alpKLTIyb0NoSGpJdG5iVWhyc1M2TVR2Mzl0dlRzWVBwNVFTSjJyeG9TRWVZcy1ia29IZnBEMjZzaTRlanNHblgtTWswag?oc=5",
      "source": "Middle East Eye"
     },
     {
-     "title": "Pakistan urges Israel to cease attacks against Syria, withdraw from occupied areas",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWXVPWVl6aXJYZFBFSDhRSnpYZWRCWUZqVWp3U09qZzVKNWJ6bVczNk5menI4al9UMjJWY1lEMm02el91NXR6OW5yLW1sMTFJOE51STBkOS1FaE0zTFM2aW5GM1FmcHM5RkJMQjV0blptMTRUOUtUeTE1cGpZeTBra3gtdy1uZEdYY3RlWFFKUDFrUXZyd1A1OGJpY205THZzcW9ULUJVNjJ6emtWaS1BRnZmNzZaWV9JZ3c4SVpXRQ?oc=5",
-     "source": "Arab News PK"
+     "title": "Is Netanyahu’s attack on Syria part of his greater election strategy?",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWtobkdneHFUQVZ6cEs1Uk5Kc0VKb09CSmRwQ1M5STJOY01ZRF84NUN4YlVoRkxUa29hMU1laUxjSzVsVW90dHIzZi11bGRIdi1MUXZ2ZUtnYTFXbDFXc0wzSkFDTEl2WDVCUzlRb00xdWpiX1JsS2dyVUFsQXdKM1I3amUyd3ExdEROMnV1aXctQjNUd25sVFFWbmFRR2hlYXFOMXhn?oc=5",
+     "source": "IntelliNews"
+    },
+    {
+     "title": "Syria’s new regime faces an old problem as jihadists within its ranks threaten Israel",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QUlZrN2N6WDBzemllX19MNWdLX3R6YzZVdjJBZ2ktQUJ5SmU1ekF2MEwyeGdRTEdNcmpFTi14SlZ3Zk9vQnQySXhoRy12V2t6RjZ5N0tDWmlFcWRt?oc=5",
+     "source": "The Jerusalem Post"
     },
     {
      "title": "Israeli Forces Intensify Raids, Attacks Across Southern Syria",
@@ -729,24 +719,24 @@
   "Thailand": {
    "headlines": [
     {
-     "title": "World War II 'Death Railway' station found in Thailand",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDhINmwxU1VlUjZGMXhXWkh2MjRZb1ptbVNFdUxPRk4tRFBWTVZHVzllYXBUcElFcFN0RXhBdkVGaEg2SkgxSjNPUFZLejExSHBua1Bna0llZHZfU2E0YzVRRks3eHNqdy1UNG9PdDVZWFFQWS02Zk1fZk9SQTAxMldfZXMybUI5RVRTZGZR?oc=5",
-     "source": "DW.com"
-    },
-    {
      "title": "Thai Foreign Minister Says a Thai Recruited for Russia's War Has Died",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3JuRFdmUVA2elNMQXIyRm5qb3FkX0IyN1loMUd5cUF2REdzQWZBckk4WTNyRlNzSGwzWjNsZ0NRTWVoZE5YamFDVDlwdGlTNm9ZRzNYRklnV1VIelN5Uks3NDgzTnVJMWRUVHAtZnJNU1NFWUVUV0E0YzYxU0lkanNlcVNGd3AxdmZTaUhLeTkxREdCTnZZZVM4VF9Ja09ubTJodUdRZkE?oc=5",
      "source": "Stop Russian Recruiters"
     },
     {
-     "title": "Thailand raises concerns over Thais allegedly tricked into fighting for Russia",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUVNR0l4THAwQXMyRjRmekNtZW5ESWhJd0o2Y3JteHptQ3VqMVloLXZXblZqT09hLWlpb004aDZiTXV5YzJRdXVaRExYTHJVNVZadU90ZUx3T3BsYmd1bkJHWWdaeWFHU1dwaGxKN3BEemZuakxPNS0zZDhJSHhsNUgxRkRzQVZCd2NXTlVBVWEyYXdzRDhFV0xWSWVqWm1wMXlFdEZGdw?oc=5",
-     "source": "Asia News Network"
+     "title": "Foreign minister concerned Thais being deceived into fighting for Russia",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS19Sdk9hYUJTM0JPQjVpTkZLSXRNYk5QZm1PcXd3WGNLbkJjeGJuOU90T2hPdWJBOVEwb01vSkFGVC1rS3YxQVVnR3VGbm1YWTB4VWwwN1A5d3lJN0xEbTBIc1BPd3paV2tVZjlpU1lnX2dtV3JFWEF4U3NsQ1N3UFlmVXZGR2VVOXludzhwN2lwaFdHNVB3SFhPNERzbW96MGdkREM0czFaOHlHeFJleEI1ZTRubkZDbDhDOVFraw?oc=5",
+     "source": "Bangkok Post"
     },
     {
-     "title": "Thailand’s Deep South Insurgency Flares Up Again",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrX2Izd0NBRjFZeVltTlIzb1BHaERMNlBZS3E0VnI4RElGcDNDMHl6eThYb19QNVJVWVFYTmYwT0lMX2hWNDFWc0R3aXZ6SEY2Rm1Da2tvRmxzNHlic0liYWVpVmswWDdSS1ZqSTk2WkRrcXlRczd4X291dw?oc=5",
-     "source": "Substack"
+     "title": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aRDBsQWlfbElTa0s5MlhtbmN5eVdPU0xJYTYwTEhxNGk0bVF2b2txWXZTTkhPWHNFTGEyelBkR1paWXpQZEsyOTg1UmJ5R0tiUVJZdVkyT09UM3pJZ010UnB0OA?oc=5",
+     "source": "Nation Thailand"
+    },
+    {
+     "title": "Sihasak reports one Thai death, warns against signing up to fight for Russia",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XcEdFbkhlNF9Obld2bWdKSHRxU20xNnZzdkVaRGJoMGVLbHR2MUNqeUozT0FuV3JMclN0NnJQbzI2clNiQm5vTl9QNXBjNGIwS3NGTFBWdlJlajNYZTM2d0tR?oc=5",
+     "source": "Nation Thailand"
     }
    ]
   },
@@ -761,43 +751,43 @@
      "source": "The Guardian"
     },
     {
-     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
-     "source": "BBC"
+     "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5",
+     "source": "France 24"
     },
     {
-     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEpDMXYtZS11dDhkcDhiOVZYWVZwVG9aRVVfSkNGRlNxVTBobnBzWERQem9VZFlVZXlDMkFZQVJOUTVYWWdmbGtJbjQ3dTlVM3czV29XSVg4RFhmTFI5aXRCUGhrSkN5elZzSkZrSm9sYVlNaWxRWVBGcUt5NWFQWjBPYmc5NlRPUGpQZnZlZGk0alBNQ3l5aklseDFKdGtwb3VqNXNCdWJDcXcza3VTMUxzbG9zZ9IBuwFBVV95cUxNcDdNYmI1OU1aUnVwcUJPOUU0RWVZN0hwdlBZTWhYVS1SdjhTVjdudG5ZaU9MUGdPeW9IeU40Qk96ZGNkRzZWV1NMT1BPMEhVV1d6TE5WNTI5Wk5nS09TdWNvc3RNOWo0UTNFanRaVGlfb20xMnRTREdoUzVZdkhWZmFsS080eUtobW5LNm0xZFBOSVNnTFVYTWV0VV9MTl9UWkZKR0wySU1rUEY5a0xiRkxJUjFrZTdqczEw?oc=5",
+     "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJKcTJpWW5nSkFWaGpIOThTSTVQZm9WNDdneDNGLXh4dHp6T2VmNGQyT2JnR096dEFkc3Rva1pQdVYwMWxDNkk5dHBKd0RGS1ZRRVBvZEVsbFhqcUg1aGFMWkVUbzZzZW12WFBPbGlwYVpFM1VQbFczV3RFYW9rZFQxa3IxdzJZNDdGRm93dFpPcG9tY2Q0TNIBngFBVV95cUxNOERtbWRmU19yM0FFckhTakYzb2FXV0VMcFhmNl84djVIUkJod2xDOG9kYjBUc01FWlQ2Zl83YWpJRzdYSGp6dUNBZXh0c2JqVE9YZE9VOHhfMTJmM2RaSXhGb3Y2VXFyWnRiWnNNNXlyenFsaWFFcVBrQndwV1RlZVBrSlVtS2JIUzBGSTViclhiTEJGZUVhblJqY2VGZw?oc=5",
      "source": "Al Jazeera"
     },
     {
-     "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-     "source": "Reuters"
+     "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+     "source": "The Guardian"
     }
    ]
   },
   "Yemen": {
    "headlines": [
     {
-     "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDJGeGxWZlFrY1ljdDRlNm1heUlQVUdVZE05YmI4N0JkOU9lbFdRSGd1X1p1LUU2T2xieDYtalRoR1I2RnVYamp1NkMxSzh6X3hlQ1QwLUFuTWxqSDVzRzZFZGxjQkhhaGRkdzFlV0d1OGtEY3hiUnpJODNlVnhjM29yWU04WlAxOEZtY01uaXFwTzdFMVlLcFhxeDdMNkY0bHk5eDFsZW93eXBYa3Y4aFRnZ09OYXMz0gG-AUFVX3lxTE0yblNXeXZhS18yR3pjT2hMYVdpSURkLUk1VHhWZHk3cGpNQWl6Sk1Uak52dVZJMXhhZnQ5TzJPV0tIRXQyck5CM0dXOUEyWnBKbElRSXVrTGM3QkpFS2pxQ3hnSE53aTBxN0p4TnBwbVUwaWVwMm1EeTdEd090cEFEYmtoaGhGSmVnWmoteklUQndxVkNGb3ZZSUdLd1E1RkI2eXpoMkhQc2l0UDMtQ3FaVFRmZERqN1hxbmE3YUE?oc=5",
-     "source": "Al Jazeera"
+     "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
+     "source": "France 24"
     },
     {
-     "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-     "source": "Reuters"
+     "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVdWYjA4c0xCS1dsUWhYM3pKQmpqQXMzallSQW9jaktLeHZrVlQ1ZU1ZWVZYT0NXYk5sZmk2dmJoQlBrSkl6VXVqQnZNRUdFY1BqR2s5UkQ0MFFnc1lndHRMTGFrbjNqYVNYNjNXcjk5TGxPcDBmNW52dDJudEU1MW1aSm9tNnB1bVM4Y2x0Rk4?oc=5",
+     "source": "The New York Times"
     },
     {
-     "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen | Global development",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUERFM29FQVUtZjlfMkszRnZ4ZjFEeTItUmVLSV9zd0RVU1l0OHlPaFBacmQyVFpIMDVJa2htVzBybEUtVXhzSzNPZERTYWRCN2NBWW9JYlY4VXBWWEZYV3pUdmctSloyTDJISnR0dVdadi04WXl0WWZlWkJNX2JZLVpubkRFS0VXdUNmQUp3cllUWDhXR3VZamlNaTdDVjJkcG9IVTJzQ0lPT1pzdVJUaFl2SURaUQ?oc=5",
-     "source": "The Guardian"
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
+     "source": "Anadolu Ajansı"
     },
     {
-     "title": "Nearly 48,000 families lack shelter as fighting in western Yemen grinds on, UN says",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2V0WmU1ZmlyU2drN2NEelE4ZzFDR2NTdTdFaGxxZHBZV2Jvdk0wZHgxRnpNYUl2a2puZHNoQVp1dUR1a3NwTHB4a1ZCajNrVTNHbnMtaDFGNmdpTXI1czJiYm8wZmlpUDlOdHV6Q2tfbUxRSzdLbHZTOE9GbkRfaDZJc1IwSmVsaWNPVDRuZUg0Z21lTFJDYloyX2tCSGY3RG9aNHRNa2VWaUZQcUl4cW1LNnp1cTJMaTBGOTFiQUtoa1Q2?oc=5",
-     "source": "Arab News"
+     "title": "Which countries supported the royalists during the North Yemen Civil War?",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVZUV2s1Um1GYTZRNE1EZTR6VklSUmdlR1JDRV9vXzYycXFVX2I0SEFfS0VzU3FiRmpzMUxfbFRkeWdfb1lzMmUwaV96TDVZc0h6T2QyWktKTVRmVUJrUVRwU3NZd1c4SUZ0TlBSQmY3Wk91NDl1VkkwaXJVTUhNeDVEVEJjWkM1Z1owSTMxV3hGWldTckZBRlY2SEJzNzhZNUFxQ1ZGbzY?oc=5",
+     "source": "Britannica"
     }
    ]
   }

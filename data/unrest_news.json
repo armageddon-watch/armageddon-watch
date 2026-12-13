@@ -1,51 +1,211 @@
 {
- "generated": "2026-12-12T09:42:28Z",
+ "generated": "2026-12-13T04:34:56Z",
  "window": "last 24 hours",
  "source": "Google News",
  "note": "Counts are headlines found, not events. English-language coverage only.",
  "countries": {
+  "Italy": {
+   "lat": 42.8,
+   "lon": 12.5,
+   "protest": 14,
+   "riot": 2,
+   "headlines": [
+    {
+     "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkJfeld3Si0weWVHNzM1SHhFRWVZS19HTllZLWlicUNWSHdyOEZwLVVpdktETXJPOGQzZ3lmM0NKV3ZOVjJlSjQ3UFA2Z1FzVENOVHAycUR5clpUZ2xMdFhHZXoyRmgwVnR1VE92dTJCY1NIQzlpQng3SjBESkhudGpmQlhUWExLQkh2ajVjcThmejRGcGpwN2NISTZYQmdvZVF5bVhNLTh5aUHSAbABQVVfeXFMT2YzR3NvVmptd0pQYy10TjMwZ3V3NVowY2tYTVltbVFVQ3BBcHA5SHFlYmpuaXFodUVkaGtJM2dmMnQyM2tUcFVGV3lyZkVfWWVuZHFJNmp0TGtmMmc3RzZrREI1eXV2M1RGUzZnVl90QzlEWWlCU0stNkc4UXdOX3ZaS0o0Rldvd0pUU3VKbjdEYzdGUWJ3Z0RfYU45cVY3YkY2SEpHRldkWlpFeXQwNGQ?oc=5",
+     "source": "Al Jazeera",
+     "kind": "riot"
+    },
+    {
+     "title": "Lisbon and Rome see mass protests over housing crisis and soaring living costs",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEYxNV9ZUXd6cGRndS1FX2l1LXk4anFrMHh5VVB6ZVJUWU00TEd5T2Z0bzBhSEpWeGR0VWhTejRxanNfNEItQmgwY1ZEcWxQaW9pWEN5R0RQM2lRb2xodkFfdDRTUFFhbkEzTFduUE9yd3RUaWdHdEo3cUhtdmwtQXR0cE42SnRoN2IzTG1Wcnl1R3VtRkUtQTZ0NU1NN3pKbHVLWU1FdmxzeW1QUDRGNGNSSnE?oc=5",
+     "source": "Euronews.com",
+     "kind": "protest"
+    },
+    {
+     "title": "Police fire water cannon at protesters near Rome's Colosseum",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlo0OTh0bzBYSUtkM3QwczZkeWc1RHByNEZnZHRpMXJWbVpVbGJNMHd6OHhaYjNVRE5ROXMxeFBBeXMxTVpUUm42MVU0UnQ1aTZfSVRPWGRUeXF1eGVxMGpoMEgwWEdVV2xjbkdDaF9wNzhjLWx4R0VlSDdSdFgxRnVSMy12TXlrNG9OdS1QNGc5UWR6V0hzSjJlTQ?oc=5",
+     "source": "Sky News",
+     "kind": "protest"
+    },
+    {
+     "title": "Rome police use water cannon to disperse protesters near the Colosseum",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3hsQmgwSHY5RVNJOUl2a25fMjB1bnAwejdOVjJYdkZwY09VZ253bnpCNGxYTDJjYVpGR0ZjZFlLOHlaVXZXcUtLdmFzOW1wOWNaRV9wNlNwSjViZ21BbU1tZ3JkbHFHVjF2emw3elp0RXBxelFGN182b2x5emljUjRGMFNwaWV5QTl2aUNEU3VQQlNocWZRZEVPLXI0c3J3dWRfNE4wRHE?oc=5",
+     "source": "Reuters",
+     "kind": "protest"
+    }
+   ]
+  },
   "Germany": {
    "lat": 51.0,
    "lon": 10.7,
-   "protest": 1,
+   "protest": 19,
    "riot": 0,
    "headlines": [
+    {
+     "title": "Germans hold mass protests against far right",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGVUaFZicTMzUzNYdllqaEVXTl9FNDhPaG5aejd5WV9Yb1RTMkMtSUdmQTM0ZTIwNXZGT2JWaTJvTzhiUDk1TXVMTlJmZDRXSHBScFc4ajFzaGN2V1BzREdRNVNaai04c1FBb2VQU0N2MTNzQXJadjJ6cTB4NElCWXZ4ZmxJdl9jY3BITWx1bW5DREd0aUpCWTlObVp1eWFfakdlZWE5R2pJOG02UHN3Y1hIUnJCR2J1cVE?oc=5",
+     "source": "Le Monde.fr",
+     "kind": "protest"
+    },
+    {
+     "title": "Protests across Germany call for constitutional review of AfD",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTVUR3Y3YmRDVjJScXdxN0hYckZpMDFnb2MwdjR1RGx3QVRmV0I5ZVpiandzRlFaN1BpdlAzT0JCREhpcUh2Q3ZqT0QzZy00NGJaU3p0NXJsQWE2U1R6eWxhenNQUFlMd183RkoxdUd4VERSTk5mQWNjVlMxcjlFNlZfY2sxOEkzUEhEY29iSXZ1SWNJd0hnTHFESFRsZw?oc=5",
+     "source": "Euronews.com",
+     "kind": "protest"
+    },
     {
      "title": "Germany news: Anti-AfD protests expected nationwide",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHBLaENGNEdWenhRWUR6YThiSmctNVhhSU1zWS1TQTZzZ21DR2ZrTElMTk1FTW90QzJQUHBqbVpRbXlIaUNrM3BVZHR4ZnRjV1ZyajV6YWtvYnFfUFNfRWFHRWNrX29iMklrcjhsVEMxUUNDUXZTZUx1TUJaTVFQZEtyMWNVUENfX0Y5eDZ4NA?oc=5",
      "source": "DW.com",
      "kind": "protest"
+    },
+    {
+     "title": "Germany news: Anti-AfD protests draw tens of thousands of participants nationwide",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEV4TmZWZWVod2tVSTF3THhzdm1QTXM2bnB6ME9TcGUwTHdZbUpRV29vZk1jX0MyUXlKVjJ4ckxuQkNzZk92TF93elU5UGJCNlZXX3hiczQzYkp3TE1DTlJlYktGMlprUEhJU1JkazlfcUVpTmxNZEFUemJJTWpSbVNvM0dFQWpIN0tzV2JKdmJoZw?oc=5",
+     "source": "DW.com",
+     "kind": "protest"
     }
    ]
   },
-  "Iran": {
-   "lat": 33.3,
-   "lon": 53.3,
-   "protest": 9,
+  "Israel": {
+   "lat": 32.1,
+   "lon": 35.2,
+   "protest": 26,
+   "riot": 5,
+   "headlines": [
+    {
+     "title": "Netanyahu declares start of struggle against Israel's new government amid street protests",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWNLUWtLdVo5N2xlaHg0ZnZ5SG90cGVnODcyXzFMRERscmItR2VrZk1Dd1d0aWtNVjByZThVRHp6RWRkMFljcThWcDQ1d214R1dEUV9UZjZucnlSMTVGZHVTb3MxcWw5WmxrMmN4V3Y1dFJ5UWpaalJROW5kMFFNX1ZHU1FveDFDSU5WaGtpQktXNXJzYUdaTTFqemthdVQyNDR1UDhDZTZYYXNETHRTN080dkY2d3ZrLXlyN3J6ZEVNSXptVzI5cGZMdnJPZw?oc=5",
+     "source": "Anadolu Ajansı",
+     "kind": "protest"
+    },
+    {
+     "title": "Israel protests: Netanyahu supporters rally claiming election ‘theft’",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3lyc3dIVUxaaUlBOWRweVQ4OG5ESnNFQjI1ZXJmalcxeUU5QU1DaXl5R2VmMURPQ0J6alNKNnJidnFYaHpVZUppQ1RkTkdHemxEdU1JRE1fYkxqcXE3bVNNd1RTZDZySnd4VTZPTV9mX1I0Wk5xT2NaY0x6cVZMSzhsbXFzbHVLWkNfam04ZDFzX1l1dFRhcWh6TGU4M2cxLUs0NWoxZTJpZw?oc=5",
+     "source": "The Times",
+     "kind": "protest"
+    },
+    {
+     "title": "Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFd5RE1mbWNCVTR0dFRoR21OdDBzY2FIdWF3eEJKM1lJOV9qNjdxckp5UVhhNVdlRVQwQXM4Y2Zfd2hpZG85cUpSaEpVZ2hwX0doX05IVHVpeGx4d2EzUGxGSWlhVzUtYWtENldSekFwN3dueWZMSDNGbFNINGJjb1dvWkZIOTlROHd5dVpjT0UtMTREMDZFR1ViajlKXy1sX1pyNkdTZDBCa3llTU9ITHhVWjlBbUhhRXFnaFYtLVJrUHVqR3ZJ?oc=5",
+     "source": "Middle East Eye",
+     "kind": "protest"
+    },
+    {
+     "title": "Four killed in drone attack on Aden; protests in Tel Aviv",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzUxT3lodEdacDdDXzkyYTV3NVl5RTRrZm1JWXdYd3NJdlFqa1NLUDNrdVZZM3FLZWIycnI3WVdsdDRid0Y2UkxfaG00T3lqeGExc2xJZnRBZjl6enNubFMtME0wekhpWk9HMGdzcGZhcnhNWVhrczdTX0ZlMFJJTDRn?oc=5",
+     "source": "The New Arab",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Portugal": {
+   "lat": 39.8,
+   "lon": -8.0,
+   "protest": 1,
+   "riot": 0,
+   "headlines": [
+    {
+     "title": "Lisbon and Rome see mass protests over housing crisis and soaring living costs",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEYxNV9ZUXd6cGRndS1FX2l1LXk4anFrMHh5VVB6ZVJUWU00TEd5T2Z0bzBhSEpWeGR0VWhTejRxanNfNEItQmgwY1ZEcWxQaW9pWEN5R0RQM2lRb2xodkFfdDRTUFFhbkEzTFduUE9yd3RUaWdHdEo3cUhtdmwtQXR0cE42SnRoN2IzTG1Wcnl1R3VtRkUtQTZ0NU1NN3pKbHVLWU1FdmxzeW1QUDRGNGNSSnE?oc=5",
+     "source": "Euronews.com",
+     "kind": "protest"
+    }
+   ]
+  },
+  "United States": {
+   "lat": 39,
+   "lon": -98,
+   "protest": 5,
+   "riot": 10,
+   "headlines": [
+    {
+     "title": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblJYZkZSdjQzbkhycThuYTgwZ0hVYzRQU2RCMk5wNjFZaFBnVkVZbnFrOGVFMGNTYTUzR05yRDdtMDVUbENKRDE3OWk3T2JoTzFNMWNFYjVQMktqSGhUQjExRkJMM2t6d29XRFk0aGVnZHRUUndfdlkwQ3BZSzloMHpTc2NMYmpER3BqY09R?oc=5",
+     "source": "The Guardian",
+     "kind": "protest"
+    },
+    {
+     "title": "Why did protests and violence occur outside the 1968 Democratic National Convention in Chicago?",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVdybFdwSTMweHNTUWxWQVlRYlRYRWNmSEdpRHFTM0p1QWpuMkZ6LWRNWldZanpLNEJQSWx2cnBQMWtqRE1VcWVsblpzUFg0b0VNNkRWSkpFQ2RmVnRPWTg0dy1jbmU2RDJiYnd3cHhHSjdtT3lOVDh0RmltS29OZ3MyY2xHVHAwQlBlS1hXLWk2TWNOMFhxR2swbXFNdFhWcGpHcEFpTzcyZDA5aUpLbjVONzE0NFU2NW01RTFnelB0ZVlrLWc?oc=5",
+     "source": "Britannica",
+     "kind": "riot"
+    },
+    {
+     "title": "F-35 fighter jet demonstration team returning to New York Air Show in 2027",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTQ1YmZCZm83X0IySUVDOEVJRWp0RTVkQmt5cHN1T1hpM1ZDT1lKQU1udU16M01kZEJ4Y0o5aG5TcHBWeTN4S2JtRkNZVzd3V3lKNTlJclR3a0xwcGRWUUMxc2VKYU92YmVzX0M2THZtSUd5VlB1aERYM0EtZG5xSXp0UzUwZVVXOUFUZFNWaFltbm1lbENjWFpNd3ZhZzlwRDlaOC10TUJKSXM2RnVZYmpB?oc=5",
+     "source": "Mid Hudson News",
+     "kind": "protest"
+    },
+    {
+     "title": "NEW YORK — Thousands of demonstrators turned out to rallies, marches and vigils across the country on Saturday, demanding accountability and change as they honored a Chinese immigrant beaten to death ",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVGR1Z1NlRm5pbEhpU0l1NXhwMTN6M1ZvOHpId01FREpBSXdRNkcwOXA0c3NCalRhNkNrNnZtZUt0QjBSN1p4VGNvNmRXMTZzLVhtVHJDQlRYcVNoTURlSnM2OWlZVmlvRE8zMEc3MEM2OVdPdGJadWt4WjFPZjJmcjBBbDhQSXhHcENvU0ZtR3pkSThPbnVBUlJfZWI5RHBnUUZGSlVWd0E4U0ZhU0p0bkVNU2Z6QlVyYS1BTGpvQ2Y5Zw?oc=5",
+     "source": "LinkedIn",
+     "kind": "protest"
+    }
+   ]
+  },
+  "United Kingdom": {
+   "lat": 53,
+   "lon": -1.5,
+   "protest": 5,
    "riot": 1,
    "headlines": [
     {
-     "title": "Iran's energy crisis tests public patience as protest anniversary looms",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmNaRWZ4YnVzbnFUY2JMMmxDYXRfTUFfVm9LS3ViZ1VQZ1N0NkdqRTVvR1puTU5zYnl1VTZ0TkxWTkExMnNsUlkyLThPRmdBa1pHeVNwc1dpNFFTenBiVTM2RkRDQXVFSEprYjdJVTFWTE9jdTZtU0NpZm1ZNkY3cUVNRUxmSXVPVENWMk5jUFVHemN4Slk3Y05xUmJGYTNSNDM1WHlWWHc3Vk4zTDhEVU5B?oc=5",
-     "source": "Al-Monitor",
+     "title": "Rival protests conclude in central London amid increased police presence",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTVhIUTVmMlpZQ2VvOUNFelh6aHBocENQNk9NWGZ6U2JRLTZ2U1E5ME5fZ1BlRllwMWFON2ljamYxbHdiU0NDSW9SYmk1al9GWUNScjMwdnV5RHdSb19WMHlsa05rQm9JV0wySjM2RW1ub21FMHRrUzJ6NFJUSl9LTFFzczRobDFOQk1CR2VhVDIzTUJiY1N5cUdYNXpYTTFFNnc3c2w4QXNTcWZCdFFNRk1fOTY1X1ZXRmsyZkRNMlUzWUJTMzZ1WW1zOXd3NHBEelE?oc=5",
+     "source": "London Evening Standard",
      "kind": "protest"
     },
     {
-     "title": "Iranian university students protest campus shutdowns, dormitory heating cuts",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDdrR3dwZkVCN1pwaWpPM3VKc1ZmRElPWGNKdmRMVnA1dmZOS1NPUlZzVHUwZXdRdjA0TmxUeUdMU1IzdnJ0VjFmM185b2R1SEpYNmJCZmV1akhZREVtSlMxQkVyTmlYN1U0Ui10YzhDd0I0Y3hDVWJYNndqOWIwVjhGRGJnM0tpUERwSEpsYThYNWZmWGZMMWRfazBOSncwdTRNVl90RmZxaDJHVWc?oc=5",
-     "source": "Middle East Online",
+     "title": "Protest held in London against the Rosebank oil and gas field",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0Zjc280X2JnSkVBMDl2VWViZUd3aEJjd3NpblBwQy1kOTF6YUpYOExIZjBVT2M2RFA3ZDNzd2pDS01qSW1ZRDJnem5zSGNJZm16S3RVQnZta3F6NlBOamxvbU5rTTEyYmRuTHRKakd5TXlSTGJkckk5T1plWHlsandGLUtkNnM5OGtoQUFzOTVfYXZRd2VVeFVTQ25BWF9hX2FxS2pmSGFDQQ?oc=5",
+     "source": "Anadolu Ajansı",
      "kind": "protest"
     },
     {
-     "title": "Tehran students protest university closures and dormitory evacuations",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xbm1rSlVjYlMyUHRYdi15SHJqcDZDUjIyUHdTMFM2WDZVbVA2ZmZlOG11XzMxOVRYUVBVRFBHNE9uODBfdllZYmVoSDZtdVlVTHc?oc=5",
-     "source": "Iran International",
+     "title": "Demonstration Alert: Planned demonstrations in London – December 13, 2026",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkF2clpRdEhDRWxMbmtDejFtQzJVRjZESE5EYjlkSHFCWnp1ejNuSlltRG5USTFRQzlHa3YzbjBNRHhxbzZpd0NMWDZJbHBaWXQyUFNxd3RfZlRIOFdmb3BlWUxTSlVWaW02M3NYR3Vsd2lnOXo2WFhfanFpc0RyZGxnc0xOMktzdGRvRzB4NjNycFBWMEY5bnhyZw?oc=5",
+     "source": "U.S. Embassy and Consulates in the United Kingdom (.gov)",
      "kind": "protest"
     },
     {
-     "title": "Iran students protest move to online classes as universities shut",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV09sdU5FN1lmbVhTN1Jzcl9fclN6WWFTbk1DME9FVUFEWTVQWmZFZ1c5Z0Y0RkV4bDVUa0VTNHAwMWJYUU9vaUFVUkh2dm5rUEhZMmZsU2ptcFdqZkxxcXFiUlZYbVV5MmtuSjJzVnByblVYWGdFMzF0MERYUlgyOV9UbWFvTmNFNW1PYjJyeTQ4VkdjUEl5b09XSHJTdzYyNFE5NGczSnFBSVlOWGllTg?oc=5",
-     "source": "The Times of Israel",
+     "title": "'Use it or lose it!': Unite the Kingdom protesters issue stark warning over Christianity 'being diluted' in Britain",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMENJUjB3Wi1ZOTRhdXRQUTBrSi1uaFZLb2dsejZObUpCbWZ6UkV0dXJHYkg1RnJvRVdpT2c2NlhJMnd6OW5mWktpYXgxQWtKdHVHRnNwODVDYzc2b3hwX3Z1R1FxeWN4dTZNY2d1MWVOUDFXTExXcU9XeDZYR2ZWVjZncDNkSFE?oc=5",
+     "source": "GB News",
+     "kind": "protest"
+    }
+   ]
+  },
+  "Lebanon": {
+   "lat": 33.8,
+   "lon": 35.9,
+   "protest": 6,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "Hezbollah supporters rally in central Beirut on 12th day of protests",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9wUTBhT2IyZTlJNll1cVUzcWl6Tk0teE1ibHBCSVFIenp5WEx2cFZULThyYWs1UTQ3aFpLWlozeDFKSmp0OWZyX0tHUjBuNncyNXNGc2NBQm1TS1VCa0xWMUdFdnFURHFCQjBCcThuOUQwTi0wdTJ5TjhwM3l5RnQwUDY1S08wS2dvNnFhX0ZvV2tYMW5JbkZWWVBGU2N2c2pfVjJVSkRmTVFIdi1wbV9n0gG3AUFVX3lxTE9HVFl6OHZVbzdXUnVJZVl1TWJveWNxZXFPLW9DVkpuNklQelNmSXhsNENtLU1KVWx4ek9jU09pNGZNT013Tmd6d1FsSGcybW9YY3dyMDhMNlNRT3VmdkxRRC1WUlB0ei13NlFqTk9mbjFXRXRtVDhMNGpTRkR0YllJLXg2ek1fM2NTMWlPdllHbmhuMU9FUUlIYjhvdVpZTVc4Qk9xZGl2ODBod2JjNnN4cjROaF9IWQ?oc=5",
+     "source": "Al Jazeera",
+     "kind": "protest"
+    },
+    {
+     "title": "Hezbollah supporters block roads in Beirut as protests enter 12th day",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTW1LejlGckN0aXBnUU5iOHhlOVg0T0oya1NKekQtY3Z1SUtsWEpXOEF2bE5lY0E4ZHdxSms4NDVBc2dUWDBFQjRqWTBSQlo1LU11X3RYUEJXUmJ6WDZDbE5scDl4ZEZ4WHc1a2F1OUs1NHIwa3ljR1JFUjgzdUdtUWRkTUpMZUhYQ3M0dUZLcTU5UUEwanFLOTN5SEdsVEFkdWg5eVBocDh5cGIzbG40?oc=5",
+     "source": "Anadolu Ajansı",
+     "kind": "protest"
+    },
+    {
+     "title": "Protesters rally near Beirut government palace against measures targeting resistance",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbndPMTVnc2piWGIyZ2hNaEFsdmlIUzlaRFRlTnh4eGtVRi1MVkstbmloZXFRMlBkYUR1R25EVmJGZzNWeko2UENPYWFidGk3WUtJdHNTY1A4ODJjbEN0T19LNVVGSVBqQ2lpdDRhWjA1UTRsVW9sM3BJUjRoSTFwdWtGLVRRT05aQ1lnTms3Y19UclZQSXl3V3FTb0xPUkQ2YWtGdVRpRnlhSDd0NVpYeFI0TlpPZUtCd2U0TXBxeG5LTDJvcFgzT3o5cFBydmlB?oc=5",
+     "source": "PressTV",
+     "kind": "protest"
+    },
+    {
+     "title": "Pro-resistance protests gain momentum in Beirut",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUlLX1JiZW5ia05CSFppTUFTZEpsajR0U3FsQ2ozU21USGZGOXJLdlBNaTl3NEdkQzZzbzRYY2VWTHRYOE5SdnlTOUg0Y2RUMVJPQ3NLWmlTWGp3cDFqSHlWdWpMWGdfVTdXN3c1RHFsdEZIQnBPMUFheUZ0UkpqcGI2VnYyVm1GaF9fSjBndEhZZWRQdm93MUtoa0ozV1E?oc=5",
+     "source": "PressTV",
      "kind": "protest"
     }
    ]
@@ -53,45 +213,51 @@
   "France": {
    "lat": 46.5,
    "lon": 2.5,
-   "protest": 3,
-   "riot": 3,
+   "protest": 6,
+   "riot": 1,
    "headlines": [
     {
-     "title": "A full orchestra gives the protests in France the symphonic treatment",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVRZbEl6OE9zTlJYRXRQSnV3ZUI3cGd3NkFqWFVZT3JvckFuMnd1V2ZoQjJNSkhFeGVId2FUMDdKMjBiVi1nTHV3LVNHWnVMMnByc1JvdkJUVm50ZkdGNjlEanhXMHNXb1JqZ0N1dWIxQ1ExeGU2Qkg0X2htcGpETkpFUXZLcEVlcF9iaEVSVDhYX0hTaDNLWXRhUVgyRFliRlVwZERJeklKSFNjMnk4OThJMUU?oc=5",
-     "source": "NPR",
+     "title": "French protesters target Bolloré media empire, far-right influence",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejF2TlF4N1FaaTZDLUVrRVpDRHBIdy1kR0dETm5hUDRvWjU1OGVEUkRtZ3JsMlN2QlFSblhqQXNIVGhueHpJSUE3dmZ6MVd4d0xvc0JQaEloMzFsYjdLTlJ5QUpjTjdtbHQ3QWdlR3FUOFVTcjNxdjI4eC00Sl8wMkhwbmFLbU5SU3pyUlcwVk5JV2Q0Szhydzl3MllEaElVR1dSSFNJRUFMTlQxZGt1c2JhX1oydFhyWkdXdUd3?oc=5",
+     "source": "PressTV",
      "kind": "protest"
     },
     {
-     "title": "'It's hard for me to walk by police now': French high schoolers recount banality of police violence at protests",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbWdhQUdXMDk0S1NfWUplN2JCSEVnaGFxandBSGVTcWJWSkl6ekcweFd0SkJYYWZDdzB4dEJ5bzFpUm9mQjFXVTFPbUd1WlRRaVl4Qlh0WDlRTmxtbkhFREtjUUc5NVFDejYxYV85SGEwQjRzalgyTy16U01DM3VfM2Jhbk1PU3hUZHN0MGYwVk1scWMyMkp6ck1ZTEdFSVZDSC1PSHpGRmlrQ2Y1T3lhRVRkYTBiYmV4RDlaZmdVVk8wT25JYllmQzNHTE1VZUVBVFN4UFk1ZGRSV0tpRVZmMkRMMTh1a3luNDY3aW5TT3Q0RXpRck5pdEp5RU40TXhSQk5QZkN3?oc=5",
-     "source": "Le Monde.fr",
-     "kind": "riot"
-    },
-    {
-     "title": "France: Student protesters demand better learning conditions",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXd1TFJBVUJwbllIVEdqVGZXMWJ5VHFUX2ZWYU5tajNuMFJYdnRiUDE2QVlDV2ZTOVZhOXNUdU1xR2FRbHVCWThSek1paXROa2Z4UzRDanI2anB3emlDaGdONG1OdnVrVjVPdGxuN3lMZUZiU0RTeEs5RTJvUU5fLWx1SzZhNDVwejRjenRMYWRNcDJSRjlmNU8tcFVxWkx6OWc?oc=5",
-     "source": "DW.com",
+     "title": "Paris protesters demand French news channel CNews be taken off air",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclp0d3hXNzN4bFRqazlWTjNpbi1hVkUxSkxRTVByeE9jekwxOEFFLTdtZXdldnA1MG1hNXlqZjMxeUxOSmNqNnRnUkM1dC1nRWRwN1FtQnRMVzE0cWNIWXIzWUVhaHRBU0pEcGplbFpVZGJyaXl4ajA5SzJhQ3hIcFVHZTF5RkI4TFlseXlIQUc1a09kM182b2pBbnZXelhlZWRUWEdlX2JFNFBxYnFiMzFjWl9KR3FScVHSAb8BQVVfeXFMT1FDdlUweUJlckprLTJOSTd4bGltYjZzcE13SXpKZjRMY0ptNEdGNHhfeEE2Q3RZeTJTQ3UwMXFOWG5waE9vcUNhdVJrbmwwWmRWWmNSeW1ZcmNjRDBYTUxlY0JPUUZYUVJMQldCeGFwUmtZSVMwOVE5b21sTmVnVW10LVY0YUNFZGlyM2VKS2pQZVFnZ0NzMllZbTRzNmNpZUZNZzVlaVE2TElGYjdKVlZ3Z0FrS2FyVk05RExTcTg?oc=5",
+     "source": "Al Jazeera",
      "kind": "protest"
     },
     {
-     "title": "Weekend of fiery protests in France raises questions, costs millions",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFhEay13QkdwLWpfT2lQTm9RVFBEdkFKSWNENUNMQU1xTG02TFpmbUVEb0xCam5kaVVnUGxWREhNTEF1SG40VmkzZGl6ZUpzSXYtMUtBRlc0YmoxT2dxVGNLQlhXMDA5cjJ5elNydDBLYmZOTlZDTVJtb05DaXZDMEpva0VOY3hWSUhzM0FENGZuNGR2V2lFbG4ybkZFNnBzZW5tMm9JR0lNWmdXeUJsOHdR?oc=5",
-     "source": "DW.com",
+     "title": "Paris protesters demand action as Gaza faces worsening winter crisis",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMHJ2blF3blB2bWJ2QTY4X2VQTS0ycWs1NXFfTzNEZWJIZVRQalYwMmN6TWNRQkE5TU5HMmdIdWt0LTdzRVBscV9GLVZPS0pMNjdITi1VUURVWXdldmV0WC1LbnAzUTVBR0p0UnBKdE5TdEswV1QzUm9MTVNJSlZEYnNmaldOOE9HcGxSWVRwdHZ1S1QyZ0ZpMEdFbHJ1Vmd0dlVCREx3RWI5VEZkcnllTEREdGlldXZCRWc0?oc=5",
+     "source": "PressTV",
+     "kind": "protest"
+    },
+    {
+     "title": "Paris at the heart of nationwide protests in France calling on the authorities to \"pull the plug on\" CNews",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0RDY0FURHpUQkwwVzdKcHpZS0wxSUgtUmxmVE1zM3RERHpCQ2pidHktRUJTNE9vSGZJSkZfWXZxdnhrU25lcXYwRlYyd2JDRTJoRDVvVldZUTh2aTF4d2RGbzR1T3BiUzU3a2Rkc2ZyOUpDZmxDVExqQlRNYngzZ0hOd0JEZ09iSk1iWDFtOVRjc3Y3akJMSzRWQnNTZk1zend5QUJwRVdhZnNWTUp6NUNQdl9ua1hPLUxKOXNJRUZpSGp4dV9MVWtSanhLRlgtbWVmdDRLOTBScjg?oc=5",
+     "source": "Le Temps",
      "kind": "protest"
     }
    ]
   },
-  "Netherlands": {
-   "lat": 52.2,
-   "lon": 5.6,
-   "protest": 1,
+  "Sweden": {
+   "lat": 62.7,
+   "lon": 16.6,
+   "protest": 2,
    "riot": 0,
    "headlines": [
     {
-     "title": "Over 70 demonstrators rally outside Amsterdam gate, protest board of trustees",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGtTWDRZVWxVQjlxQXBQTEttUmY0ZmpoVU5neUNYQ0dsU2hwZ3AyM29oMFhadUFFOXB1OXkxLURnbEVqc2JXenFrQ3JObUU3X0ZoNmRNMFM5UWh1NXJ2MkNYaFB0Ym1wRkp5bUtPemxNMG8xTzRSQjliRzZNUnhxc0lOc0h4RnROYlVGT1BiWG1FcHpXNWMzVlRvYl9zUmdxckJzNHRpbzMxOExKUTFMZmJxMk9uTlhrcElwdExEWWJfTTVSUXc?oc=5",
-     "source": "Columbia Daily Spectator",
+     "title": "Pro-Palestinian protesters rally in Stockholm against Israeli attacks on Gaza despite ceasefire",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc09GSU1MWE53SXRyUkxuOGRnUFRnZXNENl9Hb3g2T1RQRFBLT3NLQ3hmekxqTVRlQzhuMGJ6TlptTVpsY3dDV2NYdFpNdGRZOVltMTA4V2dQa0hoRHItYkI2SDlTbkFkR2IwaUdJNzhfQWR3djJsX29neVRpc3dmVzFRbGdLRVFKRWlFWWd3aWRMSks4NElmei1TbjZ5Qm9raTNHakpiYXF4M29xN0FYUUdCS0N5NHNHbHNjSkpLSm83NDkwY0tKcHpOSkJSenZzaFVHN21R0gHbAUFVX3lxTE9mNTlDOE05N1dMXzU0aHpCaDNjaUlxdWlWTFpDUko1Q2pwYXBlTUlrQXNfc3J1M0hQTk5tV0dleU5tWEoxbnhHcVlvamw4Y0xJNlFvTFN6Sko0cXJHYTlBanNSTzgxaGtDcVQ1THpiVG56RXQ4cGlZYlFRSkh5dVJTWEVmQm96MGVrVGgzY3pUNV9GVkRGbWdfcWZMRlpaM3FZanpNQ244Zk5lZEZoeGtJMXF5UjlIMnpyM3k2X1NuLWNwcXBNQl9hMm4xVGwyQzdSVm8tYjl6UHY2TQ?oc=5",
+     "source": "Middle East Monitor",
+     "kind": "protest"
+    },
+    {
+     "title": "Protest in Stockholm against Israeli attacks on Gaza",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjJzMVROckFVV3BjRlJWc0lEZXNQbE5zV3BfeGxyZVAzZEFpZDh3cGc3VUFWQUhmaXBUbXcxTG9iWFdDbEJwS2MxSTZ3OHo4Wk1MRXZaemJoTmFqSmx3aG4tNHJiY3JWRHdQT3gwUmpCbWZ0cDdHTG5IN3JxWmJIeTRRTEVsaElWYWdObEJUemY3dnlETGx4T01IRnZDN1JoYklz?oc=5",
+     "source": "Anadolu Ajansı",
      "kind": "protest"
     }
    ]
@@ -99,15 +265,9 @@
   "Canada": {
    "lat": 57,
    "lon": -102,
-   "protest": 17,
-   "riot": 0,
+   "protest": 4,
+   "riot": 1,
    "headlines": [
-    {
-     "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFZVTURRRUFZS3RwUFFpUlBtcjZDb2l1c1dubGs3UkpRQXdtOHRJc2ZsckZ5dXUyS0tTMWVXSVdDQ3NFcElMd0FxVks5V0NCMmZHWmJzLWM2OTNDUzJoOWRUS3o2WnV2dFBJY0N0d2p2SVI5M2xHNzBJRkl6cGhTelk0OE9TUHlPZWxrcThBVDB0TUhVM2t0ZmtvSS12eUJMMDluZUdzemdiWEFL0gGyAUFVX3lxTE1tUHd5Y1dOcDRpRnRlU1RGdVFna0c1UUZxd0Z4aEJZT0xrNUlzbV93NEtZTld1a3JpU0ZKUzc3NGhzWEp5VDBDeExuRkRXYm0yWVh0QjU3aWFuS2dLNTBNLTdxTWRRM0pZY1JfemNmanhJZGJNajdvOVhsZWJBNUtodDZSNHltUGRMX3A5VXI4cUw2WEt6MElzZHU0SDc2b2p4WlNhVFluUnNQM3B0T19ibkE?oc=5",
-     "source": "Al Jazeera",
-     "kind": "protest"
-    },
     {
      "title": "India news: Modi's Toronto rally draws thousands as Sikh protesters denounce visit",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbExBTWYzR2xzeTlDOXJNYU5ENktyMGk0ZWJZRWJMeVBoTWN5YllZZXhrX1ktUVZIRHdaY09HV0tJSU1uNmw0VC1tNTF5QlZWZHg2QXBJd0ZHXzdYQUhKRjhmclVLRVdWRW1TTXJrYTZkckdzbTd4aXBiZHd1N1BVeHZXVk9RV0lOYl9lbTlvVDU1NFI5Z2FXTzZtbDRBdFU?oc=5",
@@ -121,9 +281,15 @@
      "kind": "protest"
     },
     {
-     "title": "Modi Holds Toronto Rally as Sikh Protesters Oppose Visit Amid India-Canada Rapprochement",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDJ6YVJGSExQLUNiYm5jMUZwNzBvWFZvVjV1VGg0eGEtNFk1Tk13V190dHZXVEVldGZjZUs0UGFvSTlJQVpLRVFNY29zUGdsNTJISmN4OUdPNkVBZ0Y3M1c5aHFoalVaYkVldDdiUDBZdmd6T29QdFd2bWVGZ0htVmxaWUlXRmdxSmNOaFdkeHk?oc=5",
-     "source": "The Diplomatic Insight",
+     "title": "Road closures in place, demonstrations underway as Modi visits Ottawa",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGZVM2JhNkVyeGJJd2I1YUY5eUVsNTNBVWs4R3BfNmlvVTctSExPVXoza2lvYTZjaGpDSGYwWW5WVW0zNkoyQUVGSy1UQk1mX2czVmt0MXg3c1BaOU5rSGE5NU5pOEQ3dmNXVFVzVUFHXzBLSUNyemlWSTNjamVDcUpQS1BqbEppZVI4NkpCRHUyNXphbGZOR3NwRlRHdnBTNGZqNldSbW1LZw?oc=5",
+     "source": "CBC",
+     "kind": "protest"
+    },
+    {
+     "title": "Khalistan protesters rally in Toronto against Indian Prime Minister Modi",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmpVNXBtTm05bWx6OFltY0QxSTIwd19rRjBSZ2trMHhjZ205UDFIWnJYWkJ1MktXZkNDM20yeHhySE5BQjNrSloxRUVSaC1fcnRJZUw3M1NVWVNrZ1Vfd2Rhb2N4SU5tRFpHaE9mbkFJYnAzYUoyQlY1MTg1U3ZjRjhLM19PS3dVT0l3RXhzTDBjMDFSMlZhZjA0QkgyRzB3SHBWM1NxRUVjeEE?oc=5",
+     "source": "Daily Times",
      "kind": "protest"
     }
    ]
@@ -131,8 +297,8 @@
   "India": {
    "lat": 24.0,
    "lon": 83.6,
-   "protest": 4,
-   "riot": 21,
+   "protest": 1,
+   "riot": 4,
    "headlines": [
     {
      "title": "India news: Modi's Toronto rally draws thousands as Sikh protesters denounce visit",
@@ -141,253 +307,35 @@
      "kind": "protest"
     },
     {
-     "title": "Indian wrestler who led protests banned for six months, crushing comeback hopes",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YT3lOcm52RUJQUnZaY1JGNTZXaVJoR2I2MnIzMHFPMkYzSDdpVzlPRFBfcnpMU1BMWFBJZjFsYXZrOWpCdE41WFIzVXZIQVhtWlhBYUotR3owRzItVHhIZnROVS13RFpXV2FOcFo4NHFpQlF1RDR2Nw?oc=5",
-     "source": "Taipei Times",
-     "kind": "protest"
-    },
-    {
-     "title": "Modi Holds Toronto Rally as Sikh Protesters Oppose Visit Amid India-Canada Rapprochement",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDJ6YVJGSExQLUNiYm5jMUZwNzBvWFZvVjV1VGg0eGEtNFk1Tk13V190dHZXVEVldGZjZUs0UGFvSTlJQVpLRVFNY29zUGdsNTJISmN4OUdPNkVBZ0Y3M1c5aHFoalVaYkVldDdiUDBZdmd6T29QdFd2bWVGZ0htVmxaWUlXRmdxSmNOaFdkeHk?oc=5",
-     "source": "The Diplomatic Insight",
-     "kind": "protest"
-    },
-    {
-     "title": "Neha Bora Detention at Delhi Anti-SIR Protest",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XejVpTDB3SEtJQklBSExKN2FkMmRiOEtQYXNDUGNFOFpJVW1vVUFLbVJzS0JmenJIX055U21kRVN6ckJ1UFlYckFsVUhvSU4xVUJkYjhGX21JeEVoNXBRWTYyUQ?oc=5",
-     "source": "TechnoSports Media Group",
-     "kind": "protest"
-    }
-   ]
-  },
-  "United Kingdom": {
-   "lat": 53,
-   "lon": -1.5,
-   "protest": 5,
-   "riot": 1,
-   "headlines": [
-    {
-     "title": "Protest called for Boy George's Glasgow gig over 'overtly pro-genocide song'",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlNiNWNLTVMxcU81NjAtQUZHRHpyQzFrQU5SUUpJRHFnM1lMVWk2M1pxMUREOExFVWp5VW5rN3RFSGRUc0cyTW96azRHZUFpbnRhMzdnZFh6VDZ5eWRyQXZfZVhFU0xtTGZVOHdqcHdMeVkyS051cFhuY01ETUdjazNvcHZ1MHZSR0ZrYU5uS013N2JYZmFEcGxISGoxLVdnRWc?oc=5",
-     "source": "The National Scot",
-     "kind": "protest"
-    },
-    {
-     "title": "Lampard confirms Coventry are taking Manchester United protest chaos to the Premier League",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN1Bpb1JWWFRxcGhydGxTZ0ZvSzBWc0RHMlFPN29WaHN1XzVobl95TlFGODhSZXB6OHF2el9ZUEtxMjZNbnVSbmxTTW9MRmV6aWFRdGZEOWRLY3lraUtXNVZRVU1TdFhzRTl4QnhUZXJNQ29HZS1sSE95MDU1T3hRZE50QVFzdDdNMUNpSUhBZVpNRHJBaEhjQWRjQTBQa21IcUdVRHh1c1hBRjlaUGM2LTYzRTNtbm1xLVU5WFo5RkdVU3NfLUxhczN4aW5XMzZvLW93ejZDQW5ZWi0tNWd2anAzSzFYQURNMW5aWEVkS2RiQQ?oc=5",
-     "source": "LiveScore",
-     "kind": "protest"
-    },
-    {
-     "title": "Demonstration Alert: Planned demonstrations in London – December 13, 2026",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkF2clpRdEhDRWxMbmtDejFtQzJVRjZESE5EYjlkSHFCWnp1ejNuSlltRG5USTFRQzlHa3YzbjBNRHhxbzZpd0NMWDZJbHBaWXQyUFNxd3RfZlRIOFdmb3BlWUxTSlVWaW02M3NYR3Vsd2lnOXo2WFhfanFpc0RyZGxnc0xOMktzdGRvRzB4NjNycFBWMEY5bnhyZw?oc=5",
-     "source": "U.S. Embassy and Consulates in the United Kingdom (.gov)",
-     "kind": "protest"
-    },
-    {
-     "title": "Glasgow Christmas shoppers met with striking scenes during city centre demonstration",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLU9EOWxLTXZCUTRKeUVoQ1hLdlQ2QUVwV0lIT24xMXlpazJmM05WdDNoZVRwNnVmWFE5d2dvY2ZXc0YyRVd3MXFEdjg2LXdiMjlFWTRkc0hjWjgtVnpNREFRUndTMm92MFFoVXRZSjdOZHVmaXpXTkJYcmQ2dDJPbmpPTUJtX3M?oc=5",
-     "source": "Yahoo News UK",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Israel": {
-   "lat": 32.1,
-   "lon": 35.2,
-   "protest": 10,
-   "riot": 1,
-   "headlines": [
-    {
-     "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
-     "source": "Al Jazeera",
-     "kind": "protest"
-    },
-    {
-     "title": "Israeli Spy Firm’s Unsupported Claims About Gaza Protesters Reached Five Eyes",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdDhqNUZKYWd1MmNsMUJQMXVfeDlTa2ZlajJjd1NPb2kxWXdGU2M0SDVqa3dVUWk4SGl6QWJmZDFDZnhiQTRJSzY2QmFjZ3ZULV9iSkVNMEJhVEVNNjhpNHdHRWhqX1dfcUdfSkM1MURMMk1maGtUOTVCLUtHUEk1SU5PN0xVYnRZOWE4OWNCTVUzWFpjd19fM3hiSVR2NVpleVRPQmFrZWdNYjBmU0FlY2ZocUw?oc=5",
-     "source": "greatreporter",
-     "kind": "protest"
-    },
-    {
-     "title": "Israeli Colonizers Assault Solidarity Protest for Prisoners",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ1U5UVl2TV9kdWo3amhNNTV2UDdjVkh1N0FIam5NQmdwdTIzWG4yNTZlSThiMVJVOEtldURQRUl4YmpHT0htdEl6TFpDRlBiWTdhdnFxNkQ5MG1VenJmN1RMM0ViQmxlYi1CMVNqMnQ0ZTFyNTJ2bG9sLVRMQTRya3N3?oc=5",
-     "source": "- IMEMC News",
-     "kind": "protest"
-    },
-    {
-     "title": "Israeli Spy Firm Seeded Unvetted Intel About Pro-Palestine Protests to U.S. Agencies",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczFPZTkxcTcwQURGY1VUbmRCWERtYXVDRWcxVjhLT09mMDd4M1RMY1hfeVdQdmZBYk9kcjNCWHQ3RzNlZXIydGFVRE9MeU5JSDlhMVBscnVfTjVualhsdmZDM1BJZVkya1pHX0UwVEZFR1hjSlNYd3FJdW5YQ0R2cWRPWGg5d0E?oc=5",
-     "source": "Drop Site News",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Palestine": {
-   "lat": 31.8,
-   "lon": 35.2,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Muslim student referred to counter-terrorism unit after Palestine protests",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0ZLVGVETWFLYjhwSDZORTltS2d3RWJEWDR5REctcTNBYWZMdlJ5eWliaTgxVVdLS3NvTkFRSmY1RlUwTm1jemREOC1paGN0V1pESl9XdmhKRE1qeWtUcHJNV1dFN2NjRDdSdzAzVGRvZmozUG5DZk1kVDYydEVwamh0Ty04MzF1ZG5ocXJVd05OQnlOS0RmYk41MlI0enlSMHlqWVBpbWJHU2dIekxCbXFmTHhUeVBBaGZlMko0Qkhxeklp0gHKAUFVX3lxTE1HeHVfUm1FbTRIWFlQTFR6ZXlSVzhIUVYtN1UtLXQ3YmJxdXljYzhMblNXUmhCZ0sxUWRqeUV3TDVVOW42QXVTTHRlRU1GTnlvUHUzUGlOZTM2Mk9tMk1xaW1QdXFWR1FveU1ZUWdoWXF5dXF6TTdTYi1aaXBnYTMyM3RTSi1KTG42M1VhekpXSXU2VlRWU1M1SGdTQmd1UnM5NFdreFgwTkY4WEMwcThrOUxzUTlyU3plSTB3SkFHQmtyY3RJbjVzLWc?oc=5",
-     "source": "Al Jazeera",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Japan": {
-   "lat": 36.5,
-   "lon": 138.5,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0x4cGhxTnN4ckFScDlyanl1VFVfZGRlNDVwcGpDUTBaaHdGSURNZW5XclhVNjB2R1VLVnhSOHpEZGE4bXo0MS0tSXlTVEM2WlE5MnlfWWp2MzE2RU9xYndOMHlJT3NHLWhwUkxqY3R6TjFCY2FHLVNGb0QwSHdmU1Ywa2YzNk5FY2hPcFhLbEhKV1czV2Z5UFBIaDMxN29ldTkxaVN2QU5PdEh6RzZBVkFoWU9ma1ZXa2k5WlJhLWxGX2tidm5GNm5JWTNKSGgtUDFwblNTbXRKeUlnMDVvZ9IB5gFBVV95cUxPbFdVSnJHWTByZ3c2SGwzN0t1OXF5M2xKSklpMVZCMVF1LTJUeWI5b2RFSHpKU3BFOV8xQ05Qa1ZjMDlublBMSVlDdFVBTE5uUlZJYXhOWXo1THRXTG96S0FiLWhFTUNodVBwMlEtS1VlNFhBNkx0cGxYU3ZCVDNabGZNVE9CaFpfTnZuclBTYW52MjZaY1J0Rjg0T1BQZDFSaUFxRXlDVXBvUzEtZEtkMVNIUjZfc3ZmV1E1LTNlUlctRlFieG8ySnBjMnoxYVNBTm1IR0lyRXU2eTFiajdsdjBseF9UQQ?oc=5",
-     "source": "The Korea Times",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Norway": {
-   "lat": 61,
-   "lon": 9,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Women Protesters in Norway Urge End to Normalization of Ties With Taliban",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnVpSWlMSE54SGlTTnBwUVFVOU9MVC1RRkwzN1djZTFUaDlETXRxSW11QVVqR2w3SHJUcEV4dzBNWm9WQ0NTSFVkeG9JM0NGbGtIa3ZQMTVhLWZ1TVNRTkQzVmYta3d4WnlFa1RGX2cwVm43dnRlOHg5NnVYalZVcTczOFR1aV9JcGc?oc=5",
-     "source": "8AM Media",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Lebanon": {
-   "lat": 33.8,
-   "lon": 35.9,
-   "protest": 5,
-   "riot": 4,
-   "headlines": [
-    {
-     "title": "Hezbollah protests spread to Christian suburbs of Beirut",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVVZa0Z1clFIM2hqZ1FwMmRsRnp0TWprUl9nZTA3R1dTcHM0MU9raHprSmg5aXJVWW9SZ205NEMtdzM2SnZTUmxvSTM3Z2gxby1RZkFPTGdUUTNLZXVleUJXN3N0dFZvTXh5b3EyWFFFOFRrREZFYndUbzRyZUU1MUkzNDJBZ9IBiwFBVV95cUxQY1NCemQzZUV6Uzk4Zzh0MllEUmY5ODBsZm85b0paaXFCTTJ2R0ZmSmRndjlyTVl1SjhFTmt4MlpWX1JuMFNWY0p2UzRwUXJ3TFRZZVNGSHJaQ1FZWk5yRlV3UTRTUmtvX3h3WXRVUFZnWk11OG9zejhVVTQxR1d4Q3pDYVdiZC0wclk4?oc=5",
-     "source": "The New Arab",
-     "kind": "protest"
-    },
-    {
-     "title": "Shafaq News..Hezbollah supporters stage fresh protests and roadblocks in Beirut",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjByRHNENFdYRWZLRFFRRDVIZjFZUkVkT2JCSkFwQkI2SDFfWHdZZ1h1MGpBNklDS2JhdzJhcXh6WnNoVnVnTU1ZTmdVQUFFd3lsNGZtUW1GTXRNbHF2dXlTV2hJNzVYc01tRTRwMnB0UlItVUFMMlpfWHZRbnNpcnd6V3dnV3FFZ1JCbXBuVl8xZmFrWWhYSmZMcEFna19zdXc?oc=5",
-     "source": "شفق نيوز",
-     "kind": "protest"
-    },
-    {
-     "title": "Beirut: Hezbollah supporters take to the streets again to protest against the government’s disarmament plan",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVG10dkk0anpzWXVRODBENE9aR21IZ3paTFo1QzNHcW1OYkxkeVE0blFMcmNDTVZsdnNpUUZlLUdZd05VMHJJVmJEcmpRa09WNXJGVjNRUXZHLUpLVkRlRTJIZ0RCUXhwSnhlYkhUVDJRLTBUREVNajA0S2FwWi1EVy1nSWlRdGV2eWpLOGtOcV8xTlhDS3I5S1dzT0J1Q2dQNTJuQVA4WTNZTVh4cWxBc2ozZmxXdlNnTVdDSVVyS2swNVp6ODNkY2JkQjc1SGN0cnZQeHNpU3B0Q3pLRTRDR2lsT0xQbFBCOTgxZUFvMUZPVmxHX2E4akFoMXk?oc=5",
-     "source": "la Repubblica",
-     "kind": "protest"
-    },
-    {
-     "title": "Lebanon sees continued protests against Government, roads blocked",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zaWpzVFBCTi1KYjlMdzFFdGlhSFR1aWdTX3hMdkMycFpJTFF4eFVkRUVTbnVYV2JpcHFyQWhKSDJHb1E1SFdrai1pQTR0WTQ?oc=5",
-     "source": "وكالة سبأ",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Taiwan": {
-   "lat": 23.9,
-   "lon": 121.1,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Taiwan Palestinian Protest",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVN1bGcxWnVER0pzMVQzbENhMVQwUzJ4SElTa0RnaHhvdkV2aWdIQ3lTZWNUOXZ5ZFAxQ1F4UkluM3dwS2NSbl9RZklXcWpGYmJxSzdaWHJTczFjemh1cm1BT2lZUGgyU0tOdUJlcjVNNHNRYXlyMHB3VTdCckRON3BibGdTSjdrOVU5OE1BZkZkdEZWa05Yb0hOMlctTC1RdHAzQzhQa216TmZpY0cyVQ?oc=5",
-     "source": "The Herald Journal",
-     "kind": "protest"
-    }
-   ]
-  },
-  "United States": {
-   "lat": 39,
-   "lon": -98,
-   "protest": 2,
-   "riot": 2,
-   "headlines": [
-    {
-     "title": "Israeli Spy Firm Seeded Unvetted Intel About Pro-Palestine Protests to U.S. Agencies",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczFPZTkxcTcwQURGY1VUbmRCWERtYXVDRWcxVjhLT09mMDd4M1RMY1hfeVdQdmZBYk9kcjNCWHQ3RzNlZXIydGFVRE9MeU5JSDlhMVBscnVfTjVualhsdmZDM1BJZVkya1pHX0UwVEZFR1hjSlNYd3FJdW5YQ0R2cWRPWGg5d0E?oc=5",
-     "source": "Drop Site News",
-     "kind": "protest"
-    },
-    {
-     "title": "Demonstration Alert: U.S. Embassy Rome, Italy, December 12th, 2026",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc051YXpVb0NSWDIybjRaOGNYMDdvWWsxbG9sZ09hREYzNFE1QWQ3T20weHN6WlZQeno2UFRzTUpxa2lEa254OUd5aXd5d1BDOVVFamh4djNaQlBMVWtLMTRyVURvVEhCRWE2Y3RRR29EbFl4Unc5Q0E1enQ0QjFhd0xPZVdfN3hEdHJFUThHWVc?oc=5",
-     "source": "U.S. Embassy & Consulates in Italy (.gov)",
-     "kind": "protest"
-    },
-    {
-     "title": "Riot Fest tickets on sale in Chicago at Douglass Park",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1FHMHZlM2NmQkxUSDhIT1M2M25FVjZXTUlGZ3VLNEdpeDZhMXFfYko4LWpOSW1yZmJzVmxheE1NaERwaEZXSDZmNDgxOW1SX0dtLVZ6OGtOQVpPNmtrNXVDUFRYRm0yX0pwZklydEZleVZnd3RQRi1LRk5GZDhkdjhVV0xSRE1GYldESlpoU1d5dlk?oc=5",
-     "source": "TicketNews",
+     "title": "Delhi riots: SC Special Bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdXJZdmtPMkE4Xy14ODFDdWZYNTkwVm5MUG1xd05LSFJrT05oRldYa1ZHVUc0UnBpUjBHOGVmR2w4MHJXVW9CM0xaZU1TckdOR3l6ZlNzd0UyTkdydjdTNlJpaVNHMk1pWXJFdXdnV0o4czFQRW42M1AxS25YdWNkOWRmUXI3cThJYmlqcVdlYlE5cGlRRjdJdmdGcXRGV0twLXl5bDc4UUJlZVc4UVhoYWJBX0FBOGxDcTFuc21ZSFZ5MzRMQlNuTzEzQ0VZREJqOXpGV2cxRlZhUThTdlRPTnZrY1TSAesBQVVfeXFMT05rRU5zRTBDZ2hnaHlrNHNuWV9PUUtFdFRCeWNHR1RrQ2ZNOWZsMTdiQlNZUDYzbGVHbnZlRzltYlBwSlh6Qmk2VG9nUGdITjljdUs0eXhhNkJsNWxDN1EzdVZ4bGNuWWRKOU4zeE5BcXUwTl9qaFoxYmtZcS03Xzh3aDhCdDNPTnNPbEszbHl4ZVI4WlRja2l5MUdYUDZaR0tDdm0tTF80TnNDZXRhZVJjM3R0NnZ2RHIwbHh4eUVRNW1nYjhFU19jMTVfUVcyRmk5eEFVZkhlU2ZXSW91dVJwVnl0UXJSR0V4TQ?oc=5",
+     "source": "The Hindu",
      "kind": "riot"
     },
     {
-     "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUTRFTm42eC1NZUpXSURMY255QTM3ZVBZSXdsODRCQkxHdHV2VjBNczY4TFhDSkFyWDBtSXJNR1p6aERvOF9WZm5tRFFSanpTY3VKWHNPOXhORDB4RjE0UU5xbnRENGtOWTZjSkFFNkFPLWdSczRGVktJWnZZQ3VyRFNQQ1hyZw?oc=5",
-     "source": "The Guardian",
+     "title": "Three-judge SC bench to hear Umar Khalid, Sharjeel Imam's bail plea in Delhi riots case on Dec 16 | India News",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYUNLdHhUVVNCNy01bDlxZ3ltdnVleFJfX0dicGFjR0w0Rkc0NmJ5NkY2Qm82b1NVQ1FQOHh2ZC1DcE93RXJlTWl5X25NX3gxM0JCTU14eHZBbG1tN3VCVWVpRnkwWkhzTlJmSmRJUl95b2xheTNqLWF0MmE5M1FVYng4YzJ5WlBKYkJpUkgwNFVVS0tZQWNCYUczWXNGbmtnMjhwbEhxNklFUXVMc09XSDRBX2ZhclZidmtjVkUya2MxTXNlbU5IYXhsclg2Ylc2TTdleE80V0FNLXd6a0VfeU1HNzFJTEl0ay1FUkNXOHN1cDVIdEd5QkNORjbSAYICQVVfeXFMTkhZTGdXM0dmX01NOHV1UHlkM3NCQ1NLWHdVTTBqRDNucVExLXlDbjdob2lIcFdvbFlycGtSSEhZZjg4bGRLa1JRcFRadnY5SFgyVm9IVGJta0ZCWkRzQ2h0QzgwTkUxOHF6T0NnWDh5dnNrSDNaOTZPYkdydTdCbnFTZ0tiQTZfT0ktYXptNzBVdmtlMUcyV2hiMUZBXzhmelZ0bEZnaERaYThHQWxKelI0alRuNmhEc2dTY1RuSThOYnlZWUk3MFBMenlFOGlmaDNOWUozNzloV3pYSXpyMEs2YVBhX1U0emdmMXdSeU8tWGxTb1BmMDVnZmQtLVB5cXRB?oc=5",
+     "source": "Hindustan Times",
+     "kind": "riot"
+    },
+    {
+     "title": "2020 Delhi riots case: SC special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbHJsTl9td2tIZGxMb21vS1pLMERHMGtyZE4xOVJwRjlza0Y5VzJXRmx0a2k2STQzSTdQQmdKNjJYZ19vaFY2TDE3ckZpbXctUlU2V2hJZzBmVnQtaUdkZnBoUVFYamtmVW9hTl96TXczSTM5M1JRNVFRQTVJTVpQQXMzUkdaVkh2aUh3MWVwQnNTbXRJM2FGX2FjNzRGdGpsd2U2ZUtNbzJnalJnc29wLTBjNmlxRm9COGpMeUxLeHB6dzBxR3J2c1p1dUNQZXVxdjllUG12aUhaOFp2aHZkNVRBbklJa1nSAfQBQVVfeXFMUDdHbFd1bEV0S1NHWkxkQ0lYbjI4SzNDYzhWczZfWjAtLVJnNXNEX2dUZGt2REFkN3FiTTZYczZBalpwaFZhU0p4TC1IMmVTcWxQd05QRGJ0bTQwZHFxSXQ3eF9KQmlya045dFU0aFdYckNPQmtlRHBZQlUwQU9PeU5iRFFUSm4xUVZqN1BjZ0R3aUQyU2p2Z3lzQnVoT0dxVmhsMHA5SnlXelFwQlVSM1ZnRFJ0RDVoZEV5Qks4M0UyeW9jS0YtQ3IzN21NWVJYWldRTUZmQnRVRXpVUnRZT3VjT0ZzMkRlRmd2NFdaeHBBM2tvMw?oc=5",
+     "source": "The New Indian Express",
      "kind": "riot"
     }
    ]
   },
-  "Turkey": {
-   "lat": 38.4,
-   "lon": 36.8,
+  "Peru": {
+   "lat": -7.8,
+   "lon": -74.1,
    "protest": 1,
    "riot": 0,
    "headlines": [
     {
-     "title": "Hundreds protest in Baidoa over alleged Turkish airstrikes in Southwest state",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNHhkS3RVcGFxX3FUXzhLc2ZRb3VPajRFSFliVURvLVd1X0x6bnZMcllRWmtQa1FIX0R5WW1IckdFWm1WWE5ZWVRud3V3TFZkNlA2M0FLTWRDU2dxOXNOMXdJS2duRFVGZW96Rkc5UWgycTBCZ3UwX0UyU05pdEtGUHBLXzZUWFpJS2sxaEJvR3cyUlRBVDN6bG12MGpPNWV3NjZUNFVLc1BLT1VVODVkdWEyUzU3TzBwM2NCdDFLd2x3dTU3WTBJ?oc=5",
-     "source": "Hiiraan Online",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Indonesia": {
-   "lat": -2.5,
-   "lon": 118,
-   "protest": 1,
-   "riot": 1,
-   "headlines": [
-    {
-     "title": "Pro-Independence Protests Continue in Indonesia’s Papua Region",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmhvSTlJMXdKUDhaX3JMcGNEZkg0RWpxTzFhSVotQkFsME1ZdTg3dXk2UlcyNFNIV0VHU1dRUm50VUhsMGRJQWdpLXl5QW9SMU8tRmV3NnBiaEsxZXgyX0RpbGtuQy1YUXA0WXZXR2FjUW5HenE0RHFBcjhCQUw3Wm45UU9TVlo5ZDZ6ZE1ibGFwVmpFYmNLLXJQVWdmdllwZ0RuRl9vaEdjT011OVRvTE5UMmh5eTA?oc=5",
-     "source": "Democracy Now!",
-     "kind": "protest"
-    },
-    {
-     "title": "Indonesian military evacuates over 3,600 people from Papua following deadly riots",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjlRNVdON29GLXlyQ1VpY0ptZ3dQNjFzM201OFRhREFLc3hFYlQwUmRSRXV2WlBLekROODFDRmdKM0NmVkttUUxwRzJkU3hBRGZESl9KMUhCREVYd2RzelZMdG1NZ1NYWEZoU0l4cWRVSEJhckdQdTRLZkRrcEhNSGFwUWtTejRKNmdfNmhVcXcyS1ZKeXBadFhxSXZMMjZDRjZRVHJRUHVrZw?oc=5",
-     "source": "News On AIR",
-     "kind": "riot"
-    }
-   ]
-  },
-  "Italy": {
-   "lat": 42.8,
-   "lon": 12.5,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Demonstration Alert: U.S. Embassy Rome, Italy, December 12th, 2026",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc051YXpVb0NSWDIybjRaOGNYMDdvWWsxbG9sZ09hREYzNFE1QWQ3T20weHN6WlZQeno2UFRzTUpxa2lEa254OUd5aXd5d1BDOVVFamh4djNaQlBMVWtLMTRyVURvVEhCRWE2Y3RRR29EbFl4Unc5Q0E1enQ0QjFhd0xPZVdfN3hEdHJFUThHWVc?oc=5",
-     "source": "U.S. Embassy & Consulates in Italy (.gov)",
+     "title": "Peruvian Senate votes to end informal mining scheme despite protests",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWNidHpSUUU0aENFTV9JZjIyMmRUU3ZnUGVGQzE4cFVqamNreGNyUUJYaHhsMFlUY01wVExJUFJ3WTB1Tk5mWlcxb2dvU1BzNUljdU9hNERlaDNhOFFSeXVyUUdhNHlyT0dJTG9OZmZ1VVZTWDNDdXlVZWNvV0RUc3VoZW5lbXNNeVJxSUdkc19La1Zqa05ZbVFaNy1WYmE5dzdKNG9Ic3VkdXloaVNQVmFPVWhVUFE?oc=5",
+     "source": "Reuters",
      "kind": "protest"
     }
    ]
@@ -395,48 +343,60 @@
   "China": {
    "lat": 37.3,
    "lon": 105.7,
+   "protest": 3,
+   "riot": 0,
+   "headlines": [
+    {
+     "title": "Hartford Protesters Demand Justice For Chinese Chef ‘Jacky’ Liang",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS01adFpUeUgzMHJUYVd0dE9rNDNmb2hKT09MTnFiWUpaRWE3Sm12di1ZenlvQURTcU16N3ZOWHJTQ3Bsb044QUJsN1hnM1Q1R3d3Vnc0UXA5OXVCY3ZQNUpvTzFoSnhXWEt0X2h3R1JXM243SncyNDNKV2xySmhCR0R3VVZDLUtfRUhqd0szU1RzOTVmSlVfcTltZGhJdVdRbVE?oc=5",
+     "source": "CT News Junkie",
+     "kind": "protest"
+    },
+    {
+     "title": "NEW YORK — Thousands of demonstrators turned out to rallies, marches and vigils across the country on Saturday, demanding accountability and change as they honored a Chinese immigrant beaten to death ",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVGR1Z1NlRm5pbEhpU0l1NXhwMTN6M1ZvOHpId01FREpBSXdRNkcwOXA0c3NCalRhNkNrNnZtZUt0QjBSN1p4VGNvNmRXMTZzLVhtVHJDQlRYcVNoTURlSnM2OWlZVmlvRE8zMEc3MEM2OVdPdGJadWt4WjFPZjJmcjBBbDhQSXhHcENvU0ZtR3pkSThPbnVBUlJfZWI5RHBnUUZGSlVWd0E4U0ZhU0p0bkVNU2Z6QlVyYS1BTGpvQ2Y5Zw?oc=5",
+     "source": "LinkedIn",
+     "kind": "protest"
+    },
+    {
+     "title": "‘We are Jacky’: Hundreds rally for slain Chinese immigrant in massive Staten Island demonstration",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRF8wLUxnVG9KSFFnSUFPOW9odFBJMjZPZ1N1eHF6akxlR3RxbnhUQ3dxbklUSi1iY2xSeFgwNEhNS3gzQUhxelVjbU1pYnN1VWtQWFpmOXduRHEyclBiUjY5ekp4dHUtRk4zaE9YczkwYXBNcGlDcmpzME52Yl9la3NiZ3lieGFYaVFadWJWWmxXdmk5WXB4NXduTEFBMHFia2RmYU4wVXhibl9LQTF2dlBlZVliNWloMXdjUW9QYzNrSTZWLU16SzNsZkMwUENkcFNR?oc=5",
+     "source": "SILive.com",
+     "kind": "protest"
+    }
+   ]
+  },
+  "Japan": {
+   "lat": 36.5,
+   "lon": 138.5,
    "protest": 2,
    "riot": 0,
    "headlines": [
     {
-     "title": "Participants of 3rd Workshop on Economic, Social, Cultural Rights visit Beijing Demonstration Center of Service for Persons with Disabilities",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UVG1kVk9CSlJsTjQwWHE5Tlo5bE1CWEdESjhtYVk0ekxzOXZDT2RaQnNZUTZuWkxZblplUnZGdjJEMFplNFJYbzRIbnhZZlE0bk55eHpULV9pTG43RnFmWWpqQ0E2N2Z4ZXBWYThnOG9CbHFNZVlTMVJPcmQ?oc=5",
-     "source": "Xinhua",
+     "title": "Japanese Princess Aiko's fans protest law barring her from throne",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1p0U1ZVR0luX0lHWENrM1poTFRGakFnMW8tclFlZEc1Q0d4ZnB6T1Y2WlhEUUZ1Q0xPUmRVZ2E4TmdQb1E1Zmp0R2FFU3diQjFrNUkzelI0dmQwWHlHTzdDY3o3SXhPWXJqdFA1Znh6TDgyUlpOM2RrNWFaZE9fUER4ZDBfekhmR3V4SHN0cUZZdmVTSUFNZ3c4Zk5qWnlPTTQ1Q0p1ZVYwRWxlZTM4?oc=5",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
      "kind": "protest"
     },
     {
-     "title": "China's robot soldier is a demonstration, not a deployment",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVhpQ1owNnZQSmZfb3NqeHdCZExhMWVLZ2NoS25VMFY4V1Fxc3B4UERjRHFEUXN3SEw1MEg1VUY5M3lPTld0dzZTOVo2c2hvVVl3dGFMRkVabGt1M0hZVmRRSDBXUHpEXzZnakRNbjFqaGxYejdEalF6MkpfSFVPZzJLR0Z2RXQ0c3BwWF93ZlJkeFNTaHA4?oc=5",
-     "source": "Daily Voice Of Asia",
+     "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU1aRjZ6ekMtdUpsSkZOT1RJQUFlNHhtLVZZMEk4U3k2WENrNTVJUUZUZlM3S2tRYzZaQTNCcGFVVi1TSXdseEwxNi10VUh6RXJDMUFXU1BDRlYyMUNUNkoxTTBVLS1hZHE5UElFdlF6NldMbW9YSkZyYU92RmpZbERUVTZrX2FpR1Y1cHZxaTBaQ0FRX1d3ODJ2enNSRUtmazVVZUw0TTVqQdIBrwFBVV95cUxOY3Z3MHJEemxDSGt3UnM5Szd3NGNwTWZaZXJadllQcS00d1pVdTllRFVsZThrYzlRcDNUa3gwMnNWdEhhUlY5V2lWT0RlNm5SMHpOUTA5Y0xyekV5RUdjY1JCTVd1ZDBrYnlVYTMxY1pEY0pNTEp2eGZxRGl3dWlzMlg5T0NuMWFpbjNldFRZVTNQZV9XQ2dmYnJaLU9BUVRIVmlOVDV1VW5qNUtEUHRJ?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
      "kind": "protest"
     }
    ]
   },
-  "Kosovo": {
-   "lat": 42.5,
-   "lon": 21.0,
-   "protest": 1,
-   "riot": 0,
+  "Kenya": {
+   "lat": 1.1,
+   "lon": 37.8,
+   "protest": 0,
+   "riot": 1,
    "headlines": [
     {
-     "title": "Office for Kosovo and Metohija: Kurti’s Kosovo Police raid on children’s tournament a shameful demonstration of force",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU42SHIzQW9ldHdib1Q1S0ZoTnNEcVZBVEduV1l1MkhQTlZZT2R3X1lHVU9uMkNaa2dCX3hPQ09HUUpUbmV6VndiUFYwYS0yMU1MNmtIaWZfYzZpb1ZhRXZyRmJNNGxtNTZOZ1JFVlR5YWN5SjJjUVNXRjlNbVhmblJzUHcwWmNBS2xUWUFudWxGRXhtSDNxX1pSSGU0R1FNS3FHaVAyZWg2QnFMNUVLNjZoc05RTUNyRlVGZ185dDIwc0VxWlI5Tg?oc=5",
-     "source": "Kosovo Online",
-     "kind": "protest"
-    }
-   ]
-  },
-  "Portugal": {
-   "lat": 39.8,
-   "lon": -8.0,
-   "protest": 1,
-   "riot": 0,
-   "headlines": [
-    {
-     "title": "Argentina's Benedetto and Vogt Win World Sailing Mixed Youth Team Racing Demonstration in Portugal",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1N3eURDSnpwSTF6STNqX21zeWpPOHdaeXhSalBSYVJzRmE1dnA0bDhsRDdWOU82OTR4VnZtQlVPaEpUczRBZGoxTWpET3VEaXZIR01zTE1DcGxwdXgzX2Q5RjJ6cVBBb0tmN21RQ0h5R2RjMi1YeUw2WFlERVNUS29mT3ZWUkxEamhzV0d3?oc=5",
-     "source": "Wisevoter",
-     "kind": "protest"
+     "title": "Menengai Oilers run riot vs CUEA as Kenya Harlequin eliminate Nondies in Enterprise Cup",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ydm9XMlYtZDNYY2lzN2lDSHExV1dVNXRkbFA0Z2F2djluVG9OWnEtUzF1OFNBbVQ0bWU2d2dtaHhNMkxTZXpsYjYyVXcwVlRZMlRJdVlIcXJDT1BZNWN0TXBGeFRtSWlMM3hVQTNBX0dTVjdGQl84?oc=5",
+     "source": "Scrummage Africa",
+     "kind": "riot"
     }
    ]
   },
@@ -444,8 +404,14 @@
    "lat": 43.8,
    "lon": 20.9,
    "protest": 0,
-   "riot": 1,
+   "riot": 2,
    "headlines": [
+    {
+     "title": "State of emergency declared as Serbia factory blasts injure 700, leave fatalities; town evacuated",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQzVVcEpIQXdWUEExYzdpRWNVLTFUWl84UmlSVXFRUjZzV01oZzBuQXZ3elF6cG9Ic19oTEotaDM2VEhxRzFKSDdTdTFRRmwtOXNZZFlBUmU0SVE4bFJacFRYZXd1Z2lhcWJ4UXFPMlNHQmJTeEMxTlBNZXN5UUtma0VtVkJkcC1DMWxsM3F3YkZaQ0NUWmpINE9NdjRQWlROdjczQ2dUSjY0dlhobkllS0djVnB5ZVZWemtsZFY4bXJpVjlIMDRId1FYV01SZTZuRXd3WEo3UkJ0VVo0WG5MY3RIXzXSAeoBQVVfeXFMUG1fSUpPN2NOel9pcnc5UDAyanR4SmpaRUZyelRkXzFZaGNxczd1dlpZZU5WSDFoRWdBeXRpdkEwTm5YN29JeTVsbmNNNHBOeGNGVjBuSGhNQV85dTd1Ykl5QVNPSGJVR0hEWHBTREwzdm45LVl5SXFSV0hvYXV4c25jNjFfQklVTEdzN1cwWlFleE5LaVNsT09iV3c4ZkhzQU5mc0Ntd1VjclNDWG01OGU5WkVvN3g3Q0x6cE83XzBQSlgzMnc2V0ctdFBIYlowOU8tSXJpcHlxQk1SbEtQV2NIOVBYREtKV2pR?oc=5",
+     "source": "Malay Mail",
+     "kind": "riot"
+    },
     {
      "title": "Authorities declare a state of emergency in Serbia’s Obrenovac municipality",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV05GS2tlSjd3aDZZdGhjbkkxNWRaYUFxZEJmaDBxcDJtTThKRGQtVVA0YklVQkNzN05rYmlXUDVWWXVTT1U4Wi1YdjNUT3RJaFItM0Z1QlN3Q1ZHNFg1eTF0Y0F1ZUMxeWlla1l5Q3NEbmpIRHFvNVVOSFZ4UVlQQlJnYWdzOTA1STVDX2lFdV9NWi1rN2dNLW1hUERaQmx4eUdPSm1lZ1VXWFZyYUpSb2J5MjlIdGIzNUFJcGdUMi1MWGt6NzZn0gHMAUFVX3lxTFBUajVRb0hSZVFvbkREM3MxM0syeVhfRVMwaVJaOUhZaUg5ZVJDTFgtd25oOGJ1RmFOMGdtNmVPdkdqVWtBbWJGbGdNRU95R2UtX0J5NDI3LUJpRlV3Q1Y1M2FMcTRFbDNmbHQ3WV9ndTF5SXE3aGFuYXVZY1RPRHNqUHpuMkZ0SlRZUzMxMmpBYldxS0VvdWVSaUZVbWtHaWZuUDNSSVdZMEpPSmlXSjlfZUJta0JucXpzMHJtdDlSQm4xNmFWLWRjOE1oaA?oc=5",
@@ -454,17 +420,87 @@
     }
    ]
   },
-  "Albania": {
-   "lat": 41.2,
-   "lon": 20.1,
-   "protest": 1,
-   "riot": 0,
+  "Latvia": {
+   "lat": 56.9,
+   "lon": 24.9,
+   "protest": 0,
+   "riot": 1,
    "headlines": [
     {
-     "title": "Albania acquired Israeli weapons to suppress anti government protests: Report",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbnFXYUlhSFVsb0pkOGZ1bGZGaXNoanB5RHZKVmlXYThIMDkxSXJ1b3UzWkZrZXdNNm5aVUNUVGNMWDl0WVNqWTQ0VHBheGZfY29pcXhZa0x3U3JGdEs4QnB2b3kwUno2ZndXYlRub0pCdmh6Y3Izck82dmZRaGdndkxUQVdERDhDNTlPcVZTQmNfTmlYc0M0bndzbXhJWUNTOUE?oc=5",
-     "source": "thecradle.co",
-     "kind": "protest"
+     "title": "Latvia’s Police to Propose State of Emergency to Convert Migrant Centers into Closed Facilities",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTItZWJ5aUtuWjFrYU5NUlk5ZXR0VzJxUlRuOXZzT1N4RjJORWNKQ3JiM21EZXYxejhUaS0zTmphcEdfSHZTRm1hVXc4NUUyQllFeGRyU1VJeHVsaTdWS25OQjM3U2RJeEROMDhPSWlFVlVNVVl4Y0w3RVMyZG9oU0Rkd1YtRjhDcFk5dlFDc1hHM3czSWhWeDJuam51Yk9ULUdxSVcyYnZLWmhBZlVoZDRmQWpnUExLOEtOMUVOc3FKMjZUd2c?oc=5",
+     "source": "News.by",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Iran": {
+   "lat": 33.3,
+   "lon": 53.3,
+   "protest": 0,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "'Iran War Could Shake US': JD Vance's 'Unrest' Warning To Trump & GOP; 'Don't Ignore Americans'",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdm9BX0o1dXJoNVl6b3ZEenZEZ0VLS0JxdTc3UzN6MzA5TGdLTTRwMnpZUVFlYXV6UXBFbDlwaE9KdnJkQjh0eDNBbEV2V2hMY0Z2WE9veEF1MUZMSVQ1SFpCejlxSmN5cEc3RGtZNVd3TW1KQlB6MktuVVhlZWZWRzA3N1VHaWRhc2lGUTFYM3U5RVRWR2pGY1ZidDVGZnZUbXpETzRsZ0RGRUJtQWRvbk1NZGE3Vk5uaHNMcGFCanozMzVQT193V3pVdmpNWXpmMUJIUnVtcFBxRm1rUmNVWEp2QU1QRW1Gc0dIc2ZnSUJhR0JXVThF0gH8AUFVX3lxTE5Db01uSVczdU9tRlRMb1RQNTg3cTU4b1p4R2hDWWg1WjFTQXRpdVBSNjd2ODFoZWZ6VmpMNzMyUjBodFJ5dGpRQmNDUnJPM2x4VHNGSkxDYVhhTmNEQTRvQkRWM0NheTdMZkljZVY5dGNaRGMzZDY2T3pybWd1STVKaFU0cURycDNFdjd1NkRDRmZ4alBiUDdMeXlqd1ZucTIyUEJnR3ZSU0FzOXozczJWT3U3eUxKaTdPVnlWTjl5MmEzcG1tdXlid3FfNjdfU0RSbjcyLWlyRkV0VWx5YXJibklndHlteEpPbnBoMW5UNTllRU1VWVdJWFZrZw?oc=5",
+     "source": "The Times of India",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Pakistan": {
+   "lat": 30.8,
+   "lon": 69.4,
+   "protest": 0,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "Balochistan Unrest Deepens: 4 Pakistani Security Personnel Killed In Nushki IED Blast | Exclusive Details",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGlSNjBKYmNyNTdnNGJ2N0xiRExvZmdOVmpHWTE0VlpUZERxUWJpS0tPMC1QcWZMcnhrTnJqbUs1NS03MzJaeWFDZEU0NXM1cU0yUHQ2eEZ1Umtwa29sdDBxc3p3ckxjLVZnU2RWT2c4cF80YWt4X3dEaUxfMEpfdmxJbG5oelFPbGZ5Zk5faUNZeXNFMmY3OFl3ck9fR1hwVy1wRGZzeFBaaWp4QXB4aS1iMHhFYWtLRlpCR2k2eXd3MjJQellyb0J5X2s0eDRzMUJRRzd3WWF2dnpHNFZ1R3pwX3dVRDDSAewBQVVfeXFMTWZCSkVVZWJkOUdldEdjQ2gyNGtKbkdjcW5uekVLWkNWbVkzcmpkekM2S1ZfM0dMSU9rNi1aMmR4YzFRWGVrYzg3emcwM2dwUlI0UDNNZ1lndXpPQjhjdmlma3poZm4tVC03V3NpeHZLckhRVUo0MTFxNFh4OVpQYjZoZ1htREV0YkpSYy1oRkZSaFptT29PVzc4Z2FlNV9RWUpWeXRIM19TTHJyWU1CWkwyLVViMHhQaElEa3F4Yk1VS2RqdzRWX3JUcUZmcmJJSlF4R2FFSDczQ2QwemkzMTNSV2JQVUJVYXpRcjA?oc=5",
+     "source": "News18",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Ukraine": {
+   "lat": 48.7,
+   "lon": 30.5,
+   "protest": 0,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "Russia to declare state of emergency in Taganrog following Ukrainian attack",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeG5mQTJSc2t2R2RuZzdQOTZ6dldVTVE0dGpuU21fRUJfd1JpZnNUci1OcTNRMzZwcWI0MlVSNGg0bF92dTE0TWJWcnhsZ2tNaUVOeG5wbjhnNFE4TDUwU1hxRnZaOG5aYWY3bTh0aEdmVFY2dGR2Qno1NFItTzRDUWhZWDA0VXl1ZUFsZ3lqdVY0RUFlTG5tcVVXZ0FyckxYQmdfay1HQ3I0Tl9iOTlTeW1Ec3M?oc=5",
+     "source": "Apa.az",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Russia": {
+   "lat": 60,
+   "lon": 90,
+   "protest": 0,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "Russia to declare state of emergency in Taganrog following Ukrainian attack",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeG5mQTJSc2t2R2RuZzdQOTZ6dldVTVE0dGpuU21fRUJfd1JpZnNUci1OcTNRMzZwcWI0MlVSNGg0bF92dTE0TWJWcnhsZ2tNaUVOeG5wbjhnNFE4TDUwU1hxRnZaOG5aYWY3bTh0aEdmVFY2dGR2Qno1NFItTzRDUWhZWDA0VXl1ZUFsZ3lqdVY0RUFlTG5tcVVXZ0FyckxYQmdfay1HQ3I0Tl9iOTlTeW1Ec3M?oc=5",
+     "source": "Apa.az",
+     "kind": "riot"
+    }
+   ]
+  },
+  "Kosovo": {
+   "lat": 42.5,
+   "lon": 21.0,
+   "protest": 0,
+   "riot": 1,
+   "headlines": [
+    {
+     "title": "Kosovo Field declares state of emergency for waste, urgent measures expected",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZzVnWU1maXZ3c2hFR2dMVUdWSUFFMkNLd2VvQjVfamNFSWIzWDVmcEpWY1c0cmRSNWhxNnB3STVVMHJiNzc3NHNMWTNkeUhfTDQzbUI2UjNtdF95TlpQa1R5S1RqcXd0WmRFWGRKbFFWZ280ZXEyUl9BQ190eHh4WFZiWG9EdWMxSi1LazVIM1ZKcnJfVDJzZGZ6Y0pLSzdNamZCaGY5SWFjNms5Tlp1Ni1aVVJldzlPd1E?oc=5",
+     "source": "Bota Sot",
+     "kind": "riot"
     }
    ]
   }
