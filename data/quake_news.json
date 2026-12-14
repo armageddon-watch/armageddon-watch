@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-13T21:45:03Z",
+ "generated": "2026-12-14T14:20:11Z",
  "source": "Google News",
  "quakes": {
   "us6000uh7x": {
    "headlines": [
     {
      "title": "Nearly 100 Strong Earthquakes Strike Worldwide in 7 Days as Ring of Fire Stays Active",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUXFkRUNzWng1VVQxMkZZX1dNQUVsS3UyMnBkY1RfWXdWbVFpQ2YweXZDaUFqSU1aTlpmbEF4bUlNTEF2Q3FoUGtQNFhERFVHQldWTUpudnNuWGZBNjVXWllDeTlJZkxJTDBlQWNGWVZkSWRSeVR4R2NQMHk2VmJ6Tk4wUnhjMEVZVXdtdmRpd1lzM196WlhlcUhfaw?oc=5",
-     "source": "Yahoo"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1FxTDZGYWdMblpNUmhvY29CcWZxWnJ1VmxWcG1lYVlFLUFVLTZHVEhuUVg2UGhXYUVBb2xKdTBlNkt5Y3hiSG84QjFJOWF1Tzc0ZWJGdUxmU1pjaUhzZ1NGOWtQRjEzRm5yTkstUmhnemFaSlVodHlhb3lZc2hnNHl6bUZPcnlJY05SQm9ONVlEaXF1ZFhWUFZMcFEwLWZGZWxrSF9KSElhMHZrcXREZ1p0VzIzMUpUeWc?oc=5",
+     "source": "Men's Journal"
     },
     {
      "title": "World Earthquake Report for Thursday, 10 December 2026",
@@ -18,20 +18,54 @@
      "title": "World Earthquake Report for Wednesday, 9 December 2026",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYllzLVI4MDhPMk1YUTd0QUw2X3FkZS1tYWxaR3h0cU8tLUpvX05XUVVFY2prTjZLb1Mxd2NPWEhHTG9GS3RPMlBhdURkU3R1cWZHRnJBSFpWU2Z3c245TEd0LUxtdFZEaWcyaWY4OTIxN1RkVjFsRHdzUXAyenRSS29ISVNpVmlZOWd4WGhaZzB5SGN0Ty1fd0lQb3FTaElxUUE?oc=5",
      "source": "Volcano Discovery"
+    },
+    {
+     "title": "China Earthquake: At Least 61 Dead as Magnitude 5.8 Quake Strikes Gansu Province",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWl9ENVE1N3duVDFUTURxTHc4cGZ2UE5wUW5WVU9POE16bEN4OUhHWGYzbVlpVXVXSTRnTVh0bXM5SWlFOGtldk5IOGdJcE9iel82azNreWFlNjlua01LVGROY0hCbVlHbHlfV3dHVmNJYUhBQTMzSWFHeWJNbGxxajJlYnhwUUZ5VVR5UWdraw?oc=5",
+     "source": "Meteo24News"
+    }
+   ]
+  },
+  "us7000u63y": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.7 earthquake - 46 km northeast of Ossora, RU.92.undefined = Karaginskiy Rayon, Kamchatka, Russia, on Monday, Dec 14, 2026, at 10:08 pm (Kamchatka time)",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMXJ5dW1TcmlXOEl6ZEZ3LU9JM3k3UmZ5em5DeTZfUkkyWG55X19SM1BBdzNvWXdXU0VnYnJJM0xLQ2syNGdCRVRzWDVPQi1KOXN2NXZEcVRpTnZ6WjR2UE5UVU9ERnBfel81ZW5oQW5zT2hlaEYwWFVmMWRKUm94RDJ4N0ZFUlFCdDMzcGttVW9jeFJZYkw1OEx4QVBoQXBqNmo2Q3RUYmM3cmVIaDlmcDBLRUVONklDWlJTbjF2YVM5SW5Yc1NfNw?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "M5.7 earthquake strikes near Ossora, Russia",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelBybi13d0lwREM3N0YwRDg2UFpkbjNrT2pjb3R0UllYb0pzSjI1QTZ4MXhYMmo2WWpqcUdfcHFRY3ZWUjM0YzQwZDlYa3JkSlVHUkRNLV9RMkptWG9LRHl6bm1iU2dmUnBHOUpGLUJkWWlrQVlFcUVVLWl0eXNvZ1ItWUtFNlJVUkd3M19ZeUZTbkpqZ1c0azZfNXo?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "World Earthquake Report for Monday, 14 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUh3cnZWRTh4NEc3dGU1Y1U3Yk1Mb3lFRDQxYmYzRlZidjFHeUlkeTJwRGRKVHlGU2M1UUhFLXM5RXRzdE5va2ZiWWFjQmwtczRTSndrUW8yNk9Ga08xaFZSS3l4WnVRNWl0MWZTTV9oZGhKcWJERHFZRVVSWW85cXF5YzRST2ZET0pyS0lWMVhDNG5lY2dVZlhkX2ZBRTJNaUpN?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us7000u61t": {
    "headlines": [
     {
-     "title": "Strong mag. 5.8 earthquake - 74 km northeast of Dingxi, Gansu, China, on Sunday, Dec 13, 2026, at 09:13 pm (Universal Time)",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYnNuUHdkUWpobEltdmVfc1Z2ZGN5OEduTnhrMk92bU5fRjRDWlVRNElHUEx2bENoTlVHUWZfaDZscExDTFFySjZWNzZRbmo5cER1aFZFTjZmNkxrRzRoZUpybXpOOU1QSGhVTjBFTnRrWUdxN0NtRjJBVXpyMmk2bkhpc2pBUE9RcFE3WHdhSkNSYk8yaGhRNjJobDdGRF9ORGhEbFB3?oc=5",
-     "source": "Volcano Discovery"
+     "title": "USGS Earthquake Shaking Yellow Alert: M 5.4, 73 km ENE of Dingxi, China - Origin Time: 2026-12-13 21:13:20 UTC (Mon 05:13:20 local)",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNENKYUdjbXdBd3BLT3dpMUc5OUFPbTZzSUZuZkxheVd5cXBLSkRRZEtjX0xvZmFsenp2Q0Rtc0tfbXRWSU9KVWJhakpQV0FMbnp1ckZYODNHdEV6VnhNb1FuekdKNW9SMHo0MmNMUE1hZzRvY1pzZW83QWFZYTBIMHBFQ1ROV2k0X1pMMW9laEV5eWxUR01YRVBlSGlCeE5IUlVsYkMxN1RtQjQxNVZFbU53QWpDbV9ka2FmNHJMandpUmFwTXJFdURXaUJ3RlBGc1prcHk5aEhLcGIzRmM2bk1aM3E?oc=5",
+     "source": "ReliefWeb"
     },
     {
-     "title": "M5.4 earthquake strikes near Dingxi, China",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3YzMjVkYmJFQ0VydmxNOGhHODJublY5bDlGRTlrVWhkdGppS0FtdC1KNjVPR3BoMDR1cHlVZ3AxcnUwVjVpSk9EbERkZFpOakZyOFgwY0hELUJUeGdoZmpuRDRHWEtVZ25zR2lyUHBqM1BVTmQxaVlkMllYU3VDZnJlMUY3b1NCMXJ2cGh4dmQxRVl0WVkzMm5UM2RHY0NIUGc?oc=5",
-     "source": "cedarnews.net"
+     "title": "Map: 5.4-Magnitude Earthquake Shakes China",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMHlwSHA2RngzaXNnajBrMXUzQ2Ywc2pHbml1WVZJa3BjNjE3ZGcxbFFMbkJ0WTIwT08tRkRXbnN4WFpGSnlDWVZua1lpNDVWaF8xQlgzeVgyOERHVDVTUWtPcVFFTlVoaTJuZ1h4SEp1R2U4eF95VVhWQm1fZkJjZmV2bHMtY0pZaG5MaHc4VHJ2Zw?oc=5",
+     "source": "The New York Times"
+    },
+    {
+     "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnlYNTY5UUpsbmpsTkJFN2M3YjJhRjgyMlRYZFBkMjZwcS1ELUxCVlNwVEdHemNYVHpNMGRIOUY0bjAwWFFHaDFFcDNjcGs5VDQzRVJYcnA4NkV3QnJYQXBJbVNuQWczX3d6bEF0LU42dmh5RHduQkI3cTNGWnR1VUlVdDVyVU9PajNUU1g5WHE0bnMyaFNZdWl2Ny1BcENsWUVFekZjakMwcnNUdEQ1cm1RVUFrTmFiZ2fSAboBQVVfeXFMUEJ5WDU2OVFKbG5qbE5CRTdjN2IyYUY4MjJUWGRQZDI2cHEtRC1MQlZTcFRHR3pjWFR6TTBkSDlGNG4wMFhRR2gxRXAzY3BrOVQ0M0VSWHJwODZFd0JyWEFwSW1TbkFnM193emxBdC1ONnZoeUR3bkJCN3EzRlp0dVVJVXQ1clVPT2ozVFNYOVhxNG5zMmhTWXVpdjctQXBDbFlFRXpGY2pDMHJzVHRENXJtUVVBa05hYmdn?oc=5",
+     "source": "Africanews"
+    },
+    {
+     "title": "Earthquake in northwest China kills 14, state media reports",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVlXOGY3aTkyS3JrTWlhdkVCNmozNmRYMGhTU2lLZldUc056ZU50U0p5bFQxVHpYdmN6NkNOVHJXQ25ZOHJFTlRkNUdPemtGVWxNVHdvZ3lFRHJNaTdVYkN6dmxyd1YtcGRGX1RtUFJMRkRKalg5Q1VCZWVhNUV6UDVOTVpueXBxa1dwa1k1cXpJYzRzN1c0RDJmaFV1aVp3dm42cWVyNHBvcGFIT3Bj?oc=5",
+     "source": "Daily Maverick"
     }
    ]
   },
@@ -43,21 +77,21 @@
      "source": "FOX Weather"
     },
     {
-     "title": "Strong mag. 5.2 earthquake - 165 mi east of Attu Station, Aleutians West Census Area, Alaska, United States, on Sunday, Dec 13, 2026, at 07:45 pm (Universal Time)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQckM5dHIwUkxQeldjTjk0bU5SR1lRNGMwV0Z3Zm1pVk1tN1FSX0pJc2hLMlItSXpDWFlWUzZQU0JTbWR0c0NGeHFPaE1iaHdjN1NLOXlqVlhHenptRklJenJFSFpRb1hLazI3b2tOdl9UTHZyTzVEbWJOcWlkNmQzQlNoN3N5Sl9KNG40Tm1wY01EQk01THJGSFRreDVEcGJUU0JRTnp3b2JhVnBUVkNVWGY0clVJb2hoOVJCdmNBOA?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
      "title": "M5.4 earthquake strikes near Attu Station, Alaska",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdV9vM0FFV3BEY3NpSDBGSjlXMUp6eW9EdG1mWDZfemNMNHdGdXJxVzZtSWJ6aDd5Wm91SE9kWlU1bmp6SkdTS1pXNW5TT3M1SzRVVlhvcDhnY002c0FBdzUyR3RoZWNRYzJ3cXN6azNWUEt2dkFLNTY3MUdoS0l1dm85cnVsOUlkVkFIS25mbEhaaGk2TkE?oc=5",
      "source": "cedarnews.net"
+    },
+    {
+     "title": "Strong mag. 5.4 earthquake - Bering Sea, 53 mi southeast of Buldir Island, Aleutians West Census Area, Alaska, United States, on Sunday, Dec 13, 2026, at 09:45 am (GMT -10)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQckM5dHIwUkxQeldjTjk0bU5SR1lRNGMwV0Z3Zm1pVk1tN1FSX0pJc2hLMlItSXpDWFlWUzZQU0JTbWR0c0NGeHFPaE1iaHdjN1NLOXlqVlhHenptRklJenJFSFpRb1hLazI3b2tOdl9UTHZyTzVEbWJOcWlkNmQzQlNoN3N5Sl9KNG40Tm1wY01EQk01THJGSFRreDVEcGJUU0JRTnp3b2JhVnBUVkNVWGY0clVJb2hoOVJCdmNBOA?oc=5",
+     "source": "Volcano Discovery"
     }
    ]
   },
   "us7000u5ua": {
    "headlines": [
     {
-     "title": "Strong mag. 5.4 earthquake - Maluku Sea, 113 km south of Pulau Kaburuang Island, Sulawesi Utara, Indonesia, on Saturday, Dec 12, 2026, at 07:20 pm (GMT +8)",
+     "title": "Strong mag. 5.5 earthquake - 276 km northeast of Manado, Kota Manado, Sulawesi Utara, Indonesia, on Saturday, Dec 12, 2026, at 11:20 am (GMT +0)",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmhEN0NoeWxhQWt2UGwwQlkwYTVrUEJDREpwVFU4VVk2TzZmZmhlQlZyWFlqUXVlUFpiRHgyRGZpT2h1RzlLeW9TR2laVk00Z1FoRjNpR1pPNks2T0hJd0pyZ3kzSlk4VzE2eHlpdHNwX1RBejBtZHJwSG1BaVhScFZCRnFNWWhhNjdPVXlQcHdGTElTX3dDcnNhYU5EbEV2UmJmUVYzMXdOX0NFOU5JVnBqdVF5MFhwLUZMa2RsTQ?oc=5",
      "source": "Volcano Discovery"
     }
@@ -66,14 +100,14 @@
   "us7000u5ws": {
    "headlines": [
     {
+     "title": "Gansu Earthquake: What We Know About the Quake That Killed at Least 39 in China",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemV6YmdPdG12TTJOUjE2eWtfbWEtaXdSOU5HMk81aWl0UG4ydXl1bWsyT1VsWXBId3dBYVlWZkNpQUdBUkRlbk9Vd0tlY1JZOVRiRmpfSmlkUGpnak5kb3ZwRXp2czhsS0lNUEZ5aUZ0VHN2Q0p6M0cySV85SVpFaXhIMWlpRWlEcm5FTEFIWE1hbEluTkR1Z1BFak5QSTFCX2lITFRLeWJUUVpfOGt0WVkxMF81RU0?oc=5",
+     "source": "Around Prague"
+    },
+    {
      "title": "5.3-magnitude quake hits South of Fiji Islands - GFZ",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcndKUHl0SkRhS1BMbm45UnZLcmxGeE1QNTcyMmxUNy0xNkVnT2NFYUhQOXdfd29UQW9xU0RTd0dBbS1KUC14TzNSWktSRE1wazJUSWRFNGg4QWw4enFVNUtqdXJvLW05M005aW1vMkpGQmcwTXdZNXZyTHVDeTRWRG9qZXRtbGhlVU9wRlprR19hcl9CNXROU3lEYzZ2bDJRdlBWdXpVOXFEdw?oc=5",
      "source": "Apa.az"
-    },
-    {
-     "title": "Strong mag. 5.3 earthquake - South of the Fiji Islands on Sunday, Dec 13, 2026, at 09:52 am (GMT +12)",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDBzZjFDc2dEVEw5ZlFmN0pXbGE5aGQ0UXo2S0owRlM2b3gzVnNjdXlTcXkyQVRwV2lLeU40Y3dlNVVtSHdfVjVtRnRrakZlaDBGajl3LWhuZ09pc3ZNNFVfajlLMlZ5c3dVNUN4N2pSWUpqUUdoaUhFWTVjajJYazM1N3ViTXZ4U3d1SnhrUmY3SzYzZjhKdElmQmd4MkRQM2tCOWdLQUJWaFhQMlBIUTFSVQ?oc=5",
-     "source": "Volcano Discovery"
     },
     {
      "title": "M5.3 earthquake strikes near south of the Fiji Islands",
@@ -81,8 +115,8 @@
      "source": "cedarnews.net"
     },
     {
-     "title": "Moderate mag. 4.8 earthquake - South Pacific Ocean, 161 km west of Nuku'alofa, Tongatapu, Tonga, on Monday, Dec 14, 2026, at 06:13 am (GMT +13)",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVJfZU01VU1VWFo0OFFBZnZ6Q2VOT3dXMEpTcE42MDFRbDFyVEtSOS1nWUF4Tkx5VXBndkhhUHZvV2xrT1dlZHNHWFA3T0ZpSThDYXJHTnFlUDNWcWNLLWhPZDBKV1hvYUNQQ2xCWl9RLUM5SjdHZUhCN0h0emVGN0ZON2NKdTlFMEVWdk94d2hzMnJfRHRVUFZPSGVmUQ?oc=5",
+     "title": "Strong mag. 5.3 earthquake - South of the Fiji Islands on Sunday, Dec 13, 2026, at 09:52 am (GMT +12)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDBzZjFDc2dEVEw5ZlFmN0pXbGE5aGQ0UXo2S0owRlM2b3gzVnNjdXlTcXkyQVRwV2lLeU40Y3dlNVVtSHdfVjVtRnRrakZlaDBGajl3LWhuZ09pc3ZNNFVfajlLMlZ5c3dVNUN4N2pSWUpqUUdoaUhFWTVjajJYazM1N3ViTXZ4U3d1SnhrUmY3SzYzZjhKdElmQmd4MkRQM2tCOWdLQUJWaFhQMlBIUTFSVQ?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -95,13 +129,36 @@
      "source": "cedarnews.net"
     },
     {
-     "title": "Strong mag. 5.3 earthquake - Philippines: Celebes Sea on Wednesday, Dec 9, 2026, at 11:07 am (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0RIRGJvdzVyVW5INmFjdTZvSnBRUW0tdkRzVzdfZDVCYXQ0QkUtRnp1LVNmNUFXYlZFeG9yaDFiUUplLTVmQzV5Nmx3U3lKMFVpLTN5ZVNvZDFGcWwzM3BTbWpZSEtaRldIemVRV0VBZVRSdS13TF9HSnFjNFlCd2VOUnhKczRwb1BrTmFUbXdHX2FSX2czX3p4MWloOGRGQnpjRkJyOVprSXVpQnFjZVo4SEI?oc=5",
+     "title": "World Earthquake Report for Wednesday, 9 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYllzLVI4MDhPMk1YUTd0QUw2X3FkZS1tYWxaR3h0cU8tLUpvX05XUVVFY2prTjZLb1Mxd2NPWEhHTG9GS3RPMlBhdURkU3R1cWZHRnJBSFpWU2Z3c245TEd0LUxtdFZEaWcyaWY4OTIxN1RkVjFsRHdzUXAyenRSS29ISVNpVmlZOWd4WGhaZzB5SGN0Ty1fd0lQb3FTaElxUUE?oc=5",
      "source": "Volcano Discovery"
     },
     {
-     "title": "World Earthquake Report for Wednesday, 9 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYllzLVI4MDhPMk1YUTd0QUw2X3FkZS1tYWxaR3h0cU8tLUpvX05XUVVFY2prTjZLb1Mxd2NPWEhHTG9GS3RPMlBhdURkU3R1cWZHRnJBSFpWU2Z3c245TEd0LUxtdFZEaWcyaWY4OTIxN1RkVjFsRHdzUXAyenRSS29ISVNpVmlZOWd4WGhaZzB5SGN0Ty1fd0lQb3FTaElxUUE?oc=5",
+     "title": "Strong mag. 5.3 earthquake - Philippines: Celebes Sea on Wednesday, Dec 9, 2026, at 11:07 am (GMT +0)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0RIRGJvdzVyVW5INmFjdTZvSnBRUW0tdkRzVzdfZDVCYXQ0QkUtRnp1LVNmNUFXYlZFeG9yaDFiUUplLTVmQzV5Nmx3U3lKMFVpLTN5ZVNvZDFGcWwzM3BTbWpZSEtaRldIemVRV0VBZVRSdS13TF9HSnFjNFlCd2VOUnhKczRwb1BrTmFUbXdHX2FSX2czX3p4MWloOGRGQnpjRkJyOVprSXVpQnFjZVo4SEI?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us7000u62m": {
+   "headlines": [
+    {
+     "title": "M5.2 earthquake strikes near Hihifo, Tonga",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0ExbWtiTFhsZFZTYm10ZG01Y3dlX2dTN2pKWkdDTHFmSnZvY3loekxkYlU3eEVHWThXYTZlR1pyS1NVRVZfeFNYTnRhaHRYYk1uS1NlX25EMUtaVm8tZ0x3NkZPZ1JUaDFHbnZaOEFMYnlKaHptTDgzUWMxNVAwS1RyTQ?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "Strong mag. 5.2 earthquake - South Pacific Ocean, 253 km southwest of Apia, Tuamasaga, Samoa, on Monday, Dec 14, 2026, at 03:09 pm (GMT +13)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQnE5TG9iYjMtSC1yRnVLMTUyS25id3BXU0ZNdGNIc3FXSHR1VTZhSkdpTmZ4Q2lIVkR0VEF2dV9IWkd0YWx5aVZRWTM2M2JINmhnaGlXeHNjNk1iaEVjM1hwaEhqWFVJU0VLMUpjZmlTVENjejcwWktqMDA5TDJqcHRLcWRpV2RhT0lWYUJQdERNTnZXYTFXVEp4QnJnVGZpNW9rYy1BRklqc3N0T2Jwdw?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
+  "us7000u61z": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.2 earthquake - 77 km northeast of Puerto Escondido, Estado de Oaxaca, Mexico, on Sunday, Dec 13, 2026, at 04:09 pm (Mexico City time)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjM2enBpYngtMl91djdKN25hOTZEenptRmR4RXQ2RE0wSl90WjlXVG05T3dMYTFXU3JURmVjQnZ2N2xXSkJPUTlBT1J5WlVkazVuMWc1RFdkYmliMU03ekhmaWdfS2pJTzVLTGNsMzl5VHpWZzRpeHhLSk5jVGRvVHVxcXdXcGZRUjM2SUJoZGZ0TUk1UWJNcXRmYV9aRklzLWhhTU9NQU5uMEhRQVdNX1N0ZUxrbkY5RjluWnd3?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -119,9 +176,9 @@
      "source": "Volcano Discovery"
     },
     {
-     "title": "M5.2 earthquake strikes near Mocímboa, Mozambique",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1FuVWxoYVMxLXpsSDlYQmFPM0VRRGJORUwwNGVTUXV4azUyWUI2WFFnWURVd1J5R1dESDBsYlllNlJTanM5LVJvczgxTXJ5ZDFtMDJiYjlyQm9FdXZGX3loQlI2RUpYWmhLc2l4b1ZUWF95ekRxdjRXVnIxWi1RMFU0b3lXZWRKbFNraFVYX1RZX3M?oc=5",
-     "source": "cedarnews.net"
+     "title": "Magnitude 5.2 earthquake strikes near Mocimboa da Praia, Cabo Delgado Province, Mozambique",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdlZlXzcyQXVvcXlsSHlRSWxlVnJnSzNaR1hfdlhmQTZvSnN3aUgxb2hWYk1KTENtbkUwck9YYW11ckdTX0k3TkRNTXpkcDN0NjBneDI1d2RlR2JVZFVpamRDV1NNWS1udXZXb2dJZXFfeG5LNTJKQ0lyZHR0LVcxQzhkc1VsMWV4OUV5LVhIazcxSEZHaFZnOHhjbEp0SFR2a05FbVptZXE4ZlY4aTIycHR2b3Rid1FraTE1azZxQTV0VUMtOE0yMHhJVHY0ZFVhNUpxd0tocGZQWV9neHQ4VDlBWQ?oc=5",
+     "source": "Volcano Discovery"
     },
     {
      "title": "World Earthquake Report for Saturday, 12 December 2026",
@@ -154,11 +211,45 @@
     }
    ]
   },
+  "us7000u639": {
+   "headlines": [
+    {
+     "title": "Strong mag. 5.1 earthquake - Solomon Sea, 55 km southeast of Mono Island, Western Province, Solomon Islands, on Monday, Dec 14, 2026, at 04:55 am (GMT +0)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmhNbEJBU1JqYkpTX0ZQLXdoa0xZd1JHb280T19wTktZX051M2c5N0xLRV9qZVlMOXNCczJNb2gwWGNwMmFQZmxlSVg5Vm0xTmpLSmJSM2M4QkZMdlFzLUZhbU1sTGxsekxkNThkUU4wYjlWWTE0S1Vobno3RkZWOXVsWXNKY0VtY3hCVjgxaGIzYzJ1T1lNMFRjN2xtOXl2cE5sRkFiWUNOazg?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "M5.1 earthquake strikes near Gizo, Solomon Islands",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlQzaUJsSEowX2RKRGZXVDZYeklmTFJNdVdGRjg0NS1SVU9yemR2RGhjemlES0FlZkh5MnFYNHM5c0tPYzQzNnEwbUU5TWFCYkJVb1VSeERTTjYtOEtaTWRJOFNwQjljZ3p3OE84UklNbUVRRDJlbzJuSEJaNDlac0w5SElMWm5DeloxMmxudmNiNDg2VnN3?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "Magnitude 5.2 Earthquake Strikes Near Taro, Batava, Choiseul, Solomon Islands",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdmQwejFLS3VRSmhMWFFUaktuN2xjamhnTV8yUEZYeWgtZGF3bkE0VzdRNDlTRVFZd0VZZWpveTFHUC0xa0d4dklCRDhRSjg3bi1XV2xhNVlicHAyWVZLQk03bXFJdmVZOHBuRkN2N3pvWWRETUNKVUtXZnNCWGVrbTlMOXRpTFZSdWtMZk9YZXhRdzA5MlNuSWxRdXhKel9TTGw4Ui10Si1GU2ZtNmpkS2ZQekpZR0RFWEdIOWIxS1lLbVp2Y2M0cThyN3ZEdG1n?oc=5",
+     "source": "Volcano Discovery"
+    }
+   ]
+  },
   "us7000u616": {
    "headlines": [
     {
+     "title": "5.1-magnitude quake hits 144 km ESE of Kimbe, Papua New Guinea - USGS",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRk1TVl9odFFYSDVBLXdRVEtyX3BrdFAzcGQ0Tnp1Q0Y2UWV2MlZtV2puZFE2SGV1anU0MG5udldNTy14ZE9BQ0NOTkFvdEozaDQ1Yks0eVBSMEdCOVdNbUkzSWI1R2lJMm83T1NlWlBaRmxPdm5GcjBFOWlUN1IxV1FSSHRyN3RpNlJaSVJBZERFemlJVC1EQkZ2WQ?oc=5",
+     "source": "Apa.az"
+    },
+    {
      "title": "Strong mag. 5.1 earthquake - Solomon Sea, 145 km southeast of Kimbe, Papua New Guinea, on Sunday, Dec 13, 2026, at 06:15 pm (GMT +0)",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVpnVi1DRDEwT29sMWRTVnlOXzJNd3lFSnY1TEd6a245a3E1M2hYYXhxQm9hQW5ZTUlCMklDdjVPbGRnOFJUSjVwZlRHRjdFdXpKQTFvREEwZmVHSW1Mbm1ZdUV5eWdKaWgtLUgxaGlWZ0FVTWZtX1ZUM0xERWM2WWY5dHhsRjdXWTBhUHRUMjF1WnpCeVJSNW9nNEZvTXNNUzg4UmFKWUNEbUhvNHpIMlJlXzgwblRodE1UNmxHdllFSGNGeUE?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "M5.1 earthquake strikes near Kimbe, Papua New Guinea",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVMwUkJPVnRGaHZsMGJwNjJoZFlXa0duOGlqT2g4T2RpMm5oUlZlTGtwcFV2cHZndHU1eVhJTGZOVmozTVM1TUhJUl9aWVNMSHJubDJJSTRqSzBobWp1VUozZ2dBODZNWlY2VEdsU1V4d0JRRzNfX09EeVdHMFM1eEZYNEFlYkR1NmUxX3IwYVFCOWNGN1dTbHdR?oc=5",
+     "source": "cedarnews.net"
+    },
+    {
+     "title": "World Earthquake Report for Monday, 14 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmpiN2pCWDRkQVI2Z2RWM3J6NW14a3piRXROcnR5ZkVfdGppdTA5ZVVJNWtWblZqaWxReFo3anN4NGJxOGpIOGlENEtUWFBnSGRQcHp1bElUaUtnYmx0YjhHNEwwOVg1NFBXUjdTc2pvczFVU2JIaHBjRW11T3VVYlhlVWdsSER2SnFLUV9oUUNvZ3ZRTXY1RFE2Q2tsQXBTUGc?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -178,6 +269,11 @@
     {
      "title": "World Earthquake Report for Sunday, 13 December 2026",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjJua1Qybi1UTnVMTnRiUHFOQ0xwaVM3SUc3djZYR1RHQ21tLVduVzhIeTV1QlN5SzFSUFpOT3htUEhTN09rSzF3NWdHTGlRY3R2NFE0S2VkZmZ5TFlnZkR2QjdaU25PeHZlOVdDa0xWRHpuQUlDV3FJMkMxXzVrZmFlOVpEVlVELVEyU3p0VXlnOUhvZE5ubjVnUzRmZG9VR293?oc=5",
+     "source": "Volcano Discovery"
+    },
+    {
+     "title": "World Earthquake Report for Monday, 14 December 2026",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmpiN2pCWDRkQVI2Z2RWM3J6NW14a3piRXROcnR5ZkVfdGppdTA5ZVVJNWtWblZqaWxReFo3anN4NGJxOGpIOGlENEtUWFBnSGRQcHp1bElUaUtnYmx0YjhHNEwwOVg1NFBXUjdTc2pvczFVU2JIaHBjRW11T3VVYlhlVWdsSER2SnFLUV9oUUNvZ3ZRTXY1RFE2Q2tsQXBTUGc?oc=5",
      "source": "Volcano Discovery"
     }
    ]
@@ -202,87 +298,6 @@
     {
      "title": "Moderate mag. 4.8 earthquake - North Atlantic Ocean, Greenland, on Saturday, Dec 12, 2026, at 01:44 pm (Reykjavik time)",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXg3TUVsVFBTU1FkTDBSdlFQdm90dEJaY1JtV0tabld6R1hrSUI4TXdOclA1MHlrWnpYMnROZU82RE1xU0tJeWs5VUFWSGE0UGhzWjZMZktfZDZ1SEw5OHRFV2tHTXlpVW1mbXRFczREaWJSVzRMdng1Sy1TWFJTVktlc1RpQTRMTFVBdHA3amk5U3BXS1cxalF5dS1KaVQ2YTQ0eWZHYXRGZ0FwRlBmdmtjVkMydw?oc=5",
-     "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us7000u5lg": {
-   "headlines": [
-    {
-     "title": "M5.2 earthquake strikes near Adak, Alaska",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEdxSkVlSG5VN2l6WGJ1UnphU1pTWF9zZGR1MzFlT19DdEh2dmVPaTBJTlJYUGVQbW5CMEg4ekp2bldabWNpYUd5clpIUWtqWWR5ck1tRHZTTnRua3BqZ0xHb3p2WlZicGt1WEdDU0NyZW9PX3pKVlgtMkF1Q2ZBZVM5cjNaRndB?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
-     "title": "Strong mag. 5.1 earthquake - Bering Sea, 49 mi northwest of Amatignak Island, Aleutians West Census Area, Alaska, United States, on Friday, Dec 11, 2026, at 03:20 am (GMT -10)",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON2tEX0ZJVk1jZDZMREJfN0p4dGtqRkpIR0diNW42NVAxUmFHd2E3SWRUb1ZVUXh5c3BfMkxTamZfNjVrSmpka3A3SXdvQ1k4YWdVdzg3RHdaeWwwazNESWJwd0NVN09iT1BUOUFqekFRMkI1WlJWamxidXpjNnFDd1NwOGZSbDg3cG4wOFQ5ZlozbU96N2lxcGs4bG1palpOeV9KZWJ4d3VmSFBsUDdpd0xaM3B2eF94?oc=5",
-     "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us6000uhhj": {
-   "headlines": [
-    {
-     "title": "Strong mag. 5.1 earthquake - Banda Sea, 81 km west of Pulau Selaru Island, Maluku, Indonesia, on Thursday, Dec 10, 2026, at 04:22 pm (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGJaSEZVM1pJZVJ4S01jTGhiLXJ2a0ZXYU94aWhNbW1aalFqOGVQN3BRN1JnS2hvLXhkTVQ2cGw2anVrNzdSYllGcEdzb2Rmc01Ka2VuZGVVRDFSYVV3UWRwRW9ObW9MY2tfcTVlWVlnNEtjZWkxVlRQQ05fcHlBNFdTQmdvLXJWMlJUQWJsWWg4clRXUmtERVFUQUp6M3FTMXZCdk43RzA1SEY2LWJ2N2xfVXpRQ3RJQ0hHeTNUbW9ieW8?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "M5.1 earthquake strikes near Pulau Pulau Tanimbar, Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnVOSTkwMmNpSnh6ZEVpeDlTZG5zTEhLN2hzQk9xUTRjYWw5RWdDWjRyaW9vT3hSYXV4TTN5VXpoY25lckNyRjJHU3dMNXpIcmd5TkZBQnVtM1V2NW9JWkxUTmk5VjlwNGhDaS16NXVfRzE1cTZZUnNaM25ISkRIZkl4RzV3aWhSbXdsNU5BbEhmRTdMNlFkdXkwTU5QVlZ3MHhUdg?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
-     "title": "World Earthquake Report for Thursday, 10 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2g0eEE2b0VxR1JhQlRlTTk5Yzhjcm8zY2ZPVGxVejdNTFU2X0piUUVwN2tYZ1BIOVhJeEdiUTBqTmV1TklEYnRlUmJUVWNvMWwxUlN4X1YydnAyenUzZ2tfa25pT1FyOWliUFJJUUwyejkwMXo0bkNzSnhyN3JiUWhiWW9xYkhiVk1iSmdjc184eE1sVlJKa3VvR015WWpRTFgw?oc=5",
-     "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us6000uhe5": {
-   "headlines": [
-    {
-     "title": "M5.1 earthquake strikes near Hihifo, Tonga",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY05nSVc4Sjk0S3ZDU3l3TEg5MnFyUENJdjM1Rm9sZVU3SHgzY3owNEcwUTZZNXgxTG1qSVhybW16NVlIMnFLOXNqNkdmUGhSTTAzWmVQZ0pNdC01bnJUOFB1aXNOQzRKWjh4M0FWeUp6Y3FuWUZQaUVJRmNBNUQzYmc1TWxQQmFFN3c?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
-     "title": "Moderate mag. 4.9 earthquake - Tonga Islands on Thursday, Dec 10, 2026, at 03:07 pm (GMT +13)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWtKNDAxcGQ2S05iYUF2V3RQMUZVdW83eHdLV011UnB3dVlMaDluR082dVR4NE5MOFRmVjRoWFQyTFhLYlpqNWs0WE9HUl93TlltY3JZek9ZeGstVm1jRmFocU1JOVF5YkxDMUpUaElBT2R0TVlQbTZsNHJiWnp4a1VZLUtYM3FLSFRNSE45Z1NnakVCYnNTcDluNUM3bFZsc3Y4UXp6Z0o?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Thursday, 10 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2g0eEE2b0VxR1JhQlRlTTk5Yzhjcm8zY2ZPVGxVejdNTFU2X0piUUVwN2tYZ1BIOVhJeEdiUTBqTmV1TklEYnRlUmJUVWNvMWwxUlN4X1YydnAyenUzZ2tfa25pT1FyOWliUFJJUUwyejkwMXo0bkNzSnhyN3JiUWhiWW9xYkhiVk1iSmdjc184eE1sVlJKa3VvR015WWpRTFgw?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Tuesday, 8 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVhHa3BPQXpPUjhDTFREN3RzU0ZBYUMtTTVib2p5ZjR0UG81eUdzeGtXc1lLZ1JXeFh3UGNZZ3pjSkVZbHdwaVZhdEk5Qnhqbm5DSFVwMDVYcWNFT1FpWk5KeXBINi00d2xBUnNCaTlTSmpkX19rMmYza0pNY2E4Mm0wZ2hHYWp6RzJyWU5yNTEyN2NBWlM3eEdxQ0gzMFpNZmc?oc=5",
-     "source": "Volcano Discovery"
-    }
-   ]
-  },
-  "us6000uhct": {
-   "headlines": [
-    {
-     "title": "Strong mag. 5.1 earthquake - 31 km south of Kimbe, West New Britain Province, Papua New Guinea, on Wednesday, Dec 9, 2026, at 09:41 pm (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbzNCSEZ5WW0yaGVmSVFJTkdNeHo1YkxWNjIyVVJuNXlxV05zV1V6aHhkX29hZDlJWlNUQlhSWnR1SzJYUXhQMnZXMWZLRlUxMkNxeXhSRmlhYUZROWV6ZmxjOFB0S085UDJVczB6NVd5cGZZSWVmNC1IRnBOYmF6RmhlOEVBeEduRGc4aS1iMnpsc1pNamF6WVVienBWOXdzS3k3dlVPOGF4TTlmZkhQVlFsOW05MWVNeGg5SWVieDQ5Q3pN?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "M5.1 earthquake strikes near Kimbe, Papua New Guinea",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVhORzJ0LXJnVXBlZHdDd0Zyd3E1UE1NbUtGRTN0Y2F6SV9jdGtxVXF3dldsaG10OWdIejN5ZjRnN3dhdTNGWlBkcDFKbWpiejhmeUNqSTJ6aVhSY044UmtsaEE0TDdyMHdfQ0RJLU1ORFM0a29UNEE3UnFMSDdPMGxJR21Gb2VuckVKcVBodXJVRnY3OEI0?oc=5",
-     "source": "cedarnews.net"
-    },
-    {
-     "title": "Strong mag. 5.1 earthquake - Solomon Sea, 145 km southeast of Kimbe, Papua New Guinea, on Sunday, Dec 13, 2026, at 06:15 pm (GMT +0)",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVpnVi1DRDEwT29sMWRTVnlOXzJNd3lFSnY1TEd6a245a3E1M2hYYXhxQm9hQW5ZTUlCMklDdjVPbGRnOFJUSjVwZlRHRjdFdXpKQTFvREEwZmVHSW1Mbm1ZdUV5eWdKaWgtLUgxaGlWZ0FVTWZtX1ZUM0xERWM2WWY5dHhsRjdXWTBhUHRUMjF1WnpCeVJSNW9nNEZvTXNNUzg4UmFKWUNEbUhvNHpIMlJlXzgwblRodE1UNmxHdllFSGNGeUE?oc=5",
-     "source": "Volcano Discovery"
-    },
-    {
-     "title": "World Earthquake Report for Wednesday, 9 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYllzLVI4MDhPMk1YUTd0QUw2X3FkZS1tYWxaR3h0cU8tLUpvX05XUVVFY2prTjZLb1Mxd2NPWEhHTG9GS3RPMlBhdURkU3R1cWZHRnJBSFpWU2Z3c245TEd0LUxtdFZEaWcyaWY4OTIxN1RkVjFsRHdzUXAyenRSS29ISVNpVmlZOWd4WGhaZzB5SGN0Ty1fd0lQb3FTaElxUUE?oc=5",
      "source": "Volcano Discovery"
     }
    ]
