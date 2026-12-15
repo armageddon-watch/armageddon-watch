@@ -1,16 +1,32 @@
 {
- "generated": "2026-12-14T14:19:32Z",
+ "generated": "2026-12-15T14:00:07Z",
  "window": "last 24 hours",
- "source": "GDELT and Google News",
+ "source": "Google News",
  "topic": "War and conflict",
  "focus": "Ukraine",
  "regions": [
   {
    "name": "UK",
-   "count": 0,
+   "count": 99,
    "capped": false,
    "tone": null,
-   "headlines": [],
+   "headlines": [
+    {
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sNzVqUEtnZER3NXFPVEZxbWNDWjZ6T29TVEVxekxEQWNvTTdydHVSVXdXUDJoN0FTbGF1M1dpaGY0bTBCTTBTZ2p0Y0tYaWZIbnN4VXJZbUN1YTJCUGc?oc=5",
+     "domain": "bbc.co.uk"
+    },
+    {
+     "title": "Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHBIaWE3S2JEdWVtNXBQYXVnaTFOUGtLclV1alRVTDh3bk1aWWFjc2EtaWV3QVJkVXoxcXJhY2ZUalFoSUhsbTlrdHhjVmpBMjVjZFd4YmlJMnI4WGg5Q0dadmxBbnFndUh1aG1ybmpaRmVEVXo3UVdjWWlnU29iaTM5OFBRM1FiMkpnSHhzSG5yaW9CSk8yaUNBMEhHN3ljQVR2a3ZUdV8wdXE2cElVMHB6cUY3UFVP?oc=5",
+     "domain": "theguardian.com"
+    },
+    {
+     "title": "Russia releases details of Christmas and New Year ceasefires - but issues warning to Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbEtCT0piUVlHM0N6V3luRE1nWjdSS05sMlVnMWV5Z0NVMy0tZjNxcmdNVGU0V29mX3BRMXFvMjllZVMzVlVfTEJDUzVsRHJBYU5mZU9hdUIteEptUDZyT1ZqSjVHMGc1RjJtbDFFVmRHQWU4OXZIR1NibFN6QWlHekt0bU56dE5YalNIUnRTQjZ0SmF2OC1xeGJfMGJ0ZkhhNFRBbHpEY2ktRU96ckVRWGROcXlsa0U0QjlBQUUxbkQ1NEE?oc=5",
+     "domain": "news.sky.com"
+    }
+   ],
    "error": false
   },
   {
@@ -20,94 +36,115 @@
    "tone": null,
    "headlines": [
     {
-     "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
+     "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5",
      "domain": "nytimes.com"
     },
     {
-     "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmQwUFVSV2cxUTJtelA2S3NWenEzM0FTNTNzSXEwWXhtb3NtQmd3RXFfVW9HWkV4aUlfQlBvZThtajdmM1ZRSHNGQmQwbml1TU9NX2dpY1ZjU1J6a0tlWGxiakNDTXYyVlByMUtpWVFnUmYwQzBDVDdlVlY2dWNnMzRkdlpocnlYa1BmUWQyTDBCeEVzRUlySVVpMEpwZEhCSXRrZFhWYmlmUGFDN1HSAbMBQVVfeXFMTUYzZkxHaFp1S21tSGZWQmxUSzNnZkhXYk01dEY1S05FV2pwdDJaMW5YTDFxb0JHRy1hNG5xaU9HaENDYm5nTXBJT1VkeTVFRkNRMnlFczlrUkIwSGdTMmhqQjhSbXNldGhLX2E3VXJhXzhEMUVuSjVMZmJ3eHR4ZUxKMFBvTjNMc043bC1mX1RTOV80aWpyckg1QmRKVmQ4VUh5by1SYnJMVmlRV2IzQkVWYUU?oc=5",
-     "domain": "foxnews.com"
+     "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5",
+     "domain": "apnews.com"
     },
     {
-     "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-     "domain": "apnews.com"
+     "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0lTaGdsdW1Rc2ZfSlV5dW9ZY3A3dm05UE9sdUNmSkNrLUwtcFNnaUhNMzVPUEljOFlFWTAzcGt6SHpBMDFFUHRPU2NtSlNjQnh6SDFYeEFtT2VwNk95U0dWYVd5U1Y5RFJGNUVFTzVCcmdNWWlUY0t3aVNLQlhlVm5iSy1zQ2JzbC1HckM0U3lJMHhmb1gwVE1uM3B4M0pGb2diRDlB0gGrAUFVX3lxTE5LTTBXUXo5Z3dTeUx4UFJhUk9CZndyeGFXdWtIaTQyS1FWdjNOYUNKdFN6eXRtdEowNHRuNkxLdWljYk9jTUNWS3BWeVZmVFBrcDExTXRieXFCZnEzZkpPcy1RaUdZaWc2aTdZRGc1SkNoUm1FbjVSWHlfNVJia0w5SGxJbGg4WUdpaDFLSXVJWjNVRFV3dTBMRTZMV014RTg4N3BHMUhVRW9FQQ?oc=5",
+     "domain": "foxnews.com"
     }
    ],
    "error": false
   },
   {
    "name": "Europe",
-   "count": 2,
-   "capped": false,
+   "count": 100,
+   "capped": true,
    "tone": null,
    "headlines": [
     {
-     "title": "Зеленський повідомив кількість ракет і дронів РФ за тиждень",
-     "url": "https://www.dw.com/uk/rf-udarila-po-ukraini-ponad-3300-zasobami-urazenna-za-tizden/a-80212731",
-     "domain": "dw.com"
+     "title": "European leaders confront Putin over Ukraine war at G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmNJclA5cXVtcVlycHpMU1FwRUtnMEtyYWgwSi01SnlRYWdWUEZkM2czcTR2T2JfMGMtY3dsWXZJU0RiOERwZFlmRTdiRE5LejNLOUlwRWY5NmFSZ3psMGlfSjdORUxyZW5KWk5ETi0xSzNSQ3ZaVnYtdXVOOE94U0IweTg3cmk2UFE0c2xHTVJydU1MS0ctVk4tcnh6ZVEzRHhWdmNBTmFvRzNv?oc=5",
+     "domain": "france24.com"
     },
     {
-     "title": "Estados Unidos acolhem cimeira do G20 em Miami numa altura de conflitos globais",
-     "url": "https://pt.euronews.com/2026/12/13/estados-unidos-acolhem-cimeira-do-g20-em-miami-numa-altura-de-conflitos-globais",
-     "domain": "pt.euronews.com"
+     "title": "Putin speech at G20 draws sharp rebuke from European leaders",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTZBYVJ4YXk5XzlIcWxOMVA0UVZSU2hUOWp6b3MyQlRrdEZIVnkxc2JXZG5kenpRTDkxUjhpM2o2SUFhVkJrYnhBM3RxMTN4cnFFSWZtZ3h1a0xTUTJKN29CLUR6a09XZnNiNmU3dmFXVWdNem5oYTJhRGNZT1R0SmVHcVllV2F2QUZDUnJ6UmdCbllJOFJfdEZLb2MtTlozRF9DQjF1dWFLQzVITkcydkhIdkFHb0k?oc=5",
+     "domain": "euronews.com"
+    },
+    {
+     "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjZJMlZFM1N1YmZvUHR5eVVPelppWjNfTUcwUFlqVGhuRHkxblZWMlYtVmhJaU9ITmEwRDFRd2IyZHZnTUViWDUya3pkcnVFbllqZHhFaV9uc3BRYTczTDltTWI3YWFuX21jUGxRQ1VBN3hqU005N2FRdlpGYUI0c3Y4bjVYUFpqSEZJU1dXWmdIT2RYV29B?oc=5",
+     "domain": "dw.com"
     }
    ],
    "error": false
   },
   {
    "name": "Russia",
-   "count": 0,
-   "capped": false,
-   "tone": null,
-   "headlines": [],
-   "error": false
-  },
-  {
-   "name": "China",
-   "count": 7,
+   "count": 87,
    "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Xi gets red-carpet welcome in Miami as other G20 leaders make low-key arrivals",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzQ5MldVSVVaeDN5cVkzdE1DQ0RtQjlHYXI4VFVJWmljMHlWU2txS0R2U2l1alluZTg3QTZ6MFU1TDd6TGFVN1U3bWlVU3p0aU5KYW4td1FwdlpULUJFNnV5MFNoQmZHUTd5UTR3Z25BVVBMd01xcU9wZXdKaWdmeE5oWFhTOFFrMldPMndtcC1uQktkTjFWOV9iRG1YSFpkMUlIWjAtTDZiMm1Fa2g1aGVfalIydkR3aEo4cDlmVzlWY043Q1A4aC04WXlKVW12enFzVWlNU2JSYXVh0gHcAUFVX3lxTFBQV25scnFDSU44Mk4teW92blhjcmdXRmVJbTJmQ3YzNTJXQnNFUXp4OVFUd0lrZzI2U09tSzAzQ2ZnZHlGYlBJRmdmdGVTZ0hiRzFuMFBjS0lXS3QzMGdXU2pKNUdISzdtTWpKOVFyMXBjbFpWTzFZSlFCVlE4UXoyaGJOZ2FmV3lwYlRSMVVUQi1tdXBhRGJra1A0b3BSMldOZk5KOEd4LVBMRUdqREtZLVFYbTJhTXFGckVPRWhQZTc2bDR6dTUzOFc5aVVyTVZKZ3phSUNTNlNwZlY?oc=5",
+     "title": "What we know about Russia-Ukraine ceasefire during Christmas, New Year holidays",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HZ1N6TTZObms0THVSUUhMb1dtT3I3RkJKYnc1LWYxVk1qQVBWX1N2ajVBTGZRS1JXazA3d2FFQXNKZWg0OUEw0gFMQVVfeXFMTkpKWWtRWnJwTVlqSjJXMTY3ZUVkUGdYbXNucVZ5NEMySk9MZXREajZvX2tWTTkzS3lhOXk4bGE5M0JBVEhYa2xzWHN2aA?oc=5",
+     "domain": "tass.com"
+    },
+    {
+     "title": "Burnham sent to back row for G20 family photo (VIDEO)",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wY1FHNjZ6UEtQNEdlLXplVS1iV0ZYZ200SG43ZThuRlhoTklkRE50S01CQ3BlVGg5TTRZQ01JZnRDSk96SEsyRnRHRkh5OUpBbTdabGtDblVvaFItdGRB0gFvQVVfeXFMT1hMdTYtRDhRdE5uM2ZTT3VYeUhhclRMNkdMcjdjTnZLOEN1M0tZZUNHZDZ3dnExcWNvb0I5VEIwbmg4S0VPLUhCc1dtd09QdVVoR0lTbXdUT2lVd0FERTk1RE8yU1ZkVFdVSjZxcml3?oc=5",
+     "domain": "rt.com"
+    },
+    {
+     "title": "West ready for Ukraine peace talks with Russia on neutral ground — German chancellor",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLNXp0U0ZxaXNUYmhYVG5xTEtmMG4tdjF1SExQc2trREFxU0JxaTEwZXdCT21na0lYN2gxY3BhV2VQYVkz0gFKQVVfeXFMTkQzM1VmUVF4QTlxbTN4VGpLR1FqNG1rNjlTS3NWVVJwX2JHY2RoTWt6dzFWTXBxbG11cVVRT0pleV80RWNFbExoWGc?oc=5",
+     "domain": "tass.com"
+    }
+   ],
+   "error": false
+  },
+  {
+   "name": "China",
+   "count": 13,
+   "capped": false,
+   "tone": null,
+   "headlines": [
+    {
+     "title": "Ukraine civilians killed in last 6 months up 76 per cent on 2025: UN",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkZvZVZEOXdIaFBJTi1BOGRka1ppVVZMT0dmZTRNQ3V0MkhHOGRqUEJTWG9vZ0xWRFhTMVVtZXlZMjIzUmFWcE1ib2ZUWUllZVJnTm5KaDVtWkFYaWRGSzFHODdsdlh0ZWdkbjloLWx5bm91aExCaXBId1hCUXE0Q2U5YWhWcTU2S1ptVFpNSGsxWEU2dWs2WGlLRkIzOGdoaVpyWHNlLVZvZ0xvQ1BrTldjT0ZRTzRxUTVZMjVNONIBvwFBVV95cUxOMWEtSm5NeXZLOXRnZEwxZTMwM0VtekpGYWZnd2lIQUlBZFZkX2QxRUxrMHBzUEhvNmxqcTB1djkzY0RsRHVTTUxGZFpEQjRPVlBOck5KTW5fR2RJVFM0aTdfTm0zOVB4N29aVzAxY0p5clgwNjgwc0EzZ0liNEU5WkJMaDF0a3Jra19HWm15T1Z6Uy1idGhxWGRrYk1xa2lYOGZPZ0pYS2xFXzhqcGlGVHNBX0JHZjFPYndzaXZ5cw?oc=5",
      "domain": "scmp.com"
     },
     {
-     "title": "China commits to ‘dynamic balance’ in trade, Xi tells EU leaders on G20 sideline",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnp2eGVXcVh0RDdqUTZGbExodFhVdUFuZ1EyZUlBWk94NHRaLXZkVmo1ejV6c3VWdUw1alJIRlc4TVR4c2tjelhuY3JfVUZUNVgwazlfSk9WdWJzUWFNRzQ0SVRDUm5xUUE5WFc5X0hqYVF0M1pESm5zaFhubnl2LXJWbU1NdURNbWZJcTl2ZzQ4SGRmVDNZa1lickpqZUVqVUNkN1hYZUtCcnp1V1lfNDVHNUtQcFpWVG9RbWVJVTlWV2M4UVB6Q2g3M3lad1lm0gHQAUFVX3lxTE5BanB0M1dOWFZMVEh6NTNBeFJMcURHUGVOZU9nVUl5ZElxVWswSDFPNERBc3QzOTNLb1c2OVJzR3ZoRkltQV9namh3V1JHQXM0NVlsemw5OHlfSUI2d0xuVGVlZmV0ODljblZ0M21Ub1NCMVZ2V2VUeUdWeXk2U3F6UjhCa2dLOWF4VGpKNlJ5VFFGSGZQQW5JNWVxbEFzWklXeGRuRlNpRkJGekRvb0VPR3VVM3h0U3IyZnE3bmkwOXlrS3lzVUgwODNaSHBvdDQ?oc=5",
-     "domain": "scmp.com"
+     "title": "Russia to halt strikes on Ukraine over holidays",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2XzF6UXlxcXpUbFRkRWVvdlRIZjlzOVZROV93S3NGZnNVdzBOa0NGdXNjbHZuQVdqcU5FU2x0RHVueUR0RDhiTzdRdTdKcFZnY3RONVFibWRoMGdvVGdRbGxpbWUwdWFOMld5dXBDSUVrSkJkNkI1OEZtc3Y?oc=5",
+     "domain": "english.news.cn"
     },
     {
-     "title": "Nigeria becomes deadliest conflict-hit nation after Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejBLQmhhX043X3QtUnNrUGdSSjhOQ3hsM05fVkhiRVZoQ3BfM21NTExWbVd0TVJkeC12cWZPbnhRMVVJTmRBMzM0b2tvOXEyVGp4elM1UVFVTFRBVHdXUzVsaHF6ME5yclpOUU9MVHpjczJaVnZDa0lYejJlVmVyUWk5UmJWcnhYdlZIOEhsZzctcFRQRmJrdlpBUnJrWEhoYi1KVGtnOE5nSnNmU3o3UFVTanlRZ9IBtgFBVV95cUxPQmxDZ3hOcmRwN1Y4OEpjclJEbHJORWRCbVkycXU0UWlmZ3h6X3lpV1lnWlgwX0tfM1Jqb2tGV2RCS2F2b2Q0V3M1QVZPZ2dfZWNISGZLY3B5VlZSSmpKWDFIN0lIcXdvOVdmOHA2ckFnZVZyOE5aSHZHVmFJX3l1bWxIUmJkc3E5VmhBazlGajVsYmQtaHh6dG5zWnhLWVVYQmVRMGZrUl9nTEhRMTJlbjhVam9oQQ?oc=5",
-     "domain": "scmp.com"
+     "title": "German Chancellor: In the coming year, Russia will face European resistance to the war in Ukraine.",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZVURMNU1hSVByTXNjdlMzT3FxRnZGQ3pqMFBHZmtkUXJiSEpPMlJ4RVJCLTcyclIwRHBfM3VUdFVYMEJZcHlXaTVwd0RLYlVxbG11bWN4dnJ4RXVSUFJLc0ZXUF9mYVdQTHJGbGJoQndXYXlrSFI0Zg?oc=5",
+     "domain": "news.cgtn.com"
     }
    ],
    "error": false
   },
   {
    "name": "Middle East",
-   "count": 100,
-   "capped": true,
+   "count": 65,
+   "capped": false,
    "tone": null,
    "headlines": [
     {
-     "title": "Are altered allegiances affecting the Ukraine war?",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1lTSnVfQ0lEUkkyMzNwcDNRZy14UGpBUG1rQ0xCSjJtdTZmSURjZHdmcWFDYnlwRkdPOTJteTJjWnpGRUYzeDZhRGN0ZklXekowLXh0NjMzbzFvbXNzclJKSS1MaGlSU2NrVHk5Q3VuaGdnSkUyb0FILWhnNWYxRWQ1RXZsb3JPd25fWHJ0dFRJRmxrbGJ3UUdzb3FHTGYxV0lhb2ZQazHSAa4BQVVfeXFMUG9BX1FoOThRSGxsMEF1NkZHZ0RPVnlUMTduSUJRdmlDTFRCZ3JFcUJaVlBwR2w5T2d3M05iX0pyWG8waGVzckFrNjZUMkxzcnVoUUI0UWNtTDBhZWNxVjhxM2dXd3JfM19WTHpwa3hPNkFYd1RvZGVrOW5vOVhQakNKdmNySTBjUm1TZ25tX05RVlIxTUEzUWlLWnktYS1EcWFaVjRJN1NxWkxvemhR?oc=5",
+     "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
      "domain": "aljazeera.com"
     },
     {
-     "title": "Russian foreign minister arrives in Florida for G20 summit",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc19MQmk0aF9UMUFTVjNvN1kyMFBxdzIzUFk5dlRXOTJvaU1ITHlrT3I5a0FXd0dGYjZWX1dMSDlpbFh2dzA4elBJRkJnY19DSUpVeGdjaDFUUWJWeWkzb3V2dnl0UjRNLXhzVDc5YmRVUHJDM2NZbTVkM1d6MlBHdGhuQWpQLVFacFlUMlMxX25hckgyYVFtUC03T0c5R2EtcWlPMlZnZWtrUVdPQ1ZR0gG0AUFVX3lxTE5lUTJMM2hXQkhNdUx2dTBMblNyWjd6M3BDTFl6Tno1cGwxdlljWnZUMlU5R3VLVTJlSEJ6RE9OQ2JSMzVZS0h1OEZoU1lKUDNOR3hCdVcyV21YeXZTZWFmbk1BVjBNbTNmOGFqYUg0TXNKaGxKQlUzNGxLZ1Y0a0Rtb0xYdHhNc3puUENOeWswb1JfNHNkYUNQTnQ5RDBHc01kUEFLck9kSXhvN25QRXJ2WG9NRA?oc=5",
-     "domain": "english.alarabiya.net"
+     "title": "Trump says he would like to end Iran, Russia-Ukraine wars",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaGhDVXFPY2s2b3FaUjdGRnB5S1VRWmlGSmI0YTBFSkJhUFhmcDZWaTZmamNCdjNNUGRKdDBIOENNQkNtWWl1Q3B2RFd4Ml8wYUFKNWgtMG1ERDFmYW5XRndRRlBuNWNEejIxb0FJWU9WOVBLVEZMREZhbW5zd0dEbHd0d2R2anZWVk42T1VfWjR0M2FDNy1EaHBuVnMyamE0bXhJNw?oc=5",
+     "domain": "timesofisrael.com"
     },
     {
-     "title": "Lapid speaks to Ukraine’s Sybiha, stresses support for country’s territorial integrity",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUmlMNi1Pc0lpRllWVHItV2swWllfZGs3LUVucFZ0LWg3MzZPRDk5N3RwRUdNdHhUdWdvanhEd2U0bXZKNXo4M2dWQjJnUnItbWRHZmMxay1uZGoxQTFNQnYwX2h5aE94d0tOdEIzTlZ4bkF4X3lBRUg2emdvdDM4ZE1GaTNPUFVDSm9sMF9RbjNXNEdrS29GNXlkTW9MZmpHU3lOcnVQWkVLSTRuQ2lsZ2Ztay1Cems1dmxoWVdReng3Yk5CdGxJbg?oc=5",
-     "domain": "timesofisrael.com"
+     "title": "Large Russia-Ukraine prisoner swap: Belarus state news",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeTdabzZGUkpIVmFmZ0U1TVZmRENiVG9vU21KOXJxUGFMVV9QMHd4UWV6VER0ZEdqanpmV18yRG4ya0V0UUcyRzF4WDhhVHVrR0c1ZkZycGVIRkp5cXBpeWo3WFp4NVZScWhHZVRQbHp0bzQ2cFphRWMtbmc1dmkwWWtqcl9BZnlIUDhlQWxWNzZLT29lLTVPX1dzZ3BIYWdiNnpZQUNWRTVqc1Q2ZjRuSlpHdmdabXRfTmFTVlVYRDBGamRLTXg3b1hB0gHPAUFVX3lxTFBZdjByLXctaXdJX0VVa1RvRlNMQUJiamhtaU1ZUlhyR0Q2TWMwR2JFclpXaUUtQ1R3NWt2dnVTTnhVT2lfY1kzclhGNy1IbmUyYlNGSjFyVUZMazREWEJuN3drM0tYS0h1V2JGTWFxRWJSbnhuTWIxcFU2d3haem9NalA3LTdyQWxIbHpBUjdhRTJLeTRHU082VmMzb2xSQXpxS3lWTVNxQlROU2p2WU9vTy01UXZtSzNHSFowRVRPbDJxSW5tU1gzaDlueFU0OA?oc=5",
+     "domain": "english.alarabiya.net"
     }
    ],
    "error": false
@@ -119,18 +156,18 @@
    "tone": null,
    "headlines": [
     {
-     "title": "Trump, Zelenskyy frustrated over lack of peace deal; Ukraine president unhappy over no G20 invite",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc05WRzJ0WXoxOVlJTjkxcEFfQkxvMjl0UFRxNEtBRUR0Xzl0ZVg0djV5aTVZeGNnNjNlQURKZkNTNHJqdUFfWEtBZGN4RW1rX0VadjFQOFlhTlJZamRFNWtVaUZNcHk5em1yZVhYZEU1VzV1Y2xkYWF5d1gwZXlhN1F0dkVrVXlIVlJTdkswbmFUdXd2NmtkT1dXRklzeFpsNFlYT3ZMRzBnTXVGNUxBS0ZlYWlaNWgtN3ZzT0NYZUUwWW1iMnlDNkdiMXVDOHM4eFB3QmVoLUJ2bXRDUndia21JSjQ1MEZjTnlEeVdCbGxnVnllUzZjeGpB0gH_AUFVX3lxTE1pT2VHNFQ3dlB0MXNDMkEzRVZrVXMwcTkxUUE2VVB2Y2Z0RUJOZTNOeTNoWWJjc1psSXlHX3RTNjJOaHc1aEtrYTc0NkszY0tseklrakhuTlhZV1QzV3hsUzZHRGdlSlkyMC00T2gtaW1PdHNPX1RCYXNQUFdtNnRNWEEwWjZvTExqN2ZhVkNxNFBYQVNybkNOeUdnd1dXMllLTEhKbHRJOWtudkwtV21VOVpMenVmSG5tcmloRzNYNGRlT05sZ1Z6Nl9Od084Q3ZJc2RKNTZpRjNvYnJLZWdBNnVuWHdCaWZXeVF2b0N0SWhsNGVSZ1ctVklRRWdBTQ?oc=5",
+     "title": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ1RVelI4SGdtamRIZXJCdnBOeThycTF2RkZtUlAxQlcyQUhxMXRIVUhKbmpnRzRkNG5URkFxRldFWDBJOF84aXdnTFgyX0RoMng5Q0N3X29HVi1KYkUwUDFqUTc3N0tfYkk5UjdTWEFLOUhka1BESDdTRWhnM2JqUUh6UUJILVMtM3RkVk5FZWF4MFlISC12NTlXWTZMLXVqR1NkWWNCRkhtdm9zTzV2dFdRZjgxM3dGYlBWb0ZnWXc2M0ZWSDFFVktTRXUwR0IyOTgzQk9jU2lVWEdRU09ZSFNZTjltdzVZMVVEd9IB8gFBVV95cUxPNm84bXpwSlVMTTNObjhTOG0tanNEUzdUeWZqWDFsaG9SbGQ1MDlOeHZHem00cG9haUtGSEFNUkVYcXEySEQ3cW9pb1V0ZVF4TVF5SFJwVlJMQ0I2UjBkM3RxZ0JDYk9fNS1BN3FrbHlicFF1THZITWlqblgzU2drLXVZclQ3NnZWY0V2QkpTUU5qcnBxWTZ5SEcyd2pPOThsSzdXcUF2TE9iTENKVDdtRkJTdGs2SGRYdmtlQ3FTeVF5N3AtQVl5ajhXbFZacWo5Tl9EVVZYazRidHBNc19qYUE4V1NNOERLZ3BaVzQ0Sk9BZw?oc=5",
      "domain": "timesofindia.indiatimes.com"
     },
     {
-     "title": "UK Vows To \"Call Out\" Putin At G20 Meet Over Ukraine, Trump Urges Respect",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzk0UVYyT1JZWVZIT3Zyc09QRldyTmFpYjlCcFYyZGx5OFdsSUh6SDN3NDFEem1BU1J0bnZ3NzlFc3MzMUtPQjJieElydzd3WW0zVDZGdGp3a2xVMGM3VmFMaUc5dnNCVWl5RjBoVk8yOWlkeldEc1o5WGVSYmJPR3NGVGxabFU2NDVHUjZsQV9ta3VmalAxamgtN0U2SDFHV2J5Q0ZjSU5jYi1FOURmRQ?oc=5",
+     "title": "Putin Denies Russia Invaded Ukraine, Calls It \"Self-Determination\" At G20 Summit",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0gzbGN0N29DV2JIdFBJRlBxalFsWnBGdl9ESHY5OGdiRHlDMS15YUx5MUQwdTR5Q0ZJN1FwQ3psWWRqOEEya1ZhMklvX2JKNndlSXlyRGxhSVVHQXNCQVlOM1dVcGRnTUJ3RDNneGhEN3BkRXE3Y19PbnJ4Wm9jYVB3bFpXYzVLZlRBZnFLTjNNakEyOUZBOG1HYXpwR3lHVHRJeS15NUdfVjNvd3RRUEh4X05XN3FQS000TDE3ZXVvMW1uMVHSAc4BQVVfeXFMTWZZYUNXeUhjTk1WcG1CQUtjSWRnWkxGQjcyT0hHZWNaSUJFb3VicWJzbzNfS2RSdFc1OWhycURfaEMxbDlkTUo5SGEzWW5UOHY1WmtyMVR3cXpXRTRLa0hDMjItTE1zR1FHOEV1M1c1QzE4VGMyNGdfMW9fNk9RdWNna2VUSEVJLW1YT3Z0RzNhT3RlNXdZN3BxY1dPNXBxc2dUbDk1aEZvQkJhcFU1eTdTaGE4am0yUmRGRmgydWlVQW9nNTZrallBaWNZaGc?oc=5",
      "domain": "ndtv.com"
     },
     {
-     "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbC01dWNRZ0ZaVjl0QkZUN1BaWE1uMVNzcDBhcUplZEJHWEFnNFNMd2YzS25IU2dCZ3NzVm9TZmpXX01iWHBtaGhVbFRiWUJobWxmQWQ2Tnc5RTItWXRrMVN4LUlaendOakJZX01VN0NPc256TzRzUFRrdHY2b1BQVUpCbXNYbE4ySlZ6ZjdMb2g2cFBpTk42Z05Na3oyMjNPR2hfYnRyaHV1YXNUbzFUY3RuNHJKbkdSazg2dGFxaWbSAcABQVVfeXFMT2wtNXVjUWdGWlY5dEJGVDdQWlhNbjFTc3AwYXFKZWRCR1hBZzRTTHdmM0tuSFNnQmdzc1ZvU2ZqV19NYlhwbWhoVWxUYllCaG1sZkFkNk53OUUyLVl0azFTeC1JWnp3TmpCWV9NVTdDT3Nuek80c1BUa3R2Nm9QUFVKQm1zWGxOMkpWemY3TG9oNnBQaU5ONmdOTWt6MjIzT0doX2J0cmh1dWFzVG8xVGN0bjRySm5HUms4NnRhcWlm?oc=5",
+     "title": "U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkFHbnB1TC03Rml6ZlpBejJkU0hmYXJBaUpFc2dScGliTHJ4RlpzVm5GZzBiaWZnTXlqLTY0OWpmMld4OTNTQi0wczVudXBXRDRGbGNYSnBkbmdJaWlDQmJERGVLUFgwa1FoY2xxV1lSNFF0VV8zMFdGdXVyNDBoRldPaDhBc2FuOXBwSklPUkF0azI3T1QtdGU4TFh0Zy1UU0ZXeWIxdl9sVnN1b3dZc0xOY3NpcjVPTDNISXJDWEV6RlFUSEo1NdIBzwFBVV95cUxOYjR2dE5BeXAzLWF4TjNweWZwblJ1ZnE5UVJBMC1sUVdaZDEza2habU9Bc3Q5WUJOa1p1dW5oTHNTcG1aLU5MR1R2bVh3SUtFV3F1VXhVT0NOX2gtUkhTMGFjMXM3X3pBVWpEMmpVSzhrQno4ZVFDTGxiUTkxQ3BYRlUwd2VYdzE5c1VGc1U2bXRiQzQwN0wwTzF4UXB5UE1YVWFDcXZvZllHWHlJUk1STC0zdTBBZGQtVjkxbDN3NktleDZjdG53dGw0UWU2S00?oc=5",
      "domain": "thehindu.com"
     }
    ],
@@ -138,21 +175,10 @@
   },
   {
    "name": "Africa",
-   "count": 2,
+   "count": 0,
    "capped": false,
    "tone": null,
-   "headlines": [
-    {
-     "title": "Trump gathers world leaders in south Florida for G20 summit",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekdaci1PNzBUQUxOa0Y2eTVBOENwaExHcXRkQ3hTTDd5Mnpkd09JcUZCaEEyTDQ3SkZGb05wRzBBMzBTYkxvRjJnY29XRW9qaHg0ZHZISGV2ZWxTbmUxajI5U3pzWjd0Z3BxMVB2aDNFbG1sUWRIX1NDUldSTy1FRml0TUZMbFdJTXk3MEpONi1UX1NOdzk3ZWl6RmlWUQ?oc=5",
-     "domain": "news24.com"
-    },
-    {
-     "title": "russia",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xVDNQZUdCdk4wNmtfbUlBVDBKengzUVdyT3VOSEJzRkIzMG5Yb0tOZ0FxazhiTlU1cXVfcGtsOUUtR1ZxcXFDN1JwUQ?oc=5",
-     "domain": "news24.com"
-    }
-   ],
+   "headlines": [],
    "error": false
   },
   {
@@ -165,7 +191,7 @@
   }
  ],
  "framing": {
-  "text": "US and India outlets prioritise Ukraine's absence from the G20 summit and diplomatic tensions, with US coverage emphasising Russian cyber threats and nuclear rhetoric. Europe and Middle East focus on Ukraine's military situation and international support, whilst China highlights Xi's diplomatic engagement at the summit. UK, Russia and Latin America show minimal or no coverage. Africa's reporting is limited and fragmented.",
+  "text": "Western regions emphasise confrontation at the G20 summit, with European and UK outlets highlighting leaders' rebuttals to Putin's claims. US and Indian coverage focuses on Putin's statements denying invasion and peace rhetoric. Russia reports ceasefire proposals and downplays Western criticism, whilst China reports humanitarian costs alongside ceasefire details. The Middle East covers diplomatic efforts and prisoner exchanges. Africa and Latin America have no discernible coverage of this story.",
   "model": "claude-haiku-4-5"
  }
 }
